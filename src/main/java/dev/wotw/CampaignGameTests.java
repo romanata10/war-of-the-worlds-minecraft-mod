@@ -61,4 +61,34 @@ public final class CampaignGameTests {
             helper.assertTrue(suburb.getEntitiesOfClass(Martians.Machine.class, skies).size() == 2, "War machines failed to spawn");
         });
     }
+    @GameTest(template = "smoke", batch = "2005_bay", timeoutTicks = 650)
+    public static void buildsIndependentBayMap(GameTestHelper helper) {
+        var suburb = helper.getLevel();
+        var server = suburb.getServer();
+        var source = server.createCommandSourceStack().withLevel(suburb).withSuppressedOutput();
+        // The two World Creation modes use different saves. Clear the older test's props
+        // here because the GameTest runner reuses the same sacrificial server world.
+        server.getCommands().performPrefixedCommand(source, "kill @e[tag=wotw_scene]");
+        server.getCommands().performPrefixedCommand(source, "function wotw:bay/prepare");
+        boolean[] built = {false};
+        helper.succeedWhen(() -> {
+            for (int x = -96; x <= 159; x += 16) {
+                for (int z = -80; z <= 143; z += 16) {
+                    helper.assertTrue(suburb.hasChunkAt(new BlockPos(x, 64, z)), "Waiting for Bay map chunks");
+                }
+            }
+            if (!built[0]) {
+                server.getCommands().performPrefixedCommand(source, "function wotw:bay/build");
+                server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/01");
+                server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/28");
+                built[0] = true;
+            }
+            helper.assertTrue(suburb.getBlockState(new BlockPos(-73,65,4)).is(Blocks.STONE_BUTTON), "Port clock missing");
+            helper.assertTrue(suburb.getBlockState(new BlockPos(83,60,23)).is(Blocks.WHITE_BED), "Bay cellar bed missing");
+            helper.assertTrue(suburb.getBlockState(new BlockPos(89,62,51)).is(Blocks.WATER), "Ferry river missing");
+            var sedan = new net.minecraft.world.phys.AABB(-57,63,1,-53,67,6);
+            helper.assertTrue(suburb.getEntitiesOfClass(Martians.Car.class, sedan).size() == 1, "Bay sedan missing");
+        });
+    }
+
 }

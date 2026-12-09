@@ -34,7 +34,8 @@ def generate(fn, tr, fill, block, house, display):
        f'execute if {is_("boot",1)} if {is_("warm","25..")} if loaded -96 64 -80 if loaded 159 64 143 run {run("build")}',
        f'execute if {is_("boot",2)} unless {is_("owner",1)} as @a[limit=1] at @s run {run("start")}',
        f'execute if {is_("owner",1)} as @a[tag=bay_protagonist,limit=1] at @s if dimension minecraft:overworld run {run("update")}')
-    fn('bay/prepare','forceload add -96 -80 159 143',set_('boot',1),set_('warm',0))
+    loading=txt('loading','Подготавливается залив и город…','Preparing the bay and the city…')
+    fn('bay/prepare','title @a actionbar '+loading,'forceload add -96 -80 159 143',set_('boot',1),set_('warm',0))
     map_=[]
     for x in range(-96,160,16):
         for z in range(-80,144,16):
@@ -71,14 +72,18 @@ def generate(fn, tr, fill, block, house, display):
     for x in range(-76,-56,10):
         map_ += [fill((x,64,1),(x,77,1),'yellow_concrete'),fill((x,77,-8),(x,77,3),'yellow_concrete'),fill((x,70,-7),(x,77,-7),'chain')]
     for cx,cz,rx,rz,h in [(-40,44,39,17,17),(24,-43,48,24,21),(103,-28,39,22,26),(143,62,15,36,13),(89,80,18,19,12)]:
+        from itertools import groupby
         for dx in range(-rx,rx+1):
-            for dz in range(-rz,rz+1):
+            def elevation(dz):
                 r=(dx/rx)**2+(dz/rz)**2
-                height=int(h*(1-r)**1.7) if r<1 else 0
-                if height:
-                    x,z=cx+dx,cz+dz
-                    if height>1: map_.append(fill((x,64,z),(x,62+height,z),'stone'))
-                    map_.append(block(x,63+height,z,'grass_block'))
+                return int(h*(1-r)**1.7) if r<1 else 0
+            for height, column in groupby(range(-rz,rz+1),key=elevation):
+                offsets=list(column)
+                if height < 1: continue
+                x,z0,z1=cx+dx,cz+offsets[0],cz+offsets[-1]
+                if height>1: map_.append(fill((x,64,z0),(x,62+height,z1),'stone'))
+                map_.append(fill((x,63+height,z0),(x,63+height,z1),'grass_block'))
+                for z in range(z0,z1+1):
                     if height>2 and (x*47+z*73)%199==0:
                         y=64+height
                         map_ += [fill((x,y,z),(x,y+4,z),'spruce_log'),fill((x-1,y+3,z-1),(x+1,y+5,z+1),'spruce_leaves[persistent=true]')]
@@ -124,7 +129,7 @@ def generate(fn, tr, fill, block, house, display):
     scene('Останьтесь под столом, пока не стихнут удары.','Stay under the table until the strikes stop.',wait(112),move('bay_rachel',-22,68,22),sound('entity.lightning_bolt.thunder',.65))
     scene('Поговорите с вернувшимся Робином.','Talk to Robin when he gets back.','',robin(-24,64,13),say('returned','Робин: «Машина заглохла. Телефон тоже не работает».','Robin: “The car died. My phone’s out too.”'),action='bay_robin',mark=(-24,64,13))
     scene('Идите к перекрёстку у кирпичной церкви.','Investigate the junction by the brick church.',at(39,64,5,5),'weather clear',fill((39,62,-3),(40,63,8),'air'),vehicle('bay_fallen_car',43,6),mark=(37,64,5),cp=(35,64,5))
-    scene('Отойдите от расширяющейся трещины.','Back away from the widening crack.',wait(66),sound('entity.warden.roar',.58),fill((37,53,-5),(44,63,8),'air'))
+    scene('Отойдите от расширяющейся трещины.','Back away from the widening crack.',wait(66),sound('entity.warden.roar',.58),fill((37,51,-5),(44,63,8),'air'))
     scene('Укройтесь за углом магазина.','Take cover around the store corner.',at(52,64,-5,5),sound('entity.warden.sonic_boom',.55),mark=(53,64,-5))
     scene('Возвращайтесь домой за детьми и припасами.','Go home for the kids and emergency supplies.',at(-23,64,13,4),fireball(45,65,0),fill((45,64,-5),(48,68,-2),'air'),mark=(-23,64,13),cp=(-24,64,12))
     scene('Садитесь с детьми в работающий фургон.','Take the kids to the running van.',at(74,64,15,5),f'give @s {item("bread","rations","Припасы","Rations")} 8','give @s minecraft:water_bucket','give @s minecraft:golden_apple',vehicle('bay_van',19,15.5),say('van','Еда, вода, аптечка. На боковой дороге ещё работает один двигатель.','Food, water, first aid. One engine is still running on the side road.'),mark=(19,64,15))
