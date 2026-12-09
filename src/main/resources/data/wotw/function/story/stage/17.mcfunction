@@ -2,7 +2,7 @@ scoreboard players set #stage wotw1953 17
 scoreboard players set #clock wotw1953 0
 spawnpoint @s 31 64 -15
 clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
-give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;32,64,-5]},tracked:0b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;32,64,-5]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.17"}
 clear @s minecraft:spyglass[minecraft:custom_data~{wotw_camera:1b}] 1
 fill -24 66 -21 -14 68 -10 minecraft:air

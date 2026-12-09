@@ -1,7 +1,7 @@
 scoreboard players set #stage wotw1953 8
 scoreboard players set #clock wotw1953 0
 clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
-give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;14,64,11]},tracked:0b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;14,64,11]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.08"}
 summon minecraft:block_display 47 86 -26 {Tags:["wotw_scene","falling"],block_state:{Name:"minecraft:deepslate_tiles"},teleport_duration:2,view_range:4f,transformation:{translation:[-2f,0f,-2f],scale:[4f,1.2f,4f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
 summon minecraft:block_display 47 86 -26 {Tags:["wotw_scene","falling"],block_state:{Name:"minecraft:exposed_copper"},teleport_duration:2,view_range:4f,transformation:{translation:[-1.75f,1.2f,-1.75f],scale:[3.5f,0.75f,3.5f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}

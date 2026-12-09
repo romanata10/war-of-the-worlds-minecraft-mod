@@ -38,7 +38,7 @@ final class StoryInteractions {
         var server = player.getServer();
         if (server == null || !server.overworld().getGameRules().getBoolean(Worlds.STORY)
                 || !player.getTags().contains("wotw_protagonist")
-                || !player.level().dimension().location().toString().equals("wotw:suburb")) return false;
+                || player.level() != server.overworld()) return false;
         server.getCommands().performPrefixedCommand(player.createCommandSourceStack().withPermission(2).withSuppressedOutput(),
                 "function wotw:story/interact/" + action);
         return true;

@@ -1,7 +1,7 @@
 scoreboard players set #stage wotw1953 21
 scoreboard players set #clock wotw1953 0
 clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
-give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;19,64,26]},tracked:0b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;19,64,26]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.21"}
 kill @e[tag=pilot]
 summon minecraft:block_display 19 72 29 {Tags:["wotw_scene","pilot_ship"],block_state:{Name:"minecraft:lime_concrete"},teleport_duration:2,view_range:4f,brightness:{block:15,sky:15},transformation:{translation:[-3.315f,-0.47f,-0.78f],scale:[0.39f,0.35f,0.73f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}

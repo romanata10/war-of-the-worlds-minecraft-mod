@@ -34,13 +34,9 @@ tr('wotw.story_menu', 'Меню историй', 'Story menu')
 tr('wotw.story_menu.showPlannedStories', 'Показывать будущие истории', 'Show planned stories')
 tr('wotw.configuration.sandboxScouts', 'Марсианские разведчики в обычном мире', 'Martian scouts in regular worlds')
 
-js(DATA / 'dimension/suburb.json', {'type': 'minecraft:overworld', 'generator': {'type': 'minecraft:flat', 'settings': {
-    'biome': 'minecraft:plains', 'lakes': False, 'features': False, 'structure_overrides': [],
-    'layers': [{'block': 'minecraft:bedrock', 'height': 1}, {'block': 'minecraft:stone', 'height': 117},
-               {'block': 'minecraft:dirt', 'height': 9}, {'block': 'minecraft:grass_block', 'height': 1}]}}})
 js(ROOT / 'data/minecraft/tags/function/load.json', {'values': ['wotw:load']})
 fn('load', 'scoreboard objectives add wotw1953 dummy', 'scoreboard objectives add wotw_throw minecraft.used:minecraft.snowball')
-D = 'wotw:suburb'
+D = 'minecraft:overworld'
 O = 'wotw1953'
 P = '@a[tag=wotw_protagonist,limit=1]'
 setscore = lambda name, value: f'scoreboard players set #{name} {O} {value}'
@@ -105,6 +101,16 @@ def display(tag, block_id, pos, offset, scale, angle=0, lit=False):
     arr = lambda v: '['+','.join(f'{x}f' for x in v)+']'
     nbt += 'transformation:{translation:'+arr(offset)+',scale:'+arr(scale)+',left_rotation:'+arr(q)+',right_rotation:[0f,0f,0f,1f]}}'
     return f'summon minecraft:block_display {" ".join(map(str,pos))} {nbt}'
+
+# Build the opted-in story map in the Overworld. Vanilla GameTest and the
+# single-player creator no longer depend on a mod-added dimension being baked.
+foundation=[]
+for x in range(-64,144,16):
+    for z in range(-64,80,16):
+        for y in (64,128,192,256):
+            foundation.append(fill((x,y,z),(x+15,y+63,z+15),'air'))
+        foundation.append(fill((x,52,z),(x+15,62,z+15),'dirt'))
+        foundation.append(fill((x,63,z),(x+15,63,z+15),'grass_block'))
 
 build = [fill((-40,63,-3),(105,63,3),'gray_concrete'),fill((-3,63,-47),(3,63,46),'gray_concrete'),
          fill((-39,63,0),(104,63,0),'smooth_quartz'), fill((1,63,-46),(1,63,45),'smooth_quartz'),
@@ -191,7 +197,7 @@ for x,z in [(80,8),(76,9),(68,14),(66,16),(65,20),(69,19)]:
 for x in range(-23,85):
     build += [block(x,63,5,'redstone_block'),block(x,64,5,'powered_rail[shape=east_west,powered=true]')]
 build += [block(-24,64,5,'stone'), block(85,64,5,'stone'), setscore('boot',2)]
-fn('story/build', *build)
+fn('story/build', *foundation, *build)
 
 def snd(name, volume=1, pitch=1):
     return f'playsound minecraft:{name} master @s ~ ~ ~ {volume} {pitch}'

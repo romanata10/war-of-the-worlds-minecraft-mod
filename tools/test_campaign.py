@@ -55,9 +55,6 @@ class CampaignResources(unittest.TestCase):
                 self.assertIn(key, ru, path)
 
     def test_map_chunks_and_foundation(self):
-        dimension = json.loads((DATA / 'dimension/suburb.json').read_text())
-        layers = dimension['generator']['settings']['layers']
-        self.assertEqual(-64 + sum(layer['height'] for layer in layers), 64)
         prepare = (FUNCTIONS / 'story/prepare.mcfunction').read_text()
         bounds = re.search(r'forceload add (-?\d+) (-?\d+) (-?\d+) (-?\d+)', prepare)
         x0, z0, x1, z1 = (int(n) // 16 for n in bounds.groups())
