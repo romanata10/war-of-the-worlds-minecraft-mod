@@ -24,6 +24,10 @@ jobs:
       - name: Validate campaign resources
         run: python3 -m unittest discover -s tools -v
 
+      - name: Check Fzzy Config versions
+        run: |
+          curl -fsS --get --data-urlencode 'loaders=["neoforge"]' --data-urlencode 'game_versions=["1.21.1"]' https://api.modrinth.com/v2/project/fzzy-config/version | jq -r '.[0:8][] | "::notice::Fzzy: \(.version_number) \(.id)"' || true
+
       - name: Build with Gradle
         run: |
           set -o pipefail

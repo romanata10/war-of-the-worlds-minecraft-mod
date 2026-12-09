@@ -33,6 +33,10 @@ repositories {
         content { includeGroup 'me.fzzyhmstrs' }
     }
     mavenCentral()
+    maven {
+        url = "https://api.modrinth.com/maven"
+        content { includeGroup "maven.modrinth" }
+    }
 }
 
 base {
@@ -122,7 +126,7 @@ configurations {
 
 dependencies {
     // Optional at runtime; players install Fzzy Config and Kotlin for Forge separately.
-    compileOnly("me.fzzyhmstrs:fzzy_config:${fzzy_config_version}") { transitive = false }
+    compileOnly("maven.modrinth:fzzy-config:${fzzy_config_version}") { transitive = false }
     compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.0.20'
 }
 
