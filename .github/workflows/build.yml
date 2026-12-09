@@ -25,6 +25,7 @@ jobs:
         run: python3 -m unittest discover -s tools -v
 
       - name: Build with Gradle
+        timeout-minutes: 8
         run: |
           mkdir -p run-gametest
           printf "eula=true\n" > run-gametest/eula.txt
@@ -58,9 +59,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          tag="v0.3.0-${GITHUB_SHA:0:7}"
+          tag="v0.3.1-${GITHUB_SHA:0:7}"
           if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" release/wotw-0.3.0.jar \
-              --target "$GITHUB_SHA" --prerelease --title "War of the Worlds: Stories 0.3.0" \
+            gh release create "$tag" release/wotw-0.3.1.jar \
+              --target "$GITHUB_SHA" --prerelease --title "War of the Worlds: Stories 0.3.1" \
               --notes "Переработанная кампания 1953. Minecraft Java 1.21.1, NeoForge 21.1.268, Java 21. Fzzy Config и Configured необязательны. Сборка проверена в CI; прохождение кампании в Minecraft ещё не проверено."
           fi
