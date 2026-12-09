@@ -32,6 +32,7 @@ def generate(fn, tr, fill, block, house, display):
     fn('bay/tick',f'execute unless {is_("boot","1..")} run {run("prepare")}',
        f'execute if {is_("boot",1)} run scoreboard players add #warm {q} 1',
        f'execute if {is_("boot",1)} if {is_("warm","25..")} if loaded -96 64 -80 if loaded 159 64 143 run {run("build")}',
+       f'execute if {is_("boot",3)} run {run("build_step")}',
        f'execute if {is_("boot",2)} unless {is_("owner",1)} as @a[limit=1] at @s run {run("start")}',
        f'execute if {is_("owner",1)} as @a[tag=bay_protagonist,limit=1] at @s if dimension minecraft:overworld run {run("update")}')
     loading=txt('loading','Подготавливается залив и город…','Preparing the bay and the city…')
@@ -92,7 +93,15 @@ def generate(fn, tr, fill, block, house, display):
     for x in range(-52,44,6): map_.append(block(x,63,2,'yellow_terracotta'))
     for x,z,c in [(29,14,'red_concrete'),(39,16,'blue_concrete'),(45,13,'white_concrete'),(53,17,'gray_concrete'),(59,13,'black_concrete'),(65,17,'yellow_concrete')]:
         map_ += [display('bay_traffic',c,(x,64,z),(-1.3,.2,-.65),(2.6,.7,1.3)),display('bay_traffic','gray_stained_glass',(x,64,z),(-.5,.92,-.61),(1,.43,1.22))]
-    fn('bay/build',*map_,set_('boot',2))
+    fn('bay/build',set_('boot',3),set_('part',0))
+    jobs=[]
+    for offset in range(0,len(map_),384):
+        idx=len(jobs)
+        name=f'build/{idx:02}'
+        jobs.append(f'execute if {is_("previous",idx)} run {run(name)}')
+        fn('bay/'+name,*map_[offset:offset+384],
+           set_('boot',2) if offset+384>=len(map_) else set_('part',idx+1))
+    fn('bay/build_step', f'scoreboard players operation #previous {q} = #part {q}',*jobs)
 
     fn('bay/start','tag @s add bay_protagonist',set_('owner',1),'gamemode adventure @s','gamerule keepInventory true',
        'gamerule doMobSpawning false','gamerule doDaylightCycle false','gamerule doWeatherCycle false','gamerule doFireTick false','time set 4500','weather clear',

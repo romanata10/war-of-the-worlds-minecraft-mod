@@ -70,18 +70,31 @@ public final class CampaignGameTests {
         // here because the GameTest runner reuses the same sacrificial server world.
         server.getCommands().performPrefixedCommand(source, "kill @e[tag=wotw_scene]");
         server.getCommands().performPrefixedCommand(source, "function wotw:bay/prepare");
-        boolean[] built = {false};
+        int[] phase = {0};
         helper.succeedWhen(() -> {
             for (int x = -96; x <= 159; x += 16) {
                 for (int z = -80; z <= 143; z += 16) {
                     helper.assertTrue(suburb.hasChunkAt(new BlockPos(x, 64, z)), "Waiting for Bay map chunks");
                 }
             }
-            if (!built[0]) {
+            if (phase[0] == 0) {
                 server.getCommands().performPrefixedCommand(source, "function wotw:bay/build");
+                phase[0] = 1;
+            }
+            if (phase[0] == 1) {
+                if (!suburb.getBlockState(new BlockPos(-73,65,4)).is(Blocks.STONE_BUTTON)) {
+                    server.getCommands().performPrefixedCommand(source, "function wotw:bay/build_step");
+                }
+                // Once the final part ran, the harbor and the final family district both exist.
+                int complete = server.getScoreboard()
+                        .getOrCreatePlayerScore(net.minecraft.world.scores.ScoreHolder.forName("#boot"), server.getScoreboard().getObjective("wotw05")).get();
+                if (complete != 2) {
+                    server.getCommands().performPrefixedCommand(source, "function wotw:bay/build_step");
+                    helper.assertTrue(false, "Waiting for Bay terrain preparation");
+                }
                 server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/01");
                 server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/28");
-                built[0] = true;
+                phase[0] = 2;
             }
             helper.assertTrue(suburb.getBlockState(new BlockPos(-73,65,4)).is(Blocks.STONE_BUTTON), "Port clock missing");
             helper.assertTrue(suburb.getBlockState(new BlockPos(83,60,23)).is(Blocks.WHITE_BED), "Bay cellar bed missing");
