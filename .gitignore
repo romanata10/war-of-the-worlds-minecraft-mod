@@ -41,3 +41,5 @@ repo/
 
 # Campaign resource tooling
 __pycache__/
+
+/run-gametest/
