@@ -24,6 +24,9 @@
   "place.wotw.shop": "Магазин",
   "place.wotw.cafe": "Кафе",
   "place.wotw.lab": "Лаборатория",
+  "actor.wotw.neighbor": "Сосед",
+  "actor.wotw.diner_customer": "Посетитель кафе",
+  "actor.wotw.club_guest2": "Посетитель клуба",
   "item.wotw.newspaper": "Утренняя газета",
   "item.wotw.newspaper.page": "ЭКСТРЕННЫЙ ВЫПУСК\n\nЧто-то летит к Земле. Обсерватория сообщает о неизвестном объекте. Учёные пока не могут предсказать, где он окажется к вечеру.",
   "item.wotw.camera": "Марсианская камера",
@@ -88,5 +91,8 @@
   "dialogue.wotw.ending": "Пригород выстоял. Конец первой истории.",
   "objective.wotw.28": "История завершена.",
   "dialogue.wotw.marsh": "Пилот щурится в темноте. Покажите ему топор.",
-  "actor.wotw.scout": "Марсианский разведчик"
+  "actor.wotw.scout": "Марсианский разведчик",
+  "entity.wotw.martian_pilot": "Марсианин",
+  "entity.wotw.war_machine": "Марсианская боевая машина",
+  "entity.wotw.old_tripod": "Старая тренога"
 }

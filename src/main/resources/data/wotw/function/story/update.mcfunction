@@ -96,7 +96,7 @@ execute if score #old wotw1953 matches 22 positioned 29 64 40 if entity @s[dista
 execute if score #old wotw1953 matches 23 run title @s actionbar {"translate":"objective.wotw.23"}
 execute if score #old wotw1953 matches 23 positioned 50 64 -24 if entity @s[distance=3..24] run particle minecraft:end_rod 50.5 65.1 -23.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 23 positioned 50 64 -24 if entity @s[distance=..4] run function wotw:story/stage/24
-execute if score #stage wotw1953 matches 23 unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37
+execute if score #stage wotw1953 matches 23 unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37 ~ 0
 execute if score #stage wotw1953 matches 23 if entity @e[tag=tripod_core,distance=..3.5] run damage @s 2 minecraft:mob_attack
 execute if score #old wotw1953 matches 23 if score #clock wotw1953 matches 1..120 as @e[tag=field_doc,limit=1] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 unless entity @a[tag=wotw_protagonist,distance=..3] if block ^ ^ ^.35 air run tp @s ^ ^ ^.35
 execute if score #old wotw1953 matches 24 run title @s actionbar {"translate":"objective.wotw.24"}

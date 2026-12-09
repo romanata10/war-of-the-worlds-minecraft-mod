@@ -112,8 +112,14 @@ for x in range(-64,144,16):
         foundation.append(fill((x,52,z),(x+15,62,z+15),'dirt'))
         foundation.append(fill((x,63,z),(x+15,63,z+15),'grass_block'))
 
-build = [fill((-40,63,-3),(105,63,3),'gray_concrete'),fill((-3,63,-47),(3,63,46),'gray_concrete'),
-         fill((-39,63,0),(104,63,0),'smooth_quartz'), fill((1,63,-46),(1,63,45),'smooth_quartz'),
+build = [fill((-61,63,-2),(69,63,3),'gray_concrete'),
+         fill((64,63,4),(92,63,6),'gravel'),fill((26,63,-29),(30,63,3),'gray_concrete'),
+         fill((26,63,5),(40,63,7),'light_gray_concrete'), fill((5,63,-5),(23,63,-3),'light_gray_concrete'),
+         fill((-56,63,21),(-27,63,25),'gray_concrete'),fill((-57,63,-3),(-53,63,25),'gray_concrete'),
+         fill((-25,63,-26),(-15,63,-22),'gravel'),
+         *[block(x,63,0,'yellow_terracotta') for x in range(-59,64,3)],
+         *[block(28,63,z,'yellow_terracotta') for z in range(-27,0,3)],
+         *[block(x,63,23,'yellow_terracotta') for x in range(-55,-26,3)],
          *house(-15,7,10,11,'white_terracotta','dark_oak_planks'),
          *house(-26,7,7,9,'light_gray_concrete','smooth_stone'),
          *house(7,7,14,12,'red_terracotta','polished_andesite'),
@@ -164,6 +170,33 @@ for x,z in [(x,z) for x in range(38,87,6) for z in (-35,-29,-11,11,17,23,29) if 
               fill((x-1,69,z-1),(x+1,70,z+1),'spruce_leaves[persistent=true]')]
 for x,z in [(-5,5),(5,5),(23,5),(37,5),(5,-6),(22,-6),(38,-6)]:
     build += [fill((x,64,z),(x,66,z),'dark_oak_fence'), block(x,67,z,'sea_lantern')]
+# Residential loop, diner forecourt and a wooded creek south of town.
+build += [*house(-52,7,9,10,'light_blue_terracotta','dark_oak_planks'),
+          *house(-53,27,10,11,'lime_terracotta','dark_oak_planks'),
+          *house(-37,27,10,11,'stripped_oak_wood','spruce_planks'),
+          *house(9,-37,10,9,'bricks','dark_oak_planks'),
+          *house(33,-38,10,10,'white_terracotta','spruce_planks'),
+          fill((-54,64,19),(-32,64,19),'oak_fence'),
+          fill((-53,64,40),(-27,64,40),'oak_fence'),
+          fill((5,63,-24),(7,63,-8),'light_gray_concrete'),
+          fill((19,64,-22),(20,66,-22),'quartz_block'),
+          fill((10,67,-7),(18,67,-7),'red_concrete'),
+          fill((9,67,-8),(19,67,-8),'white_concrete'),
+          fill((29,63,-7),(39,63,-3),'light_gray_concrete'),
+          fill((-41,64,-7),(-31,64,-3),'short_grass'),
+          villager('neighbor',-34,6,'Сосед','Neighbor'),
+          villager('diner_customer',15,-12,'Посетитель кафе','Diner customer'),
+          villager('club_guest2',16,12,'Посетитель клуба','Club guest')]
+for z in range(-62,77):
+    cx=-46 + round(math.sin((z+19)*.062)*4)
+    # A town-road bridge and a second crossing in the residential loop.
+    build.append(fill((cx-2,62,z),(cx+2,62,z),'water'))
+    if z not in range(-3,7) and z not in range(20,26) and z not in range(7,41):
+        build += [fill((cx-2,63,z),(cx+2,63,z),'air'),block(cx-3,63,z,'mud'),block(cx+3,63,z,'mud')]
+for x in range(-51,-40):
+    build += [block(x,64,-3,'oak_fence'),block(x,64,4,'oak_fence')]
+for x,z in [(-36,-7),(-17,-26),(-3,13),(1,15),(4,21),(24,23),(26,26),(32,20)]:
+    build += [fill((x,64,z),(x,69,z),'oak_log'),fill((x-2,68,z-2),(x+2,70,z+2),'oak_leaves[persistent=true]')]
 # Lawns, curbs, and rolling terrain frame the authored route.
 for x0,x1,z in [(-42,-27,4),(-18,-7,6),(7,22,6),(24,39,6),(7,40,-5)]:
     build += [fill((x0,63,z),(x1,63,z),'smooth_stone')]
@@ -223,6 +256,8 @@ BLUE='[0.12,0.55,1.0]'
 
 def saucer(tag, x, y, z, wreck=False):
     # Swept manta silhouette: each rib narrows and drops toward the green wing tip.
+    if not wreck:
+        return [f'summon wotw:war_machine {x} {y} {z} {{Tags:["wotw_scene","{tag}"],PersistenceRequired:1b,NoGravity:1b,Invulnerable:1b,Silent:1b}}']
     pos=(x,y,z)
     metal='waxed_copper_block' if not wreck else 'oxidized_copper'
     dark='waxed_exposed_cut_copper' if not wreck else 'oxidized_cut_copper'
@@ -412,7 +447,7 @@ stage('Найдите Форрестера на поле (29, 40).','Find Forres
       particles('minecraft:explosion_emitter',19,70,29,1,'0 0 0','0'),snd('entity.generic.explode'),
       villager('field_doc',29,40,'Доктор Форрестер','Dr. Forrester'))
 stage('Старая машина идёт за вами! Вместе с учёным добегите до палатки (50, -24).','The old machine is following! Reach the tent with Forrester (50, -24).',zone(50,64,-24,4),
-      'summon minecraft:marker 35 64 47 {Tags:["tripod","tripod_core"]}',*saucer('tripod',35,73,47),*[display('tripod','deepslate_tiles',(35,64,47),o,(.25,9,.25)) for o in [(-2,0,-.2),(2,0,-.2),(0,0,2.0)]],
+      'summon wotw:old_tripod 35 64 47 {Tags:["wotw_scene","tripod","tripod_core"],Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,Silent:1b}',
       tell('tripod','Форрестер: «У этой три опоры. Похоже, более старая конструкция. Бежим!»','Forrester: “Three supports. Looks like an older design. Run!”'),snd('entity.ravager.roar'))
 stage('Подойдите к кровати в палатке (50, -24).','Go to the bed in the tent (50, -24).',zone(50,64,-24,1.9),
       clear('tripod'), 'tp @e[tag=field_doc,limit=1] 53 65 -24',cp=(51,65,-24))
@@ -485,7 +520,7 @@ for i, (hint, condition) in enumerate(STAGES):
         updates += [f'execute if {match("stage",21)} unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] run give @s {grenade}',
                     f'execute if {match("stage",21)} positioned 19 64 26 unless entity @s[distance=..5] run scoreboard players set @s wotw_throw 0']
     if i == 23:
-        updates += [f'execute if {match("stage",23)} unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37',
+        updates += [f'execute if {match("stage",23)} unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37 ~ 0',
                     f'execute if {match("stage",23)} if entity @e[tag=tripod_core,distance=..3.5] run damage @s 2 minecraft:mob_attack',
                     f'execute if {match("old",23)} if {match("clock","1..120")} as @e[tag=field_doc,limit=1] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 unless entity @a[tag=wotw_protagonist,distance=..3] if block ^ ^ ^.35 air run tp @s ^ ^ ^.35']
     if i == 25:
@@ -493,18 +528,19 @@ for i, (hint, condition) in enumerate(STAGES):
                     f'execute if {match("old",25)} {timer("18..47")} run '+tp('sick_ship',0,-.09,0)]
 fn('story/update', *updates)
 # Broad shoulders, three-color eye and long arms: the silhouette of the 1953 pilot.
-fn('story/pilot', *lens('pilot',14.8,60.8,33.4),
-   *[display('pilot','terracotta',(14.8,60,33.4),o,s) for o,s in [
-       ((-.32,0,-.12),(.64,1.25,.55)),((-.79,1.03,-.12),(.56,.45,.65)),((.23,1.03,-.12),(.56,.45,.65)),
-       ((-.78,.16,-.02),(.20,1.04,.24)),((.58,.16,-.02),(.20,1.04,.24)),((-.77,.14,-.43),(.18,.16,.45)),((.59,.14,-.43),(.18,.16,.45))]],
+fn('story/pilot',
+   'summon wotw:martian_pilot 14.8 60 33.4 {Tags:["wotw_scene","pilot"],PersistenceRequired:1b,Invulnerable:1b,Rotation:[180f,0f]}',
    tell('marsh','Пилот щурится в темноте. Покажите ему топор.','The pilot peers into the dark. Show it your axe.'))
 
 scout=tr('actor.wotw.scout','Марсианский разведчик','Martian scout')
 fn('sandbox/tick',
-   'execute in minecraft:overworld as @a[gamemode=survival] at @s if dimension minecraft:overworld unless entity @e[type=minecraft:phantom,tag=wotw_scout,distance=..96] if predicate wotw:night if predicate wotw:scout_chance positioned ~12 ~14 ~8 if block ~ ~ ~ minecraft:air run function wotw:sandbox/scout')
-fn('sandbox/scout',f"summon minecraft:phantom ~ ~ ~ {{Tags:[\"wotw_scout\"],CustomName:'{scout}',Glowing:1b,Size:2}}")
+   'execute in minecraft:overworld as @a[gamemode=survival] at @s if dimension minecraft:overworld unless entity @e[type=wotw:war_machine,tag=wotw_scout,distance=..96] if predicate wotw:night if predicate wotw:scout_chance positioned ~12 ~14 ~8 if block ~ ~ ~ minecraft:air run function wotw:sandbox/scout')
+fn('sandbox/scout',f"summon wotw:war_machine ~ ~ ~ {{Tags:[\"wotw_scout\"],CustomName:'{scout}',NoGravity:1b}}")
 js(DATA/'predicate/night.json', {'condition':'minecraft:time_check','value':{'min':13000,'max':22999},'period':24000})
 js(DATA/'predicate/scout_chance.json', {'condition':'minecraft:random_chance','chance':.35})
 
+tr('entity.wotw.martian_pilot','Марсианин','Martian pilot')
+tr('entity.wotw.war_machine','Марсианская боевая машина','Martian war machine')
+tr('entity.wotw.old_tripod','Старая тренога','Old Martian tripod')
 for lang, values in LANG.items():
     js(ROOT/f'assets/wotw/lang/{lang}.json',values)

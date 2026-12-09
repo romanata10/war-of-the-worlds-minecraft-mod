@@ -700,10 +700,74 @@ fill 128 192 64 143 255 79 minecraft:air
 fill 128 256 64 143 319 79 minecraft:air
 fill 128 52 64 143 62 79 minecraft:dirt
 fill 128 63 64 143 63 79 minecraft:grass_block
-fill -40 63 -3 105 63 3 minecraft:gray_concrete
-fill -3 63 -47 3 63 46 minecraft:gray_concrete
-fill -39 63 0 104 63 0 minecraft:smooth_quartz
-fill 1 63 -46 1 63 45 minecraft:smooth_quartz
+fill -61 63 -2 69 63 3 minecraft:gray_concrete
+fill 64 63 4 92 63 6 minecraft:gravel
+fill 26 63 -29 30 63 3 minecraft:gray_concrete
+fill 26 63 5 40 63 7 minecraft:light_gray_concrete
+fill 5 63 -5 23 63 -3 minecraft:light_gray_concrete
+fill -56 63 21 -27 63 25 minecraft:gray_concrete
+fill -57 63 -3 -53 63 25 minecraft:gray_concrete
+fill -25 63 -26 -15 63 -22 minecraft:gravel
+setblock -59 63 0 minecraft:yellow_terracotta
+setblock -56 63 0 minecraft:yellow_terracotta
+setblock -53 63 0 minecraft:yellow_terracotta
+setblock -50 63 0 minecraft:yellow_terracotta
+setblock -47 63 0 minecraft:yellow_terracotta
+setblock -44 63 0 minecraft:yellow_terracotta
+setblock -41 63 0 minecraft:yellow_terracotta
+setblock -38 63 0 minecraft:yellow_terracotta
+setblock -35 63 0 minecraft:yellow_terracotta
+setblock -32 63 0 minecraft:yellow_terracotta
+setblock -29 63 0 minecraft:yellow_terracotta
+setblock -26 63 0 minecraft:yellow_terracotta
+setblock -23 63 0 minecraft:yellow_terracotta
+setblock -20 63 0 minecraft:yellow_terracotta
+setblock -17 63 0 minecraft:yellow_terracotta
+setblock -14 63 0 minecraft:yellow_terracotta
+setblock -11 63 0 minecraft:yellow_terracotta
+setblock -8 63 0 minecraft:yellow_terracotta
+setblock -5 63 0 minecraft:yellow_terracotta
+setblock -2 63 0 minecraft:yellow_terracotta
+setblock 1 63 0 minecraft:yellow_terracotta
+setblock 4 63 0 minecraft:yellow_terracotta
+setblock 7 63 0 minecraft:yellow_terracotta
+setblock 10 63 0 minecraft:yellow_terracotta
+setblock 13 63 0 minecraft:yellow_terracotta
+setblock 16 63 0 minecraft:yellow_terracotta
+setblock 19 63 0 minecraft:yellow_terracotta
+setblock 22 63 0 minecraft:yellow_terracotta
+setblock 25 63 0 minecraft:yellow_terracotta
+setblock 28 63 0 minecraft:yellow_terracotta
+setblock 31 63 0 minecraft:yellow_terracotta
+setblock 34 63 0 minecraft:yellow_terracotta
+setblock 37 63 0 minecraft:yellow_terracotta
+setblock 40 63 0 minecraft:yellow_terracotta
+setblock 43 63 0 minecraft:yellow_terracotta
+setblock 46 63 0 minecraft:yellow_terracotta
+setblock 49 63 0 minecraft:yellow_terracotta
+setblock 52 63 0 minecraft:yellow_terracotta
+setblock 55 63 0 minecraft:yellow_terracotta
+setblock 58 63 0 minecraft:yellow_terracotta
+setblock 61 63 0 minecraft:yellow_terracotta
+setblock 28 63 -27 minecraft:yellow_terracotta
+setblock 28 63 -24 minecraft:yellow_terracotta
+setblock 28 63 -21 minecraft:yellow_terracotta
+setblock 28 63 -18 minecraft:yellow_terracotta
+setblock 28 63 -15 minecraft:yellow_terracotta
+setblock 28 63 -12 minecraft:yellow_terracotta
+setblock 28 63 -9 minecraft:yellow_terracotta
+setblock 28 63 -6 minecraft:yellow_terracotta
+setblock 28 63 -3 minecraft:yellow_terracotta
+setblock -55 63 23 minecraft:yellow_terracotta
+setblock -52 63 23 minecraft:yellow_terracotta
+setblock -49 63 23 minecraft:yellow_terracotta
+setblock -46 63 23 minecraft:yellow_terracotta
+setblock -43 63 23 minecraft:yellow_terracotta
+setblock -40 63 23 minecraft:yellow_terracotta
+setblock -37 63 23 minecraft:yellow_terracotta
+setblock -34 63 23 minecraft:yellow_terracotta
+setblock -31 63 23 minecraft:yellow_terracotta
+setblock -28 63 23 minecraft:yellow_terracotta
 fill -15 63 7 -5 63 18 minecraft:oak_planks
 fill -15 64 7 -5 67 18 minecraft:white_terracotta hollow
 fill -14 64 8 -6 67 17 minecraft:air
@@ -1168,6 +1232,619 @@ fill 22 64 -6 22 66 -6 minecraft:dark_oak_fence
 setblock 22 67 -6 minecraft:sea_lantern
 fill 38 64 -6 38 66 -6 minecraft:dark_oak_fence
 setblock 38 67 -6 minecraft:sea_lantern
+fill -52 63 7 -43 63 17 minecraft:oak_planks
+fill -52 64 7 -43 67 17 minecraft:light_blue_terracotta hollow
+fill -51 64 8 -44 67 16 minecraft:air
+fill -50 65 7 -48 66 7 minecraft:glass_pane
+fill -47 65 7 -45 66 7 minecraft:glass_pane
+setblock -48 64 7 minecraft:spruce_door[facing=north,half=lower]
+setblock -48 65 7 minecraft:spruce_door[facing=north,half=upper]
+fill -50 63 5 -46 63 6 minecraft:smooth_stone
+setblock -49 64 6 minecraft:stone_bricks
+setblock -49 65 6 minecraft:lantern[hanging=false]
+fill -52 65 13 -52 66 15 minecraft:glass_pane
+fill -43 65 13 -43 66 15 minecraft:glass_pane
+fill -53 68 6 -53 68 18 minecraft:dark_oak_stairs[facing=east]
+fill -42 68 6 -42 68 18 minecraft:dark_oak_stairs[facing=west]
+fill -52 68 7 -43 68 17 minecraft:dark_oak_planks
+fill -52 69 6 -52 69 18 minecraft:dark_oak_stairs[facing=east]
+fill -43 69 6 -43 69 18 minecraft:dark_oak_stairs[facing=west]
+fill -51 69 7 -44 69 17 minecraft:dark_oak_planks
+fill -51 70 6 -51 70 18 minecraft:dark_oak_stairs[facing=east]
+fill -44 70 6 -44 70 18 minecraft:dark_oak_stairs[facing=west]
+fill -50 70 7 -45 70 17 minecraft:dark_oak_planks
+fill -50 71 6 -50 71 18 minecraft:dark_oak_stairs[facing=east]
+fill -45 71 6 -45 71 18 minecraft:dark_oak_stairs[facing=west]
+fill -49 71 7 -46 71 17 minecraft:dark_oak_planks
+fill -49 72 6 -49 72 18 minecraft:dark_oak_stairs[facing=east]
+fill -46 72 6 -46 72 18 minecraft:dark_oak_stairs[facing=west]
+fill -48 72 7 -47 72 17 minecraft:dark_oak_planks
+setblock -46 67 9 minecraft:sea_lantern
+fill -53 63 27 -43 63 38 minecraft:oak_planks
+fill -53 64 27 -43 67 38 minecraft:lime_terracotta hollow
+fill -52 64 28 -44 67 37 minecraft:air
+fill -51 65 27 -49 66 27 minecraft:glass_pane
+fill -47 65 27 -45 66 27 minecraft:glass_pane
+setblock -48 64 27 minecraft:spruce_door[facing=north,half=lower]
+setblock -48 65 27 minecraft:spruce_door[facing=north,half=upper]
+fill -50 63 25 -46 63 26 minecraft:smooth_stone
+setblock -49 64 26 minecraft:stone_bricks
+setblock -49 65 26 minecraft:lantern[hanging=false]
+fill -53 65 34 -53 66 36 minecraft:glass_pane
+fill -43 65 34 -43 66 36 minecraft:glass_pane
+fill -54 68 26 -54 68 39 minecraft:dark_oak_stairs[facing=east]
+fill -42 68 26 -42 68 39 minecraft:dark_oak_stairs[facing=west]
+fill -53 68 27 -43 68 38 minecraft:dark_oak_planks
+fill -53 69 26 -53 69 39 minecraft:dark_oak_stairs[facing=east]
+fill -43 69 26 -43 69 39 minecraft:dark_oak_stairs[facing=west]
+fill -52 69 27 -44 69 38 minecraft:dark_oak_planks
+fill -52 70 26 -52 70 39 minecraft:dark_oak_stairs[facing=east]
+fill -44 70 26 -44 70 39 minecraft:dark_oak_stairs[facing=west]
+fill -51 70 27 -45 70 38 minecraft:dark_oak_planks
+fill -51 71 26 -51 71 39 minecraft:dark_oak_stairs[facing=east]
+fill -45 71 26 -45 71 39 minecraft:dark_oak_stairs[facing=west]
+fill -50 71 27 -46 71 38 minecraft:dark_oak_planks
+fill -50 72 26 -50 72 39 minecraft:dark_oak_stairs[facing=east]
+fill -46 72 26 -46 72 39 minecraft:dark_oak_stairs[facing=west]
+fill -49 72 27 -47 72 38 minecraft:dark_oak_planks
+setblock -46 67 29 minecraft:sea_lantern
+fill -37 63 27 -27 63 38 minecraft:oak_planks
+fill -37 64 27 -27 67 38 minecraft:stripped_oak_wood hollow
+fill -36 64 28 -28 67 37 minecraft:air
+fill -35 65 27 -33 66 27 minecraft:glass_pane
+fill -31 65 27 -29 66 27 minecraft:glass_pane
+setblock -32 64 27 minecraft:spruce_door[facing=north,half=lower]
+setblock -32 65 27 minecraft:spruce_door[facing=north,half=upper]
+fill -34 63 25 -30 63 26 minecraft:smooth_stone
+setblock -33 64 26 minecraft:stone_bricks
+setblock -33 65 26 minecraft:lantern[hanging=false]
+fill -37 65 34 -37 66 36 minecraft:glass_pane
+fill -27 65 34 -27 66 36 minecraft:glass_pane
+fill -38 68 26 -38 68 39 minecraft:spruce_stairs[facing=east]
+fill -26 68 26 -26 68 39 minecraft:spruce_stairs[facing=west]
+fill -37 68 27 -27 68 38 minecraft:spruce_planks
+fill -37 69 26 -37 69 39 minecraft:spruce_stairs[facing=east]
+fill -27 69 26 -27 69 39 minecraft:spruce_stairs[facing=west]
+fill -36 69 27 -28 69 38 minecraft:spruce_planks
+fill -36 70 26 -36 70 39 minecraft:spruce_stairs[facing=east]
+fill -28 70 26 -28 70 39 minecraft:spruce_stairs[facing=west]
+fill -35 70 27 -29 70 38 minecraft:spruce_planks
+fill -35 71 26 -35 71 39 minecraft:spruce_stairs[facing=east]
+fill -29 71 26 -29 71 39 minecraft:spruce_stairs[facing=west]
+fill -34 71 27 -30 71 38 minecraft:spruce_planks
+fill -34 72 26 -34 72 39 minecraft:spruce_stairs[facing=east]
+fill -30 72 26 -30 72 39 minecraft:spruce_stairs[facing=west]
+fill -33 72 27 -31 72 38 minecraft:spruce_planks
+setblock -30 67 29 minecraft:sea_lantern
+fill 9 63 -37 19 63 -28 minecraft:oak_planks
+fill 9 64 -37 19 67 -28 minecraft:bricks hollow
+fill 10 64 -36 18 67 -29 minecraft:air
+fill 11 65 -37 13 66 -37 minecraft:glass_pane
+fill 15 65 -37 17 66 -37 minecraft:glass_pane
+setblock 14 64 -37 minecraft:spruce_door[facing=north,half=lower]
+setblock 14 65 -37 minecraft:spruce_door[facing=north,half=upper]
+fill 12 63 -39 16 63 -38 minecraft:smooth_stone
+setblock 13 64 -38 minecraft:stone_bricks
+setblock 13 65 -38 minecraft:lantern[hanging=false]
+fill 9 65 -32 9 66 -30 minecraft:glass_pane
+fill 19 65 -32 19 66 -30 minecraft:glass_pane
+fill 8 68 -38 8 68 -27 minecraft:dark_oak_stairs[facing=east]
+fill 20 68 -38 20 68 -27 minecraft:dark_oak_stairs[facing=west]
+fill 9 68 -37 19 68 -28 minecraft:dark_oak_planks
+fill 9 69 -38 9 69 -27 minecraft:dark_oak_stairs[facing=east]
+fill 19 69 -38 19 69 -27 minecraft:dark_oak_stairs[facing=west]
+fill 10 69 -37 18 69 -28 minecraft:dark_oak_planks
+fill 10 70 -38 10 70 -27 minecraft:dark_oak_stairs[facing=east]
+fill 18 70 -38 18 70 -27 minecraft:dark_oak_stairs[facing=west]
+fill 11 70 -37 17 70 -28 minecraft:dark_oak_planks
+fill 11 71 -38 11 71 -27 minecraft:dark_oak_stairs[facing=east]
+fill 17 71 -38 17 71 -27 minecraft:dark_oak_stairs[facing=west]
+fill 12 71 -37 16 71 -28 minecraft:dark_oak_planks
+fill 12 72 -38 12 72 -27 minecraft:dark_oak_stairs[facing=east]
+fill 16 72 -38 16 72 -27 minecraft:dark_oak_stairs[facing=west]
+fill 13 72 -37 15 72 -28 minecraft:dark_oak_planks
+setblock 16 67 -35 minecraft:sea_lantern
+fill 33 63 -38 43 63 -28 minecraft:oak_planks
+fill 33 64 -38 43 67 -28 minecraft:white_terracotta hollow
+fill 34 64 -37 42 67 -29 minecraft:air
+fill 35 65 -38 37 66 -38 minecraft:glass_pane
+fill 39 65 -38 41 66 -38 minecraft:glass_pane
+setblock 38 64 -38 minecraft:spruce_door[facing=north,half=lower]
+setblock 38 65 -38 minecraft:spruce_door[facing=north,half=upper]
+fill 36 63 -40 40 63 -39 minecraft:smooth_stone
+setblock 37 64 -39 minecraft:stone_bricks
+setblock 37 65 -39 minecraft:lantern[hanging=false]
+fill 33 65 -32 33 66 -30 minecraft:glass_pane
+fill 43 65 -32 43 66 -30 minecraft:glass_pane
+fill 32 68 -39 32 68 -27 minecraft:spruce_stairs[facing=east]
+fill 44 68 -39 44 68 -27 minecraft:spruce_stairs[facing=west]
+fill 33 68 -38 43 68 -28 minecraft:spruce_planks
+fill 33 69 -39 33 69 -27 minecraft:spruce_stairs[facing=east]
+fill 43 69 -39 43 69 -27 minecraft:spruce_stairs[facing=west]
+fill 34 69 -38 42 69 -28 minecraft:spruce_planks
+fill 34 70 -39 34 70 -27 minecraft:spruce_stairs[facing=east]
+fill 42 70 -39 42 70 -27 minecraft:spruce_stairs[facing=west]
+fill 35 70 -38 41 70 -28 minecraft:spruce_planks
+fill 35 71 -39 35 71 -27 minecraft:spruce_stairs[facing=east]
+fill 41 71 -39 41 71 -27 minecraft:spruce_stairs[facing=west]
+fill 36 71 -38 40 71 -28 minecraft:spruce_planks
+fill 36 72 -39 36 72 -27 minecraft:spruce_stairs[facing=east]
+fill 40 72 -39 40 72 -27 minecraft:spruce_stairs[facing=west]
+fill 37 72 -38 39 72 -28 minecraft:spruce_planks
+setblock 40 67 -36 minecraft:sea_lantern
+fill -54 64 19 -32 64 19 minecraft:oak_fence
+fill -53 64 40 -27 64 40 minecraft:oak_fence
+fill 5 63 -24 7 63 -8 minecraft:light_gray_concrete
+fill 19 64 -22 20 66 -22 minecraft:quartz_block
+fill 10 67 -7 18 67 -7 minecraft:red_concrete
+fill 9 67 -8 19 67 -8 minecraft:white_concrete
+fill 29 63 -7 39 63 -3 minecraft:light_gray_concrete
+fill -41 64 -7 -31 64 -3 minecraft:short_grass
+summon minecraft:villager -34 64 6 {Tags:["wotw_scene","neighbor"],CustomName:'{"translate":"actor.wotw.neighbor"}',CustomNameVisible:1b,PersistenceRequired:1b,NoAI:1b,Silent:1b,Invulnerable:1b}
+summon minecraft:villager 15 64 -12 {Tags:["wotw_scene","diner_customer"],CustomName:'{"translate":"actor.wotw.diner_customer"}',CustomNameVisible:1b,PersistenceRequired:1b,NoAI:1b,Silent:1b,Invulnerable:1b}
+summon minecraft:villager 16 64 12 {Tags:["wotw_scene","club_guest2"],CustomName:'{"translate":"actor.wotw.club_guest2"}',CustomNameVisible:1b,PersistenceRequired:1b,NoAI:1b,Silent:1b,Invulnerable:1b}
+fill -50 62 -62 -46 62 -62 minecraft:water
+fill -50 63 -62 -46 63 -62 minecraft:air
+setblock -51 63 -62 minecraft:mud
+setblock -45 63 -62 minecraft:mud
+fill -50 62 -61 -46 62 -61 minecraft:water
+fill -50 63 -61 -46 63 -61 minecraft:air
+setblock -51 63 -61 minecraft:mud
+setblock -45 63 -61 minecraft:mud
+fill -50 62 -60 -46 62 -60 minecraft:water
+fill -50 63 -60 -46 63 -60 minecraft:air
+setblock -51 63 -60 minecraft:mud
+setblock -45 63 -60 minecraft:mud
+fill -50 62 -59 -46 62 -59 minecraft:water
+fill -50 63 -59 -46 63 -59 minecraft:air
+setblock -51 63 -59 minecraft:mud
+setblock -45 63 -59 minecraft:mud
+fill -51 62 -58 -47 62 -58 minecraft:water
+fill -51 63 -58 -47 63 -58 minecraft:air
+setblock -52 63 -58 minecraft:mud
+setblock -46 63 -58 minecraft:mud
+fill -51 62 -57 -47 62 -57 minecraft:water
+fill -51 63 -57 -47 63 -57 minecraft:air
+setblock -52 63 -57 minecraft:mud
+setblock -46 63 -57 minecraft:mud
+fill -51 62 -56 -47 62 -56 minecraft:water
+fill -51 63 -56 -47 63 -56 minecraft:air
+setblock -52 63 -56 minecraft:mud
+setblock -46 63 -56 minecraft:mud
+fill -51 62 -55 -47 62 -55 minecraft:water
+fill -51 63 -55 -47 63 -55 minecraft:air
+setblock -52 63 -55 minecraft:mud
+setblock -46 63 -55 minecraft:mud
+fill -51 62 -54 -47 62 -54 minecraft:water
+fill -51 63 -54 -47 63 -54 minecraft:air
+setblock -52 63 -54 minecraft:mud
+setblock -46 63 -54 minecraft:mud
+fill -51 62 -53 -47 62 -53 minecraft:water
+fill -51 63 -53 -47 63 -53 minecraft:air
+setblock -52 63 -53 minecraft:mud
+setblock -46 63 -53 minecraft:mud
+fill -52 62 -52 -48 62 -52 minecraft:water
+fill -52 63 -52 -48 63 -52 minecraft:air
+setblock -53 63 -52 minecraft:mud
+setblock -47 63 -52 minecraft:mud
+fill -52 62 -51 -48 62 -51 minecraft:water
+fill -52 63 -51 -48 63 -51 minecraft:air
+setblock -53 63 -51 minecraft:mud
+setblock -47 63 -51 minecraft:mud
+fill -52 62 -50 -48 62 -50 minecraft:water
+fill -52 63 -50 -48 63 -50 minecraft:air
+setblock -53 63 -50 minecraft:mud
+setblock -47 63 -50 minecraft:mud
+fill -52 62 -49 -48 62 -49 minecraft:water
+fill -52 63 -49 -48 63 -49 minecraft:air
+setblock -53 63 -49 minecraft:mud
+setblock -47 63 -49 minecraft:mud
+fill -52 62 -48 -48 62 -48 minecraft:water
+fill -52 63 -48 -48 63 -48 minecraft:air
+setblock -53 63 -48 minecraft:mud
+setblock -47 63 -48 minecraft:mud
+fill -52 62 -47 -48 62 -47 minecraft:water
+fill -52 63 -47 -48 63 -47 minecraft:air
+setblock -53 63 -47 minecraft:mud
+setblock -47 63 -47 minecraft:mud
+fill -52 62 -46 -48 62 -46 minecraft:water
+fill -52 63 -46 -48 63 -46 minecraft:air
+setblock -53 63 -46 minecraft:mud
+setblock -47 63 -46 minecraft:mud
+fill -52 62 -45 -48 62 -45 minecraft:water
+fill -52 63 -45 -48 63 -45 minecraft:air
+setblock -53 63 -45 minecraft:mud
+setblock -47 63 -45 minecraft:mud
+fill -52 62 -44 -48 62 -44 minecraft:water
+fill -52 63 -44 -48 63 -44 minecraft:air
+setblock -53 63 -44 minecraft:mud
+setblock -47 63 -44 minecraft:mud
+fill -52 62 -43 -48 62 -43 minecraft:water
+fill -52 63 -43 -48 63 -43 minecraft:air
+setblock -53 63 -43 minecraft:mud
+setblock -47 63 -43 minecraft:mud
+fill -52 62 -42 -48 62 -42 minecraft:water
+fill -52 63 -42 -48 63 -42 minecraft:air
+setblock -53 63 -42 minecraft:mud
+setblock -47 63 -42 minecraft:mud
+fill -52 62 -41 -48 62 -41 minecraft:water
+fill -52 63 -41 -48 63 -41 minecraft:air
+setblock -53 63 -41 minecraft:mud
+setblock -47 63 -41 minecraft:mud
+fill -52 62 -40 -48 62 -40 minecraft:water
+fill -52 63 -40 -48 63 -40 minecraft:air
+setblock -53 63 -40 minecraft:mud
+setblock -47 63 -40 minecraft:mud
+fill -52 62 -39 -48 62 -39 minecraft:water
+fill -52 63 -39 -48 63 -39 minecraft:air
+setblock -53 63 -39 minecraft:mud
+setblock -47 63 -39 minecraft:mud
+fill -52 62 -38 -48 62 -38 minecraft:water
+fill -52 63 -38 -48 63 -38 minecraft:air
+setblock -53 63 -38 minecraft:mud
+setblock -47 63 -38 minecraft:mud
+fill -52 62 -37 -48 62 -37 minecraft:water
+fill -52 63 -37 -48 63 -37 minecraft:air
+setblock -53 63 -37 minecraft:mud
+setblock -47 63 -37 minecraft:mud
+fill -51 62 -36 -47 62 -36 minecraft:water
+fill -51 63 -36 -47 63 -36 minecraft:air
+setblock -52 63 -36 minecraft:mud
+setblock -46 63 -36 minecraft:mud
+fill -51 62 -35 -47 62 -35 minecraft:water
+fill -51 63 -35 -47 63 -35 minecraft:air
+setblock -52 63 -35 minecraft:mud
+setblock -46 63 -35 minecraft:mud
+fill -51 62 -34 -47 62 -34 minecraft:water
+fill -51 63 -34 -47 63 -34 minecraft:air
+setblock -52 63 -34 minecraft:mud
+setblock -46 63 -34 minecraft:mud
+fill -51 62 -33 -47 62 -33 minecraft:water
+fill -51 63 -33 -47 63 -33 minecraft:air
+setblock -52 63 -33 minecraft:mud
+setblock -46 63 -33 minecraft:mud
+fill -51 62 -32 -47 62 -32 minecraft:water
+fill -51 63 -32 -47 63 -32 minecraft:air
+setblock -52 63 -32 minecraft:mud
+setblock -46 63 -32 minecraft:mud
+fill -51 62 -31 -47 62 -31 minecraft:water
+fill -51 63 -31 -47 63 -31 minecraft:air
+setblock -52 63 -31 minecraft:mud
+setblock -46 63 -31 minecraft:mud
+fill -51 62 -30 -47 62 -30 minecraft:water
+fill -51 63 -30 -47 63 -30 minecraft:air
+setblock -52 63 -30 minecraft:mud
+setblock -46 63 -30 minecraft:mud
+fill -50 62 -29 -46 62 -29 minecraft:water
+fill -50 63 -29 -46 63 -29 minecraft:air
+setblock -51 63 -29 minecraft:mud
+setblock -45 63 -29 minecraft:mud
+fill -50 62 -28 -46 62 -28 minecraft:water
+fill -50 63 -28 -46 63 -28 minecraft:air
+setblock -51 63 -28 minecraft:mud
+setblock -45 63 -28 minecraft:mud
+fill -50 62 -27 -46 62 -27 minecraft:water
+fill -50 63 -27 -46 63 -27 minecraft:air
+setblock -51 63 -27 minecraft:mud
+setblock -45 63 -27 minecraft:mud
+fill -50 62 -26 -46 62 -26 minecraft:water
+fill -50 63 -26 -46 63 -26 minecraft:air
+setblock -51 63 -26 minecraft:mud
+setblock -45 63 -26 minecraft:mud
+fill -49 62 -25 -45 62 -25 minecraft:water
+fill -49 63 -25 -45 63 -25 minecraft:air
+setblock -50 63 -25 minecraft:mud
+setblock -44 63 -25 minecraft:mud
+fill -49 62 -24 -45 62 -24 minecraft:water
+fill -49 63 -24 -45 63 -24 minecraft:air
+setblock -50 63 -24 minecraft:mud
+setblock -44 63 -24 minecraft:mud
+fill -49 62 -23 -45 62 -23 minecraft:water
+fill -49 63 -23 -45 63 -23 minecraft:air
+setblock -50 63 -23 minecraft:mud
+setblock -44 63 -23 minecraft:mud
+fill -49 62 -22 -45 62 -22 minecraft:water
+fill -49 63 -22 -45 63 -22 minecraft:air
+setblock -50 63 -22 minecraft:mud
+setblock -44 63 -22 minecraft:mud
+fill -48 62 -21 -44 62 -21 minecraft:water
+fill -48 63 -21 -44 63 -21 minecraft:air
+setblock -49 63 -21 minecraft:mud
+setblock -43 63 -21 minecraft:mud
+fill -48 62 -20 -44 62 -20 minecraft:water
+fill -48 63 -20 -44 63 -20 minecraft:air
+setblock -49 63 -20 minecraft:mud
+setblock -43 63 -20 minecraft:mud
+fill -48 62 -19 -44 62 -19 minecraft:water
+fill -48 63 -19 -44 63 -19 minecraft:air
+setblock -49 63 -19 minecraft:mud
+setblock -43 63 -19 minecraft:mud
+fill -48 62 -18 -44 62 -18 minecraft:water
+fill -48 63 -18 -44 63 -18 minecraft:air
+setblock -49 63 -18 minecraft:mud
+setblock -43 63 -18 minecraft:mud
+fill -48 62 -17 -44 62 -17 minecraft:water
+fill -48 63 -17 -44 63 -17 minecraft:air
+setblock -49 63 -17 minecraft:mud
+setblock -43 63 -17 minecraft:mud
+fill -47 62 -16 -43 62 -16 minecraft:water
+fill -47 63 -16 -43 63 -16 minecraft:air
+setblock -48 63 -16 minecraft:mud
+setblock -42 63 -16 minecraft:mud
+fill -47 62 -15 -43 62 -15 minecraft:water
+fill -47 63 -15 -43 63 -15 minecraft:air
+setblock -48 63 -15 minecraft:mud
+setblock -42 63 -15 minecraft:mud
+fill -47 62 -14 -43 62 -14 minecraft:water
+fill -47 63 -14 -43 63 -14 minecraft:air
+setblock -48 63 -14 minecraft:mud
+setblock -42 63 -14 minecraft:mud
+fill -47 62 -13 -43 62 -13 minecraft:water
+fill -47 63 -13 -43 63 -13 minecraft:air
+setblock -48 63 -13 minecraft:mud
+setblock -42 63 -13 minecraft:mud
+fill -46 62 -12 -42 62 -12 minecraft:water
+fill -46 63 -12 -42 63 -12 minecraft:air
+setblock -47 63 -12 minecraft:mud
+setblock -41 63 -12 minecraft:mud
+fill -46 62 -11 -42 62 -11 minecraft:water
+fill -46 63 -11 -42 63 -11 minecraft:air
+setblock -47 63 -11 minecraft:mud
+setblock -41 63 -11 minecraft:mud
+fill -46 62 -10 -42 62 -10 minecraft:water
+fill -46 63 -10 -42 63 -10 minecraft:air
+setblock -47 63 -10 minecraft:mud
+setblock -41 63 -10 minecraft:mud
+fill -46 62 -9 -42 62 -9 minecraft:water
+fill -46 63 -9 -42 63 -9 minecraft:air
+setblock -47 63 -9 minecraft:mud
+setblock -41 63 -9 minecraft:mud
+fill -45 62 -8 -41 62 -8 minecraft:water
+fill -45 63 -8 -41 63 -8 minecraft:air
+setblock -46 63 -8 minecraft:mud
+setblock -40 63 -8 minecraft:mud
+fill -45 62 -7 -41 62 -7 minecraft:water
+fill -45 63 -7 -41 63 -7 minecraft:air
+setblock -46 63 -7 minecraft:mud
+setblock -40 63 -7 minecraft:mud
+fill -45 62 -6 -41 62 -6 minecraft:water
+fill -45 63 -6 -41 63 -6 minecraft:air
+setblock -46 63 -6 minecraft:mud
+setblock -40 63 -6 minecraft:mud
+fill -45 62 -5 -41 62 -5 minecraft:water
+fill -45 63 -5 -41 63 -5 minecraft:air
+setblock -46 63 -5 minecraft:mud
+setblock -40 63 -5 minecraft:mud
+fill -45 62 -4 -41 62 -4 minecraft:water
+fill -45 63 -4 -41 63 -4 minecraft:air
+setblock -46 63 -4 minecraft:mud
+setblock -40 63 -4 minecraft:mud
+fill -45 62 -3 -41 62 -3 minecraft:water
+fill -45 62 -2 -41 62 -2 minecraft:water
+fill -44 62 -1 -40 62 -1 minecraft:water
+fill -44 62 0 -40 62 0 minecraft:water
+fill -44 62 1 -40 62 1 minecraft:water
+fill -44 62 2 -40 62 2 minecraft:water
+fill -44 62 3 -40 62 3 minecraft:water
+fill -44 62 4 -40 62 4 minecraft:water
+fill -44 62 5 -40 62 5 minecraft:water
+fill -44 62 6 -40 62 6 minecraft:water
+fill -44 62 7 -40 62 7 minecraft:water
+fill -44 62 8 -40 62 8 minecraft:water
+fill -44 62 9 -40 62 9 minecraft:water
+fill -44 62 10 -40 62 10 minecraft:water
+fill -44 62 11 -40 62 11 minecraft:water
+fill -44 62 12 -40 62 12 minecraft:water
+fill -44 62 13 -40 62 13 minecraft:water
+fill -44 62 14 -40 62 14 minecraft:water
+fill -45 62 15 -41 62 15 minecraft:water
+fill -45 62 16 -41 62 16 minecraft:water
+fill -45 62 17 -41 62 17 minecraft:water
+fill -45 62 18 -41 62 18 minecraft:water
+fill -45 62 19 -41 62 19 minecraft:water
+fill -45 62 20 -41 62 20 minecraft:water
+fill -46 62 21 -42 62 21 minecraft:water
+fill -46 62 22 -42 62 22 minecraft:water
+fill -46 62 23 -42 62 23 minecraft:water
+fill -46 62 24 -42 62 24 minecraft:water
+fill -46 62 25 -42 62 25 minecraft:water
+fill -47 62 26 -43 62 26 minecraft:water
+fill -47 62 27 -43 62 27 minecraft:water
+fill -47 62 28 -43 62 28 minecraft:water
+fill -47 62 29 -43 62 29 minecraft:water
+fill -48 62 30 -44 62 30 minecraft:water
+fill -48 62 31 -44 62 31 minecraft:water
+fill -48 62 32 -44 62 32 minecraft:water
+fill -48 62 33 -44 62 33 minecraft:water
+fill -49 62 34 -45 62 34 minecraft:water
+fill -49 62 35 -45 62 35 minecraft:water
+fill -49 62 36 -45 62 36 minecraft:water
+fill -49 62 37 -45 62 37 minecraft:water
+fill -50 62 38 -46 62 38 minecraft:water
+fill -50 62 39 -46 62 39 minecraft:water
+fill -50 62 40 -46 62 40 minecraft:water
+fill -50 62 41 -46 62 41 minecraft:water
+fill -50 63 41 -46 63 41 minecraft:air
+setblock -51 63 41 minecraft:mud
+setblock -45 63 41 minecraft:mud
+fill -50 62 42 -46 62 42 minecraft:water
+fill -50 63 42 -46 63 42 minecraft:air
+setblock -51 63 42 minecraft:mud
+setblock -45 63 42 minecraft:mud
+fill -51 62 43 -47 62 43 minecraft:water
+fill -51 63 43 -47 63 43 minecraft:air
+setblock -52 63 43 minecraft:mud
+setblock -46 63 43 minecraft:mud
+fill -51 62 44 -47 62 44 minecraft:water
+fill -51 63 44 -47 63 44 minecraft:air
+setblock -52 63 44 minecraft:mud
+setblock -46 63 44 minecraft:mud
+fill -51 62 45 -47 62 45 minecraft:water
+fill -51 63 45 -47 63 45 minecraft:air
+setblock -52 63 45 minecraft:mud
+setblock -46 63 45 minecraft:mud
+fill -51 62 46 -47 62 46 minecraft:water
+fill -51 63 46 -47 63 46 minecraft:air
+setblock -52 63 46 minecraft:mud
+setblock -46 63 46 minecraft:mud
+fill -51 62 47 -47 62 47 minecraft:water
+fill -51 63 47 -47 63 47 minecraft:air
+setblock -52 63 47 minecraft:mud
+setblock -46 63 47 minecraft:mud
+fill -51 62 48 -47 62 48 minecraft:water
+fill -51 63 48 -47 63 48 minecraft:air
+setblock -52 63 48 minecraft:mud
+setblock -46 63 48 minecraft:mud
+fill -52 62 49 -48 62 49 minecraft:water
+fill -52 63 49 -48 63 49 minecraft:air
+setblock -53 63 49 minecraft:mud
+setblock -47 63 49 minecraft:mud
+fill -52 62 50 -48 62 50 minecraft:water
+fill -52 63 50 -48 63 50 minecraft:air
+setblock -53 63 50 minecraft:mud
+setblock -47 63 50 minecraft:mud
+fill -52 62 51 -48 62 51 minecraft:water
+fill -52 63 51 -48 63 51 minecraft:air
+setblock -53 63 51 minecraft:mud
+setblock -47 63 51 minecraft:mud
+fill -52 62 52 -48 62 52 minecraft:water
+fill -52 63 52 -48 63 52 minecraft:air
+setblock -53 63 52 minecraft:mud
+setblock -47 63 52 minecraft:mud
+fill -52 62 53 -48 62 53 minecraft:water
+fill -52 63 53 -48 63 53 minecraft:air
+setblock -53 63 53 minecraft:mud
+setblock -47 63 53 minecraft:mud
+fill -52 62 54 -48 62 54 minecraft:water
+fill -52 63 54 -48 63 54 minecraft:air
+setblock -53 63 54 minecraft:mud
+setblock -47 63 54 minecraft:mud
+fill -52 62 55 -48 62 55 minecraft:water
+fill -52 63 55 -48 63 55 minecraft:air
+setblock -53 63 55 minecraft:mud
+setblock -47 63 55 minecraft:mud
+fill -52 62 56 -48 62 56 minecraft:water
+fill -52 63 56 -48 63 56 minecraft:air
+setblock -53 63 56 minecraft:mud
+setblock -47 63 56 minecraft:mud
+fill -52 62 57 -48 62 57 minecraft:water
+fill -52 63 57 -48 63 57 minecraft:air
+setblock -53 63 57 minecraft:mud
+setblock -47 63 57 minecraft:mud
+fill -52 62 58 -48 62 58 minecraft:water
+fill -52 63 58 -48 63 58 minecraft:air
+setblock -53 63 58 minecraft:mud
+setblock -47 63 58 minecraft:mud
+fill -52 62 59 -48 62 59 minecraft:water
+fill -52 63 59 -48 63 59 minecraft:air
+setblock -53 63 59 minecraft:mud
+setblock -47 63 59 minecraft:mud
+fill -52 62 60 -48 62 60 minecraft:water
+fill -52 63 60 -48 63 60 minecraft:air
+setblock -53 63 60 minecraft:mud
+setblock -47 63 60 minecraft:mud
+fill -52 62 61 -48 62 61 minecraft:water
+fill -52 63 61 -48 63 61 minecraft:air
+setblock -53 63 61 minecraft:mud
+setblock -47 63 61 minecraft:mud
+fill -52 62 62 -48 62 62 minecraft:water
+fill -52 63 62 -48 63 62 minecraft:air
+setblock -53 63 62 minecraft:mud
+setblock -47 63 62 minecraft:mud
+fill -52 62 63 -48 62 63 minecraft:water
+fill -52 63 63 -48 63 63 minecraft:air
+setblock -53 63 63 minecraft:mud
+setblock -47 63 63 minecraft:mud
+fill -52 62 64 -48 62 64 minecraft:water
+fill -52 63 64 -48 63 64 minecraft:air
+setblock -53 63 64 minecraft:mud
+setblock -47 63 64 minecraft:mud
+fill -52 62 65 -48 62 65 minecraft:water
+fill -52 63 65 -48 63 65 minecraft:air
+setblock -53 63 65 minecraft:mud
+setblock -47 63 65 minecraft:mud
+fill -51 62 66 -47 62 66 minecraft:water
+fill -51 63 66 -47 63 66 minecraft:air
+setblock -52 63 66 minecraft:mud
+setblock -46 63 66 minecraft:mud
+fill -51 62 67 -47 62 67 minecraft:water
+fill -51 63 67 -47 63 67 minecraft:air
+setblock -52 63 67 minecraft:mud
+setblock -46 63 67 minecraft:mud
+fill -51 62 68 -47 62 68 minecraft:water
+fill -51 63 68 -47 63 68 minecraft:air
+setblock -52 63 68 minecraft:mud
+setblock -46 63 68 minecraft:mud
+fill -51 62 69 -47 62 69 minecraft:water
+fill -51 63 69 -47 63 69 minecraft:air
+setblock -52 63 69 minecraft:mud
+setblock -46 63 69 minecraft:mud
+fill -51 62 70 -47 62 70 minecraft:water
+fill -51 63 70 -47 63 70 minecraft:air
+setblock -52 63 70 minecraft:mud
+setblock -46 63 70 minecraft:mud
+fill -51 62 71 -47 62 71 minecraft:water
+fill -51 63 71 -47 63 71 minecraft:air
+setblock -52 63 71 minecraft:mud
+setblock -46 63 71 minecraft:mud
+fill -50 62 72 -46 62 72 minecraft:water
+fill -50 63 72 -46 63 72 minecraft:air
+setblock -51 63 72 minecraft:mud
+setblock -45 63 72 minecraft:mud
+fill -50 62 73 -46 62 73 minecraft:water
+fill -50 63 73 -46 63 73 minecraft:air
+setblock -51 63 73 minecraft:mud
+setblock -45 63 73 minecraft:mud
+fill -50 62 74 -46 62 74 minecraft:water
+fill -50 63 74 -46 63 74 minecraft:air
+setblock -51 63 74 minecraft:mud
+setblock -45 63 74 minecraft:mud
+fill -50 62 75 -46 62 75 minecraft:water
+fill -50 63 75 -46 63 75 minecraft:air
+setblock -51 63 75 minecraft:mud
+setblock -45 63 75 minecraft:mud
+fill -50 62 76 -46 62 76 minecraft:water
+fill -50 63 76 -46 63 76 minecraft:air
+setblock -51 63 76 minecraft:mud
+setblock -45 63 76 minecraft:mud
+setblock -51 64 -3 minecraft:oak_fence
+setblock -51 64 4 minecraft:oak_fence
+setblock -50 64 -3 minecraft:oak_fence
+setblock -50 64 4 minecraft:oak_fence
+setblock -49 64 -3 minecraft:oak_fence
+setblock -49 64 4 minecraft:oak_fence
+setblock -48 64 -3 minecraft:oak_fence
+setblock -48 64 4 minecraft:oak_fence
+setblock -47 64 -3 minecraft:oak_fence
+setblock -47 64 4 minecraft:oak_fence
+setblock -46 64 -3 minecraft:oak_fence
+setblock -46 64 4 minecraft:oak_fence
+setblock -45 64 -3 minecraft:oak_fence
+setblock -45 64 4 minecraft:oak_fence
+setblock -44 64 -3 minecraft:oak_fence
+setblock -44 64 4 minecraft:oak_fence
+setblock -43 64 -3 minecraft:oak_fence
+setblock -43 64 4 minecraft:oak_fence
+setblock -42 64 -3 minecraft:oak_fence
+setblock -42 64 4 minecraft:oak_fence
+setblock -41 64 -3 minecraft:oak_fence
+setblock -41 64 4 minecraft:oak_fence
+fill -36 64 -7 -36 69 -7 minecraft:oak_log
+fill -38 68 -9 -34 70 -5 minecraft:oak_leaves[persistent=true]
+fill -17 64 -26 -17 69 -26 minecraft:oak_log
+fill -19 68 -28 -15 70 -24 minecraft:oak_leaves[persistent=true]
+fill -3 64 13 -3 69 13 minecraft:oak_log
+fill -5 68 11 -1 70 15 minecraft:oak_leaves[persistent=true]
+fill 1 64 15 1 69 15 minecraft:oak_log
+fill -1 68 13 3 70 17 minecraft:oak_leaves[persistent=true]
+fill 4 64 21 4 69 21 minecraft:oak_log
+fill 2 68 19 6 70 23 minecraft:oak_leaves[persistent=true]
+fill 24 64 23 24 69 23 minecraft:oak_log
+fill 22 68 21 26 70 25 minecraft:oak_leaves[persistent=true]
+fill 26 64 26 26 69 26 minecraft:oak_log
+fill 24 68 24 28 70 28 minecraft:oak_leaves[persistent=true]
+fill 32 64 20 32 69 20 minecraft:oak_log
+fill 30 68 18 34 70 22 minecraft:oak_leaves[persistent=true]
 fill -42 63 4 -27 63 4 minecraft:smooth_stone
 fill -18 63 6 -7 63 6 minecraft:smooth_stone
 fill 7 63 6 22 63 6 minecraft:smooth_stone

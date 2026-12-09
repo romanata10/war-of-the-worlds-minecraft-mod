@@ -24,6 +24,9 @@
   "place.wotw.shop": "General store",
   "place.wotw.cafe": "Diner",
   "place.wotw.lab": "Laboratory",
+  "actor.wotw.neighbor": "Neighbor",
+  "actor.wotw.diner_customer": "Diner customer",
+  "actor.wotw.club_guest2": "Club guest",
   "item.wotw.newspaper": "Morning newspaper",
   "item.wotw.newspaper.page": "EXTRA EDITION\n\nSomething is headed for Earth. An observatory reports an unidentified object. Scientists cannot yet predict where it will be by nightfall.",
   "item.wotw.camera": "Martian camera",
@@ -88,5 +91,8 @@
   "dialogue.wotw.ending": "The suburb survived. End of the first story.",
   "objective.wotw.28": "Story complete.",
   "dialogue.wotw.marsh": "The pilot peers into the dark. Show it your axe.",
-  "actor.wotw.scout": "Martian scout"
+  "actor.wotw.scout": "Martian scout",
+  "entity.wotw.martian_pilot": "Martian pilot",
+  "entity.wotw.war_machine": "Martian war machine",
+  "entity.wotw.old_tripod": "Old Martian tripod"
 }

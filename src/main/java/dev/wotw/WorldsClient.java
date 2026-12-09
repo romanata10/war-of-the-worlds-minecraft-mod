@@ -22,6 +22,7 @@ public final class WorldsClient {
     private static final String FZZY = "fzzy_config";
 
     public WorldsClient(ModContainer container, IEventBus bus) {
+        bus.addListener(MartianRenderers::register);
         if (ModList.get().isLoaded(FZZY)) {
             bus.<FMLClientSetupEvent>addListener(event -> event.enqueueWork(FzzyStoryOptions::register));
         }

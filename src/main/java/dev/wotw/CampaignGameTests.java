@@ -38,6 +38,12 @@ public final class CampaignGameTests {
             helper.assertTrue(suburb.getBlockState(new BlockPos(-10, 64, 14)).isAir(), "Player spawn is obstructed");
             helper.assertTrue(suburb.getBlockState(new BlockPos(12, 60, 33)).is(Blocks.BARREL), "Cellar supplies missing");
             helper.assertTrue(suburb.getBlockState(new BlockPos(83, 64, 5)).is(Blocks.POWERED_RAIL), "Crater access missing");
+            server.getCommands().performPrefixedCommand(source, "function wotw:story/pilot");
+            server.getCommands().performPrefixedCommand(source, "function wotw:story/stage/11");
+            var cellar = new net.minecraft.world.phys.AABB(12, 59, 31, 18, 63, 36);
+            helper.assertTrue(suburb.getEntitiesOfClass(Martians.Pilot.class, cellar).size() == 1, "Martian pilot is not a real spawned entity");
+            var skies = new net.minecraft.world.phys.AABB(60, 68, -32, 84, 82, -12);
+            helper.assertTrue(suburb.getEntitiesOfClass(Martians.Machine.class, skies).size() == 2, "War machines failed to spawn");
         });
     }
 }

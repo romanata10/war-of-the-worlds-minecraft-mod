@@ -2,6 +2,7 @@ package dev.wotw;
 
 import net.minecraft.world.level.GameRules;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
@@ -22,7 +23,8 @@ public final class Worlds {
         SPEC = builder.build();
     }
 
-    public Worlds(ModContainer container) {
+    public Worlds(ModContainer container, IEventBus bus) {
+        Martians.register(bus);
         container.registerConfig(ModConfig.Type.COMMON, SPEC);
         NeoForge.EVENT_BUS.addListener(this::tick);
         var interactions = new StoryInteractions();
