@@ -14,12 +14,9 @@ execute if score #old wotw1953 matches 3 at @e[tag=meteor,limit=1] run particle 
 execute if score #old wotw1953 matches 4 run title @s actionbar {"translate":"objective.wotw.04"}
 execute if score #old wotw1953 matches 4 positioned -23 64 5 if entity @s[distance=3..24] run particle minecraft:end_rod -22.5 65.1 5.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 4 positioned 83 64 5 if entity @s[distance=..5] run function wotw:story/stage/05
-execute if score #old wotw1953 matches 4 at @e[tag=wotw_ride,limit=1] run tp @e[tag=ride_shell] ~ ~ ~
 execute if score #old wotw1953 matches 5 run title @s actionbar {"translate":"objective.wotw.05"}
 execute if score #old wotw1953 matches 5 positioned 81 64 2 if entity @s[distance=3..24] run particle minecraft:end_rod 81.5 65.1 2.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 5 if data entity @s RootVehicle run ride @s dismount
-execute if score #old wotw1953 matches 5 if entity @e[tag=wotw_ride,distance=..10] run kill @e[tag=wotw_ride]
-execute if score #old wotw1953 matches 5 run kill @e[tag=ride_shell]
 execute if score #old wotw1953 matches 6 run title @s actionbar {"translate":"objective.wotw.06"}
 execute if score #old wotw1953 matches 6 if score #clock wotw1953 matches 45.. run function wotw:story/stage/07
 execute if score #old wotw1953 matches 6 if score #clock wotw1953 matches 20 run summon minecraft:block_display 87 65 1 {Tags:["wotw_scene","lid"],block_state:{Name:"minecraft:waxed_exposed_cut_copper"},teleport_duration:2,view_range:4f,transformation:{translation:[-1.4f,0.3f,-1.4f],scale:[2.8f,0.42f,2.8f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
@@ -50,19 +47,19 @@ execute if score #old wotw1953 matches 10 positioned 52 64 -13 if entity @s[dist
 execute if score #old wotw1953 matches 10 if score #clock wotw1953 matches 1..55 run execute as @e[tag=response] at @s run tp @s ~0.5 ~0 ~0
 execute if score #old wotw1953 matches 11 run title @s actionbar {"translate":"objective.wotw.11"}
 execute if score #old wotw1953 matches 11 if score #clock wotw1953 matches 42.. run function wotw:story/stage/12
-execute if score #old wotw1953 matches 11 if score #clock wotw1953 matches 1..41 run execute as @e[tag=patrol] at @s run tp @s ~-0.18 ~0 ~0.1
+execute if score #old wotw1953 matches 11 if score #clock wotw1953 matches 1 run execute as @e[type=wotw:war_machine,tag=patrol] run data merge entity @s {CourseX:54d,CourseY:71d,CourseZ:-22d,Cruise:0.4d}
 execute if score #old wotw1953 matches 12 run title @s actionbar {"translate":"objective.wotw.12"}
 execute if score #old wotw1953 matches 12 positioned -10 64 10 if entity @s[distance=3..24] run particle minecraft:end_rod -9.5 65.1 10.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 12 positioned -10 64 10 if entity @s[distance=..3] run function wotw:story/stage/13
 execute if score #old wotw1953 matches 13 run title @s actionbar {"translate":"objective.wotw.13"}
 execute if score #old wotw1953 matches 13 positioned -37 64 -5 if entity @s[distance=3..24] run particle minecraft:end_rod -36.5 65.1 -4.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 13 positioned -37 64 -5 if entity @s[distance=..4] run function wotw:story/stage/14
-execute if score #old wotw1953 matches 13 if score #clock wotw1953 matches 1..16 run execute as @e[tag=town_ship] at @s run tp @s ~-0.75 ~0 ~0.06
+execute if score #old wotw1953 matches 13 if score #clock wotw1953 matches 1 run execute as @e[type=wotw:war_machine,tag=town_ship] run data merge entity @s {CourseX:-14d,CourseY:69d,CourseZ:3d,Cruise:0.7d}
 execute if score #old wotw1953 matches 14 run title @s actionbar {"translate":"objective.wotw.14"}
 execute if score #old wotw1953 matches 14 positioned -21 64 -16 if entity @s[distance=3..24] run particle minecraft:end_rod -20.5 65.1 -15.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 14 positioned -20 60 -16 if entity @s[distance=..2.6] run function wotw:story/stage/15
-execute if score #old wotw1953 matches 14 if score #clock wotw1953 matches 10..35 run execute as @e[tag=fleet_0] at @s run tp @s ~0.42 ~-0.08 ~0.41
-execute if score #old wotw1953 matches 14 if score #clock wotw1953 matches 10..35 run execute as @e[tag=fleet_1] at @s run tp @s ~0.32 ~-0.08 ~0.41
+execute if score #old wotw1953 matches 14 if score #clock wotw1953 matches 10 run execute as @e[type=wotw:war_machine,tag=fleet_0] run data merge entity @s {CourseX:-31d,CourseY:65d,CourseZ:-9d,Cruise:0.59d}
+execute if score #old wotw1953 matches 14 if score #clock wotw1953 matches 15 run execute as @e[type=wotw:war_machine,tag=fleet_1] run data merge entity @s {CourseX:-23d,CourseY:67d,CourseZ:-12d,Cruise:0.52d}
 execute if score #old wotw1953 matches 15 run title @s actionbar {"translate":"objective.wotw.15"}
 execute if score #old wotw1953 matches 15 positioned -20 60 -18 if entity @s[distance=3..24] run particle minecraft:end_rod -19.5 61.1 -17.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 15 if items entity @s weapon.mainhand minecraft:iron_axe if data entity @e[type=minecraft:interaction,tag=probe_hit,limit=1] attack run function wotw:story/stage/16
@@ -93,6 +90,7 @@ execute if score #stage wotw1953 matches 21 unless items entity @s container.* m
 execute if score #stage wotw1953 matches 21 positioned 19 64 26 unless entity @s[distance=..5] run scoreboard players set @s wotw_throw 0
 execute if score #old wotw1953 matches 22 run title @s actionbar {"translate":"objective.wotw.22"}
 execute if score #old wotw1953 matches 22 positioned 29 64 40 if entity @s[distance=3..24] run particle minecraft:end_rod 29.5 65.1 40.5 .10 .24 .10 0 1 force @s
+execute if score #old wotw1953 matches 22 if score #clock wotw1953 matches 21 run function wotw:story/roof_crash
 execute if score #old wotw1953 matches 23 run title @s actionbar {"translate":"objective.wotw.23"}
 execute if score #old wotw1953 matches 23 positioned 50 64 -24 if entity @s[distance=3..24] run particle minecraft:end_rod 50.5 65.1 -23.5 .10 .24 .10 0 1 force @s
 execute if score #old wotw1953 matches 23 positioned 50 64 -24 if entity @s[distance=..4] run function wotw:story/stage/24

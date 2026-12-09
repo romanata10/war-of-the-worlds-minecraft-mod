@@ -17,6 +17,7 @@ import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 
 final class MartianRenderers {
     static void register(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(Martians.CAR.get(), CarRenderer::new);
         event.registerEntityRenderer(Martians.PILOT.get(), PilotRenderer::new);
         event.registerEntityRenderer(Martians.SAUCER.get(), context -> new MachineRenderer(context, false));
         event.registerEntityRenderer(Martians.TRIPOD.get(), context -> new MachineRenderer(context, true));
@@ -64,6 +65,34 @@ final class MartianRenderers {
                 part(p,b,light,Blocks.BROWN_TERRACOTTA,-.095f,-.67f,-.09f,.19f,.64f,.19f);
                 for(int i=0;i<3;i++) part(p,b,light,Blocks.TERRACOTTA,-.13f+i*.086f,-.79f,.015f,.057f,.15f,.23f);
                 p.popPose();
+            }
+            p.popPose();
+            super.render(e,yaw,delta,p,b,light);
+        }
+    }
+
+    private static final class CarRenderer extends ModelRenderer<Martians.Car> {
+        CarRenderer(EntityRendererProvider.Context context) { super(context); shadowRadius = 1f; }
+        @Override public void render(Martians.Car e, float yaw, float delta, PoseStack p, MultiBufferSource b, int light) {
+            p.pushPose();
+            p.mulPose(Axis.YP.rotationDegrees(-yaw));
+            part(p,b,light,Blocks.LIGHT_BLUE_CONCRETE,-.78f,.23f,-1.62f,1.56f,.54f,3.24f);
+            part(p,b,light,Blocks.LIGHT_BLUE_CONCRETE,-.66f,1.22f,-.72f,1.32f,.13f,1.48f);
+            part(p,b,light,Blocks.GRAY_STAINED_GLASS,-.65f,.77f,-.69f,1.30f,.45f,1.43f);
+            for (int end : new int[]{-1,1}) {
+                float z = end * 1.61f - .035f;
+                part(p,b,light,Blocks.IRON_BLOCK,-.79f,.25f,z,1.58f,.14f,.07f);
+                for(int side : new int[]{-1,1}) {
+                    part(p,b,end==1 ? LightTexture.FULL_BRIGHT : light,end==1 ? Blocks.SEA_LANTERN : Blocks.RED_CONCRETE,
+                            side*.55f-.13f,.49f,z,.26f,.22f,.09f);
+                    p.pushPose();
+                    p.translate(side*.72f,.31f,end*1.03f);
+                    float rotation=e.isVehicle() ? (e.tickCount+delta)*23 : 0;
+                    p.mulPose(Axis.XP.rotationDegrees(rotation));
+                    part(p,b,light,Blocks.BLACK_CONCRETE,-.14f,-.27f,-.27f,.28f,.54f,.54f);
+                    part(p,b,light,Blocks.IRON_BLOCK,side*.13f-.02f,-.12f,-.12f,.04f,.24f,.24f);
+                    p.popPose();
+                }
             }
             p.popPose();
             super.render(e,yaw,delta,p,b,light);

@@ -226,10 +226,9 @@ for dx in range(-7,8):
 # The viewpoint above the crater is sheltered by a boulder bank rather than an empty field.
 for x,z in [(80,8),(76,9),(68,14),(66,16),(65,20),(69,19)]:
     build += [fill((x,64,z),(x+1,64,z+1),'mossy_cobblestone'),block(x,65,z,'moss_block')]
-# Continuous rail from the garage to the crater. Powered rail keeps the trip deterministic.
-for x in range(-23,85):
-    build += [block(x,63,5,'redstone_block'),block(x,64,5,'powered_rail[shape=east_west,powered=true]')]
-build += [block(-24,64,5,'stone'), block(85,64,5,'stone'), setscore('boot',2)]
+# Paved approach to the garage and the crater road are driveable without rails.
+build += [fill((-25,63,3),(-19,63,7),'smooth_stone'),
+          fill((62,63,2),(84,63,5),'gravel'),setscore('boot',2)]
 fn('story/build', *foundation, *build)
 
 def snd(name, volume=1, pitch=1):
@@ -243,6 +242,9 @@ def clear(tag):
 
 def tp(tag, x,y,z):
     return f'execute as @e[tag={tag}] at @s run tp @s ~{x} ~{y} ~{z}'
+
+def course(tag, x, y, z, speed=.35):
+    return f'execute as @e[type=wotw:war_machine,tag={tag}] run data merge entity @s {{CourseX:{x}d,CourseY:{y}d,CourseZ:{z}d,Cruise:{speed}d}}'
 
 def particles(p, x,y,z, count=30, spread='1 1 1', speed='.1'):
     return f'particle {p} {x} {y} {z} {spread} {speed} {count} force @s'
@@ -378,7 +380,7 @@ stage('Смотрите на восток: огонь в небе.','Look east: 
 stage('Сядьте в голубой автомобиль перед гаражом.','Get into the blue car in front of the garage.',zone(83,64,5,5),
       clear('meteor'), *capsule(87,62,1,'landed_capsule'), particles('minecraft:explosion_emitter',87,64,1,1,'0 0 0','0'),
       snd('entity.generic.explode'),*car('garage_car',-22,8,'light_blue_concrete'),
-      'summon minecraft:minecart -22.5 64.1 5.5 {Tags:["wotw_scene","wotw_ride"]}', *car('ride_shell',-22.5,5.5,'light_blue_concrete'),
+      'summon wotw:sedan -22.5 64 5.5 {Tags:["wotw_scene","wotw_ride"],Invulnerable:1b,PersistenceRequired:1b,Rotation:[-90f,0f]}',
       villager('crater_doc',81,2,'Геолог','Geologist'),npc('crowd',85,3,'Очевидец','Witness'),
       *[block(x,63,z,'coarse_dirt') for x in range(83,92) for z in range(-2,5) if (x-87)**2+(z-1)**2 < 22])
 stage('Подойдите к людям у капсулы (85, 2).','Join the crowd by the capsule (85, 2).',zone(85,64,2,2.7),
@@ -436,14 +438,14 @@ stage('Бросьте камень к голубой машине на доро�
       *saucer('lab_ship',41,71,-9),*car('bait_car',43,-2,'light_blue_concrete'),'scoreboard players set @s wotw_throw 0',f'give @s {rocks} 8',
       tell('bait','Машина ищет лабораторию. Бросьте камень подальше от здания.','A machine is searching for the lab. Throw a stone away from the building.'))
 stage('Найдите еду в подвале кирпичного дома (10, 30; вниз по лестнице).','Find food in the brick house cellar (10, 30; down the ladder).',zone(13,60,33,3),
-      tp('lab_ship',10,0,12),tell('divert','Машина уходит на звук. Лаборатория спасена.','The machine follows the sound. The lab is safe.'))
+      course('lab_ship',51,69,3,.6),tell('divert','Машина уходит на звук. Лаборатория спасена.','The machine follows the sound. The lab is safe.'))
 stage('Смотрите на камеру. Достаньте топор, когда появится пилот.','Watch the camera. Draw your axe when the pilot appears.',timer('60..')+' '+held('iron_axe'),
       *lens('second_probe',15.6,60.1,32.8),tell('cellar','Снова свет трёхцветного объектива. На этот раз за ним кто-то спускается.','Light from a three-color lens again. This time someone is coming down behind it.'),cp=(10,64,28))
 stage('Выйдите из дома и бросьте заряд в светящийся люк машины.','Get outside and throw the charge into the ship’s glowing hatch.','positioned 19 71 29 if entity @e[type=minecraft:snowball,distance=..3]',
       clear('pilot'),*saucer('pilot_ship',19,72,29),display('pilot_ship','shroomlight',(19,71,29),(-.5,0,-.5),(1,1,1),lit=True),'clear @s minecraft:snowball[minecraft:custom_data~{wotw_rock:1b}]',
       'scoreboard players set @s wotw_throw 0',f'give @s {grenade}',tell('pilot','Марсианин отступает к машине. У вас есть один шанс.','The Martian retreats to its machine. You have one chance.'))
 stage('Найдите Форрестера на поле (29, 40).','Find Forrester in the field (29, 40).',zone(29,64,40,4),
-      clear('pilot_ship'),*saucer('wreck_house',19,68,29,True),fill((10,68,26),(18,72,36),'air'),
+      course('pilot_ship',19,66,29,.46),fill((10,68,26),(18,72,36),'air'),
       particles('minecraft:explosion_emitter',19,70,29,1,'0 0 0','0'),snd('entity.generic.explode'),
       villager('field_doc',29,40,'Доктор Форрестер','Dr. Forrester'))
 stage('Старая машина идёт за вами! Вместе с учёным добегите до палатки (50, -24).','The old machine is following! Reach the tent with Forrester (50, -24).',zone(50,64,-24,4),
@@ -479,11 +481,8 @@ for i, (hint, condition) in enumerate(STAGES):
     if i == 3:
         updates += [f'execute if {match("old",3)} run '+tp('meteor',1.7,-.72,-.2),
                     f'execute if {match("old",3)} at @e[tag=meteor,limit=1] run '+particles('minecraft:flame','~','~','~',12,'.2 .2 .2','.08')]
-    if i == 4:
-        updates += [f'execute if {match("old",4)} at @e[tag=wotw_ride,limit=1] run tp @e[tag=ride_shell] ~ ~ ~']
     if i == 5:
-        updates += [f'execute if {match("old",5)} if data entity @s RootVehicle run ride @s dismount',
-                    f'execute if {match("old",5)} if entity @e[tag=wotw_ride,distance=..10] run {clear("wotw_ride")}', f'execute if {match("old",5)} run {clear("ride_shell")}']
+        updates += [f'execute if {match("old",5)} if data entity @s RootVehicle run ride @s dismount']
     if i == 6:
         updates += [f'execute if {match("old",6)} {timer(20)} run '+display('lid','waxed_exposed_cut_copper',(87,65,1),(-1.4,.3,-1.4),(2.8,.42,2.8)),
                     f'execute if {match("old",6)} {timer("21..44")} run '+tp('lid',.14,.04,.07)]
@@ -497,12 +496,12 @@ for i, (hint, condition) in enumerate(STAGES):
     if i == 10:
         updates.append(f'execute if {match("old",10)} {timer("1..55")} run '+tp('response',.5,0,0))
     if i == 11:
-        updates.append(f'execute if {match("old",11)} {timer("1..41")} run '+tp('patrol',-.18,0,.1))
+        updates.append(f'execute if {match("old",11)} {timer(1)} run '+course('patrol',54,71,-22,.40))
     if i == 13:
-        updates += [f'execute if {match("old",13)} {timer("1..16")} run '+tp('town_ship',-.75,0,.06)]
+        updates += [f'execute if {match("old",13)} {timer(1)} run '+course('town_ship',-14,69,3,.7)]
     if i == 14:
-        updates += [f'execute if {match("old",14)} {timer("10..35")} run '+tp('fleet_0',.42,-.08,.41),
-                    f'execute if {match("old",14)} {timer("10..35")} run '+tp('fleet_1',.32,-.08,.41)]
+        updates += [f'execute if {match("old",14)} {timer(10)} run '+course('fleet_0',-31,65,-9,.59),
+                    f'execute if {match("old",14)} {timer(15)} run '+course('fleet_1',-23,67,-12,.52)]
     if i in (15,20):
         tag = 'probe_hit' if i == 15 else 'second_probe'
         updates += [f'execute if {match("old",i)} {timer("1..12")} run '+tp(tag,0,-.02,0)]
@@ -519,6 +518,8 @@ for i, (hint, condition) in enumerate(STAGES):
     if i == 21:
         updates += [f'execute if {match("stage",21)} unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] run give @s {grenade}',
                     f'execute if {match("stage",21)} positioned 19 64 26 unless entity @s[distance=..5] run scoreboard players set @s wotw_throw 0']
+    if i == 22:
+        updates.append(f'execute if {match("old",22)} {timer(21)} run function wotw:story/roof_crash')
     if i == 23:
         updates += [f'execute if {match("stage",23)} unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37 ~ 0',
                     f'execute if {match("stage",23)} if entity @e[tag=tripod_core,distance=..3.5] run damage @s 2 minecraft:mob_attack',
@@ -527,6 +528,7 @@ for i, (hint, condition) in enumerate(STAGES):
         updates += [f'execute if {match("old",25)} {timer("1..17")} run '+tp('sick_ship',-.03,-.37,0),
                     f'execute if {match("old",25)} {timer("18..47")} run '+tp('sick_ship',0,-.09,0)]
 fn('story/update', *updates)
+fn('story/roof_crash',clear('pilot_ship'),*saucer('wreck_house',19,68,29,True),particles('minecraft:explosion_emitter',19,68,29,1,'0 0 0','0'),snd('entity.generic.explode'))
 # Broad shoulders, three-color eye and long arms: the silhouette of the 1953 pilot.
 fn('story/pilot',
    'summon wotw:martian_pilot 14.8 60 33.4 {Tags:["wotw_scene","pilot"],PersistenceRequired:1b,Invulnerable:1b,Rotation:[180f,0f]}',
@@ -539,6 +541,7 @@ fn('sandbox/scout',f"summon wotw:war_machine ~ ~ ~ {{Tags:[\"wotw_scout\"],Custo
 js(DATA/'predicate/night.json', {'condition':'minecraft:time_check','value':{'min':13000,'max':22999},'period':24000})
 js(DATA/'predicate/scout_chance.json', {'condition':'minecraft:random_chance','chance':.35})
 
+tr('entity.wotw.sedan','Седан 1953 года','1953 sedan')
 tr('entity.wotw.martian_pilot','Марсианин','Martian pilot')
 tr('entity.wotw.war_machine','Марсианская боевая машина','Martian war machine')
 tr('entity.wotw.old_tripod','Старая тренога','Old Martian tripod')
