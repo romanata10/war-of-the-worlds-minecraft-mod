@@ -24,7 +24,7 @@ def tr(key, ru, en):
     return json.dumps({'translate': key}, separators=(',', ':'))
 
 for key, ru, en in [
-    ('options', 'Настройки', 'Options'), ('choose', 'Выбрать историю', 'Choose a story'), ('selected', 'История: Война миров (1953)', 'Story: The War of the Worlds (1953)'),
+    ('options', 'Настройки', 'Options'), ('campaign_label', 'АРХИВ ВТОРЖЕНИЙ  /  01', 'INVASION ARCHIVE  /  01'), ('campaign_info', 'Одиночная кампания • Пригород, 1953', 'Single-player campaign • Suburbia, 1953'), ('choose', 'Выбрать историю', 'Choose a story'), ('selected', 'История: Война миров (1953)', 'Story: The War of the Worlds (1953)'),
     ('sandbox', 'Без истории — обычный мир', 'No story — regular world'), ('1953', 'Война миров (1953)', 'The War of the Worlds (1953)'),
     ('2005', 'Война миров (2005) — в планах', 'War of the Worlds (2005) — planned'),
     ('wayne', 'Джефф Уэйн — в планах', 'Jeff Wayne — planned'), ('wells', 'Роман Герберта Уэллса — в планах', 'H. G. Wells novel — planned')]:
@@ -216,16 +216,34 @@ GREEN='[0.1,1.0,0.24]'
 BLUE='[0.12,0.55,1.0]'
 
 def saucer(tag, x, y, z, wreck=False):
+    # Swept manta silhouette: each rib narrows and drops toward the green wing tip.
     pos=(x,y,z)
-    metal='oxidized_copper' if wreck else 'copper_block'
-    parts=[(metal,(-2,-.15,-2),(4,.65,4),0,False), (metal,(-1.45,.2,-2.75),(2.9,.62,4.5),0,False),
-           (metal,(-.95,.35,-3.15),(1.9,.5,3),0,False), ('cut_copper',(-1.5,-.42,-1.5),(3,.35,3),0,False),
-           (metal,(-2.1,0,-1.7),(1.4,.38,3.2),-.65,False),(metal,(1.25,0,-2.55),(1.4,.38,3.2),.65,False),
-           ('lime_stained_glass',(-1.05,.6,-2.7),(2.1,.35,.9),0,not wreck),
-           ('lime_concrete',(-3,-.12,-.4),(.55,.26,.65),0,not wreck),('lime_concrete',(2.45,-.12,-.4),(.55,.26,.65),0,not wreck),
-           ('cut_copper',(-.18,.65,-.12),(.36,2.1,.36),0,False),('cut_copper',(-.18,2.65,-.67),(.36,.36,.8),0,False),
-           ('copper_block',(-.42,2.58,-.97),(.84,.36,.7),0,False),('shroomlight',(-.29,2.47,-.97),(.58,.14,.52),0,not wreck)]
-    return [display(tag,b,pos,o,s,a,l) for b,o,s,a,l in parts]
+    metal='waxed_copper_block' if not wreck else 'oxidized_copper'
+    dark='waxed_exposed_cut_copper' if not wreck else 'oxidized_cut_copper'
+    lamp='lime_concrete' if not wreck else 'green_terracotta'
+    parts=[]
+    for i in range(-8,9):
+        u=abs(i)/8
+        front=round(-2.9 + 2.12*u**1.1,3)
+        back=round(2.95 - 3.0*u**1.32,3)
+        deck=round(.49-.96*u**1.35,3)
+        thickness=round(.35+.25*(1-u),3)
+        material=lamp if abs(i)==8 else metal
+        parts.append((material,(round(i*.39-.195,3),deck,front),(.39,thickness,round(back-front,3)),0,abs(i)==8 and not wreck))
+    # Lower keel, two recessed green ports, segmented prow lens and cobra neck.
+    parts.extend([(dark,(-1.21,-.23,-1.78),(2.42,.78,3.24),0,False),
+        (dark,(-.78,-.43,-1.19),(1.56,.35,2.19),0,False),
+        (lamp,(-.89,-.3,-.58),(.33,.17,.38),0,not wreck),
+        (lamp,(.56,-.3,-.58),(.33,.17,.38),0,not wreck),
+        (lamp,(-.96,.97,-2.75),(1.92,.21,.70),0,not wreck),
+        ('lime_stained_glass',(-.74,1.17,-2.68),(1.48,.13,.53),0,not wreck),
+        (dark,(-.19,.92,.27),(.38,.48,.37),0,False),
+        (metal,(-.115,1.37,.28),(.23,.56,.25),0,False),
+        (metal,(-.11,1.83,.04),(.22,.61,.48),0,False),
+        (metal,(-.11,2.33,-.25),(.22,.61,.50),0,False),
+        (metal,(-.34,2.78,-.72),(.68,.28,.70),0,False),
+        ('shroomlight',(-.22,2.70,-.72),(.44,.12,.48),0,not wreck)])
+    return [display(tag,b,pos,o,scale,a,l) for b,o,scale,a,l in parts]
 
 def capsule(x,y,z,tag):
     return [display(tag,b,(x,y,z),o,s) for b,o,s in [
@@ -311,12 +329,12 @@ stage('Выйдите к почтальону у крыльца (-10, 6).','Meet
       plot('morning','Пригород, 1953','Suburbia, 1953'),cp=(-10,64,14))
 stage('Подойдите к кровати дома (-14, 15).','Go to your bed at home (-14, 15).',zone(-14,64,14,2),
       f'give @s {paper}',tell('headline','Газета: «Астрономы заметили объект, движущийся к Земле».','Headline: “Astronomers Track Object on Course for Earth.”'),snd('item.book.page_turn'))
-stage('Выйдите на задний двор через боковую дверь (-10, 20).','Go out to the backyard through the side door (-10, 20).',zone(-10,64,20,2),
+stage('Выйдите на задний двор через кухню.','Go out through the kitchen to the backyard.',zone(-10,64,20,2),
       'time set 13000','effect give @s minecraft:blindness 2 0 true', 'execute positioned -5 64 16 run setblock ~ ~ ~ air', 'setblock -5 65 16 air', 'setblock -10 64 18 air','setblock -10 65 18 air',
       tell('evening','Вы задремали. Вечером во дворе стало светло, как днём.','You dozed off. At dusk the backyard lit up like daylight.'))
 stage('Смотрите на восток: огонь в небе.','Look east: fire in the sky.',timer('30..'),
       *capsule(36,86,7,'meteor'),snd('entity.firework_rocket.launch',1,.6))
-stage('Сядьте в вагонетку у гаража (-23, 5) и доезжайте к кратеру (84, 5).','Ride the garage minecart (-23, 5) to the crater (84, 5).',zone(83,64,5,5),
+stage('Сядьте в голубой автомобиль перед гаражом.','Get into the blue car in front of the garage.',zone(83,64,5,5),
       clear('meteor'), *capsule(87,62,1,'landed_capsule'), particles('minecraft:explosion_emitter',87,64,1,1,'0 0 0','0'),
       snd('entity.generic.explode'),*car('garage_car',-22,8,'light_blue_concrete'),
       'summon minecraft:minecart -22.5 64.1 5.5 {Tags:["wotw_scene","wotw_ride"]}', *car('ride_shell',-22.5,5.5,'light_blue_concrete'),
@@ -388,7 +406,7 @@ stage('Найдите Форрестера на поле (29, 40).','Find Forres
       particles('minecraft:explosion_emitter',19,70,29,1,'0 0 0','0'),snd('entity.generic.explode'),
       villager('field_doc',29,40,'Доктор Форрестер','Dr. Forrester'))
 stage('Старая машина идёт за вами! Вместе с учёным добегите до палатки (50, -24).','The old machine is following! Reach the tent with Forrester (50, -24).',zone(50,64,-24,4),
-      *saucer('tripod',35,73,47),*[display('tripod','deepslate_tiles',(35,64,47),o,(.25,9,.25)) for o in [(-2,0,-.2),(2,0,-.2),(0,0,2.0)]],
+      'summon minecraft:marker 35 64 47 {Tags:["tripod","tripod_core"]}',*saucer('tripod',35,73,47),*[display('tripod','deepslate_tiles',(35,64,47),o,(.25,9,.25)) for o in [(-2,0,-.2),(2,0,-.2),(0,0,2.0)]],
       tell('tripod','Форрестер: «У этой три опоры. Похоже, более старая конструкция. Бежим!»','Forrester: “Three supports. Looks like an older design. Run!”'),snd('entity.ravager.roar'))
 stage('Подойдите к кровати в палатке (50, -24).','Go to the bed in the tent (50, -24).',zone(50,64,-24,1.9),
       clear('tripod'), 'tp @e[tag=field_doc,limit=1] 53 65 -24',cp=(51,65,-24))
@@ -409,6 +427,9 @@ updates = [f'scoreboard players add #clock {O} 1',f'scoreboard players operation
 for i, (hint, condition) in enumerate(STAGES):
     # Repeat current objective after reconnect or respawn.
     updates.append(f'execute if {match("old",i)} run title @s actionbar {hint}')
+    if i in DESTINATIONS:
+        x,y,z=DESTINATIONS[i]
+        updates.append(f'execute if {match("old",i)} positioned {x} {y} {z} if entity @s[distance=3..24] run '+particles('minecraft:end_rod',x+.5,y+1.1,z+.5,1,'.10 .24 .10','0'))
     if i in INTERACTIONS:
         extra = ' ' + has('spyglass','camera') if i == 16 else ''
         fn('story/interact/'+INTERACTIONS[i], f'execute if {match("stage",i)}{extra} run function wotw:story/stage/{i+1:02}')
@@ -452,13 +473,14 @@ for i, (hint, condition) in enumerate(STAGES):
     if i == 18:
         updates.append(f'execute if {match("stage",18)} unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{{wotw_rock:1b}}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{{wotw_rock:1b}}] run give @s {rocks} 4')
     if i == 20:
-        updates += [f'execute if {match("old",20)} {timer(40)} run {clear("second_probe")}',
+        updates += [f'execute if {match("stage",20)} unless items entity @s container.* minecraft:iron_axe unless items entity @s weapon.* minecraft:iron_axe run give @s minecraft:iron_axe',f'execute if {match("old",20)} {timer(40)} run {clear("second_probe")}',
                     f'execute if {match("old",20)} {timer(41)} run function wotw:story/pilot']
     if i == 21:
         updates += [f'execute if {match("stage",21)} unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{{wotw_grenade:1b}}] run give @s {grenade}',
                     f'execute if {match("stage",21)} positioned 19 64 26 unless entity @s[distance=..5] run scoreboard players set @s wotw_throw 0']
     if i == 23:
-        updates += [f'execute if {match("old",23)} if {match("clock","1..80")} run '+tp('tripod',.16,0,-.38),
+        updates += [f'execute if {match("stage",23)} unless entity @e[tag=tripod_core,distance=..3] as @e[tag=tripod] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 run tp @s ^ ^ ^.37',
+                    f'execute if {match("stage",23)} if entity @e[tag=tripod_core,distance=..3.5] run damage @s 2 minecraft:mob_attack',
                     f'execute if {match("old",23)} if {match("clock","1..120")} as @e[tag=field_doc,limit=1] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 unless entity @a[tag=wotw_protagonist,distance=..3] if block ^ ^ ^.35 air run tp @s ^ ^ ^.35']
     if i == 25:
         updates += [f'execute if {match("old",25)} {timer("1..17")} run '+tp('sick_ship',-.03,-.37,0),

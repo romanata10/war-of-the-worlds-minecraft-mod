@@ -43,6 +43,7 @@ public final class WorldsClient {
 
     private static final class StoryScreen extends Screen {
         private final CreateWorldScreen parent;
+        private int panelX, panelY, panelWidth, panelBottom;
         StoryScreen(CreateWorldScreen parent) {
             super(text("choose"));
             this.parent = parent;
@@ -51,7 +52,10 @@ public final class WorldsClient {
         @Override protected void init() {
             int w = Math.min(width - 24, 310);
             int x = (width - w) / 2;
-            int y = Math.max(32, height / 2 - 65);
+            int y = Math.max(42, height / 2 - 62);
+            panelX = x;
+            panelY = y;
+            panelWidth = w;
             addChoice(x, y, w, "sandbox", false, true);
             addChoice(x, y + 23, w, "1953", true, true);
             boolean hasFzzy = ModList.get().isLoaded(FZZY);
@@ -62,6 +66,7 @@ public final class WorldsClient {
                 addChoice(x, y + 92, w, "wells", false, false);
             }
             int footer = y + (showPlanned ? 115 : 46);
+            panelBottom = footer + 27;
             int backWidth = hasFzzy ? w / 2 - 2 : w;
             addRenderableWidget(Button.builder(Component.translatable("gui.back"), button -> onClose())
                     .bounds(x, footer, backWidth, 20).build());
@@ -81,8 +86,11 @@ public final class WorldsClient {
 
         @Override public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
             renderBackground(graphics, mouseX, mouseY, partialTick);
+            graphics.fill(panelX - 7, panelY - 36, panelX + panelWidth + 7, panelBottom, 0xF21A2224);
+            graphics.fill(panelX - 7, panelY - 36, panelX + panelWidth + 7, panelY - 34, 0xFFC98356);
+            graphics.drawString(font, text("campaign_label"), panelX, panelY - 27, 0xFFC98356, false);
+            graphics.drawString(font, text("campaign_info"), panelX, panelY - 14, 0xFFD6DCD4, false);
             super.render(graphics, mouseX, mouseY, partialTick);
-            graphics.drawCenteredString(font, title, width / 2, Math.max(12, height / 2 - 85), 0xFFFFFF);
         }
 
         @Override public void onClose() { minecraft.setScreen(parent); }
