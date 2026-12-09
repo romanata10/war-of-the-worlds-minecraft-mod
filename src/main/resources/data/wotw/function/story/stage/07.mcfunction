@@ -1,5 +1,7 @@
 scoreboard players set #stage wotw1953 7
 scoreboard players set #clock wotw1953 0
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;67,64,18]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.07"}
 particle minecraft:dust{color:[1.0,0.06,0.02],scale:1.4} 87.0 67.5 1.0 0 0 0 0 2 force @s
 particle minecraft:dust{color:[1.0,0.06,0.02],scale:1.4} 86.88 67.36 0.92 0 0 0 0 2 force @s

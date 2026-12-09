@@ -35,12 +35,14 @@ class CampaignResources(unittest.TestCase):
         self.assertEqual(len(stages), 29)
         start = (FUNCTIONS / 'story/start.mcfunction').read_text()
         self.assertIn('function wotw:story/stage/00', start)
+        interactions = '\n'.join(p.read_text() for p in (FUNCTIONS / 'story/interact').glob('*.mcfunction'))
         for index, path in enumerate(stages):
             self.assertEqual(path.stem, f'{index:02}')
             self.assertEqual(path.read_text(encoding='utf-8').splitlines()[0],
                              f'scoreboard players set #stage wotw1953 {index}')
             if index:
-                self.assertRegex(update, fr'#old wotw1953 matches {index-1} .+ run function wotw:story/stage/{index:02}\b')
+                self.assertRegex(update + '\n' + interactions,
+                                 fr'#(?:old|stage) wotw1953 matches {index-1}(?: .+)? run function wotw:story/stage/{index:02}\b')
         self.assertNotIn('run function wotw:story/stage/29', update)
 
     def test_translations_are_complete(self):

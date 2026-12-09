@@ -1,9 +1,7 @@
 scoreboard players add #clock wotw1953 1
 scoreboard players operation #old wotw1953 = #stage wotw1953
 execute if score #old wotw1953 matches 0 run title @s actionbar {"translate":"objective.wotw.00"}
-execute if score #old wotw1953 matches 0 positioned -10 64 6 if entity @s[distance=..2] run function wotw:story/stage/01
 execute if score #old wotw1953 matches 1 run title @s actionbar {"translate":"objective.wotw.01"}
-execute if score #old wotw1953 matches 1 positioned -14 64 14 if entity @s[distance=..2] run function wotw:story/stage/02
 execute if score #old wotw1953 matches 2 run title @s actionbar {"translate":"objective.wotw.02"}
 execute if score #old wotw1953 matches 2 positioned -10 64 20 if entity @s[distance=..2] run function wotw:story/stage/03
 execute if score #old wotw1953 matches 3 run title @s actionbar {"translate":"objective.wotw.03"}
@@ -14,7 +12,6 @@ execute if score #old wotw1953 matches 4 run title @s actionbar {"translate":"ob
 execute if score #old wotw1953 matches 4 positioned 83 64 5 if entity @s[distance=..5] run function wotw:story/stage/05
 execute if score #old wotw1953 matches 4 at @e[tag=wotw_ride,limit=1] run tp @e[tag=ride_shell] ~ ~ ~
 execute if score #old wotw1953 matches 5 run title @s actionbar {"translate":"objective.wotw.05"}
-execute if score #old wotw1953 matches 5 positioned 85 64 2 if entity @s[distance=..2.7] run function wotw:story/stage/06
 execute if score #old wotw1953 matches 5 if data entity @s RootVehicle run ride @s dismount
 execute if score #old wotw1953 matches 5 if entity @e[tag=wotw_ride,distance=..10] run kill @e[tag=wotw_ride]
 execute if score #old wotw1953 matches 5 run kill @e[tag=ride_shell]
@@ -35,14 +32,12 @@ execute if score #old wotw1953 matches 7 if score #clock wotw1953 matches 125 po
 execute if score #old wotw1953 matches 7 if score #clock wotw1953 matches 140 positioned 87 64 1 if entity @s[distance=..6] run damage @s 3 minecraft:on_fire
 execute if score #old wotw1953 matches 7 if score #clock wotw1953 matches 1 run kill @e[tag=lid]
 execute if score #old wotw1953 matches 8 run title @s actionbar {"translate":"objective.wotw.08"}
-execute if score #old wotw1953 matches 8 positioned 14 64 11 if entity @s[distance=..3] run function wotw:story/stage/09
 execute if score #old wotw1953 matches 8 if score #clock wotw1953 matches 1..45 run execute as @e[tag=falling] at @s run tp @s ~0.3 ~-0.55 ~0.1
 execute if score #old wotw1953 matches 8 at @e[tag=falling,limit=1,sort=nearest] run particle minecraft:dust{color:[0.1,1.0,0.24],scale:1.4} ~ ~ ~ .1 1 .1 0 12 force @s
 execute if score #old wotw1953 matches 8 if score #clock wotw1953 matches 46 run kill @e[tag=falling]
 execute if score #old wotw1953 matches 9 run title @s actionbar {"translate":"objective.wotw.09"}
 execute if score #old wotw1953 matches 9 positioned 14 64 4 if entity @s[distance=..2.7] run function wotw:story/stage/10
 execute if score #old wotw1953 matches 10 run title @s actionbar {"translate":"objective.wotw.10"}
-execute if score #old wotw1953 matches 10 positioned 52 64 -13 if entity @s[distance=..4] run function wotw:story/stage/11
 execute if score #old wotw1953 matches 10 if score #clock wotw1953 matches 1..55 run execute as @e[tag=response] at @s run tp @s ~0.5 ~0 ~0
 execute if score #old wotw1953 matches 11 run title @s actionbar {"translate":"objective.wotw.11"}
 execute if score #old wotw1953 matches 11 if score #clock wotw1953 matches 42.. run function wotw:story/stage/12
@@ -61,32 +56,28 @@ execute if score #old wotw1953 matches 15 if items entity @s weapon.mainhand min
 execute if score #old wotw1953 matches 15 if score #clock wotw1953 matches 1..12 run execute as @e[tag=probe_hit] at @s run tp @s ~0 ~-0.02 ~0
 execute if score #stage wotw1953 matches 15 unless items entity @s weapon.mainhand minecraft:iron_axe run data remove entity @e[tag=probe_hit,limit=1] attack
 execute if score #old wotw1953 matches 16 run title @s actionbar {"translate":"objective.wotw.16"}
-execute if score #old wotw1953 matches 16 positioned 32 64 -17 if entity @s[distance=..3] if entity @s[nbt={Inventory:[{id:"minecraft:spyglass",components:{"minecraft:custom_data":{wotw_camera:1b}}}]}] run function wotw:story/stage/17
 execute if score #stage wotw1953 matches 16 unless entity @s[nbt={Inventory:[{id:"minecraft:spyglass",components:{"minecraft:custom_data":{wotw_camera:1b}}}]}] run give @s minecraft:spyglass[minecraft:custom_name='{"translate":"item.wotw.camera"}',minecraft:custom_data={wotw_camera:1b}]
 execute if score #old wotw1953 matches 17 run title @s actionbar {"translate":"objective.wotw.17"}
 execute if score #old wotw1953 matches 17 positioned 32 64 -5 if entity @s[distance=..3] run function wotw:story/stage/18
 execute if score #old wotw1953 matches 18 run title @s actionbar {"translate":"objective.wotw.18"}
-execute if score #old wotw1953 matches 18 positioned 32 64 -5 if entity @s[distance=..6] if score @s wotw_throw matches 1.. run function wotw:story/stage/19
+execute if score #old wotw1953 matches 18 positioned 43 64 -2 if entity @e[type=minecraft:snowball,distance=..6] run function wotw:story/stage/19
 execute if score #stage wotw1953 matches 18 unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{wotw_rock:1b}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{wotw_rock:1b}] run give @s minecraft:snowball[minecraft:custom_name='{"translate":"item.wotw.rock"}',minecraft:custom_data={wotw_rock:1b}] 4
 execute if score #old wotw1953 matches 19 run title @s actionbar {"translate":"objective.wotw.19"}
-execute if score #old wotw1953 matches 19 positioned 13 60 33 if entity @s[distance=..3] run function wotw:story/stage/20
 execute if score #old wotw1953 matches 20 run title @s actionbar {"translate":"objective.wotw.20"}
 execute if score #old wotw1953 matches 20 if score #clock wotw1953 matches 60.. if items entity @s weapon.mainhand minecraft:iron_axe run function wotw:story/stage/21
 execute if score #old wotw1953 matches 20 if score #clock wotw1953 matches 1..12 run execute as @e[tag=second_probe] at @s run tp @s ~0 ~-0.02 ~0
 execute if score #old wotw1953 matches 20 if score #clock wotw1953 matches 40 run kill @e[tag=second_probe]
 execute if score #old wotw1953 matches 20 if score #clock wotw1953 matches 41 run function wotw:story/pilot
 execute if score #old wotw1953 matches 21 run title @s actionbar {"translate":"objective.wotw.21"}
-execute if score #old wotw1953 matches 21 positioned 19 64 26 if entity @s[distance=..5] if score @s wotw_throw matches 1.. run function wotw:story/stage/22
+execute if score #old wotw1953 matches 21 positioned 19 71 29 if entity @e[type=minecraft:snowball,distance=..3] run function wotw:story/stage/22
 execute if score #stage wotw1953 matches 21 unless items entity @s container.* minecraft:snowball[minecraft:custom_data~{wotw_grenade:1b}] unless items entity @s weapon.mainhand minecraft:snowball[minecraft:custom_data~{wotw_grenade:1b}] run give @s minecraft:snowball[minecraft:custom_name='{"translate":"item.wotw.grenade"}',minecraft:custom_data={wotw_grenade:1b}]
 execute if score #stage wotw1953 matches 21 positioned 19 64 26 unless entity @s[distance=..5] run scoreboard players set @s wotw_throw 0
 execute if score #old wotw1953 matches 22 run title @s actionbar {"translate":"objective.wotw.22"}
-execute if score #old wotw1953 matches 22 positioned 29 64 40 if entity @s[distance=..4] run function wotw:story/stage/23
 execute if score #old wotw1953 matches 23 run title @s actionbar {"translate":"objective.wotw.23"}
 execute if score #old wotw1953 matches 23 positioned 50 64 -24 if entity @s[distance=..4] run function wotw:story/stage/24
 execute if score #old wotw1953 matches 23 if score #clock wotw1953 matches 1..80 run execute as @e[tag=tripod] at @s run tp @s ~0.16 ~0 ~-0.38
 execute if score #old wotw1953 matches 23 if score #clock wotw1953 matches 1..120 as @e[tag=field_doc,limit=1] at @s facing entity @a[tag=wotw_protagonist,limit=1] feet rotated ~ 0 unless entity @a[tag=wotw_protagonist,distance=..3] if block ^ ^ ^.35 air run tp @s ^ ^ ^.35
 execute if score #old wotw1953 matches 24 run title @s actionbar {"translate":"objective.wotw.24"}
-execute if score #old wotw1953 matches 24 positioned 50 64 -24 if entity @s[distance=..1.9] run function wotw:story/stage/25
 execute if score #old wotw1953 matches 25 run title @s actionbar {"translate":"objective.wotw.25"}
 execute if score #old wotw1953 matches 25 if score #clock wotw1953 matches 48.. run function wotw:story/stage/26
 execute if score #old wotw1953 matches 25 if score #clock wotw1953 matches 1..17 run execute as @e[tag=sick_ship] at @s run tp @s ~-0.03 ~-0.37 ~0

@@ -1,5 +1,7 @@
 scoreboard players set #stage wotw1953 26
 scoreboard players set #clock wotw1953 0
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;63,64,-18]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.26"}
 kill @e[tag=sick_ship]
 summon minecraft:block_display 63 64 -18 {Tags:["wotw_scene","final_wreck"],block_state:{Name:"minecraft:oxidized_copper"},teleport_duration:2,view_range:4f,transformation:{translation:[-2f,-0.15f,-2f],scale:[4f,0.65f,4f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}

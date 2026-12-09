@@ -1,5 +1,6 @@
 scoreboard players set #stage wotw1953 25
 scoreboard players set #clock wotw1953 0
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
 title @s actionbar {"translate":"objective.wotw.25"}
 time set 0
 summon minecraft:block_display 63 73 -18 {Tags:["wotw_scene","sick_ship"],block_state:{Name:"minecraft:copper_block"},teleport_duration:2,view_range:4f,transformation:{translation:[-2f,-0.15f,-2f],scale:[4f,0.65f,4f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}

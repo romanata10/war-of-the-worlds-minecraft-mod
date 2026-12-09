@@ -25,6 +25,9 @@ public final class Worlds {
     public Worlds(ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, SPEC);
         NeoForge.EVENT_BUS.addListener(this::tick);
+        var interactions = new StoryInteractions();
+        NeoForge.EVENT_BUS.addListener(interactions::interactActor);
+        NeoForge.EVENT_BUS.addListener(interactions::interactBlock);
     }
 
     private void tick(ServerTickEvent.Post event) {

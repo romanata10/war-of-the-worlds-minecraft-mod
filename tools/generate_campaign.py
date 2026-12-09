@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import math
+import re
 
 ROOT = Path(__file__).resolve().parents[1] / 'src/main/resources'
 DATA = ROOT / 'data/wotw'
@@ -60,13 +61,34 @@ def block(x, y, z, name):
 
 def house(x, z, w, l, walls, roof, floors=1):
     h = floors * 4
-    return [fill((x,63,z),(x+w,63,z+l),'oak_planks'),
-            fill((x,64,z),(x+w,63+h,z+l),walls,'hollow'),
-            fill((x-1,64+h,z-1),(x+w+1,64+h,z+l+1),roof),
-            fill((x+1,64,z+1),(x+w-1,63+h,z+l-1),'air'),
-            fill((x+2,65,z),(x+4,66,z),'glass_pane'),
-            fill((x+w-4,65,z),(x+w-2,66,z),'glass_pane'),
-            fill((x+w//2,64,z),(x+w//2,65,z),'air')]
+    door=x+w//2
+    cmds=[fill((x,63,z),(x+w,63,z+l),'oak_planks'),
+          fill((x,64,z),(x+w,63+h,z+l),walls,'hollow'),
+          fill((x+1,64,z+1),(x+w-1,63+h,z+l-1),'air'),
+          fill((x+2,65,z),(x+4,66,z),'glass_pane'),
+          fill((x+w-4,65,z),(x+w-2,66,z),'glass_pane'),
+          block(door,64,z,'spruce_door[facing=north,half=lower]'),
+          block(door,65,z,'spruce_door[facing=north,half=upper]'),
+          fill((door-2,63,z-2),(door+2,63,z-1),'smooth_stone'),
+          block(door-1,64,z-1,'stone_bricks'),
+          block(door-1,65,z-1,'lantern[hanging=false]')]
+    for side in (x,x+w):
+        cmds.append(fill((side,65,z+l-4),(side,66,z+l-2),'glass_pane'))
+    if roof in ('dark_oak_planks','spruce_planks','deepslate_tiles','red_terracotta'):
+        stairs={'dark_oak_planks':'dark_oak_stairs','spruce_planks':'spruce_stairs',
+                'deepslate_tiles':'deepslate_tile_stairs','red_terracotta':'brick_stairs'}[roof]
+        for step in range(min(5,w//2+1)):
+            left,right=x-1+step,x+w+1-step
+            y=64+h+step
+            cmds += [fill((left,y,z-1),(left,y,z+l+1),stairs+'[facing=east]'),
+                     fill((right,y,z-1),(right,y,z+l+1),stairs+'[facing=west]'),
+                     fill((left+1,y,z),(right-1,y,z+l),roof)]
+    else:
+        cmds += [fill((x-1,64+h,z-1),(x+w+1,64+h,z+l+1),roof),
+                 fill((x,65+h,z),(x+w,65+h,z),walls),
+                 fill((x,65+h,z+l),(x+w,65+h,z+l),walls)]
+    cmds.append(block(door+2,63+h,z+2,'sea_lantern'))
+    return cmds
 
 def named(id, tag, x, y, z, ru, en, extra=''):
     name = tr('actor.wotw.'+tag, ru, en)
@@ -127,7 +149,7 @@ build = [fill((-40,63,-3),(105,63,3),'gray_concrete'),fill((-3,63,-47),(3,63,46)
          fill((47,63,-18),(57,64,-17),'sandstone'), fill((48,64,-27),(55,64,-21),'green_wool'),
          fill((48,65,-26),(55,66,-22),'air'), fill((48,67,-27),(55,67,-21),'green_wool'),
          fill((48,64,-26),(55,65,-26),'air'), block(49,64,-24,'green_bed[facing=east,part=foot]'), block(50,64,-24,'green_bed[facing=east,part=head]'),
-         villager('soldier',54,-15,'Солдат','Soldier')]
+         villager('soldier',54,-13,'Солдат','Soldier')]
 for x,z,label,ru,en in [(14,6,'club','Клуб','Club'),(30,6,'shop','Магазин','General store'),(14,-7,'cafe','Кафе','Diner'),(32,-7,'lab','Лаборатория','Laboratory')]:
     title=tr('place.wotw.'+label,ru,en)
     build.append(f"summon minecraft:text_display {x} 67 {z} {{Tags:[\"wotw_scene\",\"sign_{label}\"],text:'{title}',billboard:\"center\"}}")
@@ -136,6 +158,35 @@ for x,z in [(x,z) for x in range(38,87,6) for z in (-35,-29,-11,11,17,23,29) if 
               fill((x-1,69,z-1),(x+1,70,z+1),'spruce_leaves[persistent=true]')]
 for x,z in [(-5,5),(5,5),(23,5),(37,5),(5,-6),(22,-6),(38,-6)]:
     build += [fill((x,64,z),(x,66,z),'dark_oak_fence'), block(x,67,z,'sea_lantern')]
+# Lawns, curbs, and rolling terrain frame the authored route.
+for x0,x1,z in [(-42,-27,4),(-18,-7,6),(7,22,6),(24,39,6),(7,40,-5)]:
+    build += [fill((x0,63,z),(x1,63,z),'smooth_stone')]
+for x,z in [(-17,10),(-7,20),(-12,20),(5,9),(22,10),(39,12),(-32,11),(-36,-13),(-29,-20),(40,22)]:
+    build += [fill((x-1,63,z-1),(x+1,63,z+1),'podzol'),
+              block(x-1,64,z,'poppy'),block(x,64,z-1,'dandelion'),block(x+1,64,z,'azure_bluet')]
+for cx,cz,rx,rz,h in [(78,-42,19,9,9),(102,18,12,14,10),(96,-22,12,11,7),(41,53,23,13,9),(-39,40,19,10,7)]:
+    for dz in range(-rz,rz+1):
+        for dx in range(-rx,rx+1):
+            r=(dx/rx)**2+(dz/rz)**2
+            height=int(h*(1-r)**1.4) if r<1 else 0
+            if height:
+                x,z=cx+dx,cz+dz
+                if height>1: build.append(fill((x,64,z),(x,62+height,z),'dirt')) if height>2 else build.append(block(x,64,z,'dirt'))
+                build.append(block(x,63+height,z,'grass_block'))
+                if (x*31+z*17)%89==0:
+                    y=64+height
+                    build += [fill((x,y,z),(x,y+3,z),'spruce_log'), fill((x-1,y+3,z-1),(x+1,y+4,z+1),'spruce_leaves[persistent=true]')]
+# A deeper irregular crater. The approach and rail stop remain at street level.
+for dx in range(-7,8):
+    for dz in range(-5,6):
+        r=(dx/7)**2+(dz/5)**2
+        if r < 1 and dz < 4 and dx+87>82:
+            x,z=87+dx,1+dz
+            depth=2 if r<.43 else 1
+            build += [fill((x,64-depth,z),(x,64,z),'air'),block(x,63-depth,z,'tuff' if (x+z)%3 else 'coarse_dirt')]
+# The viewpoint above the crater is sheltered by a boulder bank rather than an empty field.
+for x,z in [(80,8),(76,9),(68,14),(66,16),(65,20),(69,19)]:
+    build += [fill((x,64,z),(x+1,64,z+1),'mossy_cobblestone'),block(x,65,z,'moss_block')]
 # Continuous rail from the garage to the crater. Powered rail keeps the trip deterministic.
 for x in range(-23,85):
     build += [block(x,63,5,'redstone_block'),block(x,64,5,'powered_rail[shape=east_west,powered=true]')]
@@ -217,6 +268,24 @@ fn('story/start', 'tag @s add wotw_protagonist', setscore('owner',1), 'gamerule 
    'time set 1000','weather clear', 'gamemode adventure @s','tp @s -10 64 14 180 0',
    'execute at @s run function wotw:story/stage/00')
 
+# Interaction-only stages are completed by NeoForge events. Movement stages keep a visible destination.
+INTERACTIONS = {0:'postman',1:'home_bed',5:'crater_doc',8:'club_guest',10:'soldier',16:'scientist',19:'food',22:'field_doc',24:'tent_bed'}
+DESTINATIONS = {0:(-10,64,6),1:(-14,64,14),2:(-10,64,20),4:(-23,64,5),5:(81,64,2),7:(67,64,18),
+    8:(14,64,11),9:(14,64,4),10:(52,64,-13),12:(-10,64,10),13:(-37,64,-5),14:(-21,64,-16),15:(-20,60,-18),
+    16:(32,64,-17),17:(32,64,-5),18:(32,64,-5),19:(10,64,30),21:(19,64,26),22:(29,64,40),23:(50,64,-24),
+    24:(50,65,-24),26:(63,64,-18),27:(-10,64,10)}
+INTERACTION_OBJECTIVES = {
+    0:('Поговорите с почтальоном на крыльце (ПКМ).','Talk to the postman on the porch (right click).'),
+    1:('Прочитайте газету. Нажмите на кровать в спальне.','Read the paper, then use the bed in your room.'),
+    5:('Расспросите геолога у кратера.','Ask the geologist about the crater.'),
+    8:('Найдите клуб и предупредите посетителя.','Find the club and warn a guest.'),
+    10:('Доложите солдату у окопа, что произошло.','Report what happened to the soldier at the trench.'),
+    16:('Вылезайте через окно. Передайте камеру Форрестеру в лаборатории.','Escape through the cellar window and give the camera to Forrester in the lab.'),
+    19:('Откройте бочку с припасами в подвале кирпичного дома.','Open the supply barrel in the brick house cellar.'),
+    22:('Поговорите с Форрестером в поле.','Talk to Forrester in the field.'),
+    24:('Воспользуйтесь кроватью в палатке.','Use the bed in the tent.')}
+COMPASS = 'minecraft:compass[minecraft:custom_data~{wotw_route:1b}]'
+compass_name = tr('item.wotw.route','Маршрут • 1953','Route • 1953')
 STAGES=[]
 def zone(x,y,z,r): return f'positioned {x} {y} {z} if entity @s[distance=..{r}]'
 def held(id): return f'if items entity @s weapon.mainhand minecraft:{id}'
@@ -224,33 +293,41 @@ def has(id,label): return f'if entity @s[nbt={{Inventory:[{{id:"minecraft:{id}",
 def timer(n): return 'if '+match('clock',n)
 def stage(ru,en,condition='',*actions,cp=None):
     i=len(STAGES)
+    if i in INTERACTION_OBJECTIVES:
+        ru,en=INTERACTION_OBJECTIVES[i]
+    ru=re.sub(r' \(-?\d+, -?\d+[^)]*\)', '', ru)
+    en=re.sub(r' \(-?\d+, -?\d+[^)]*\)', '', en)
     hint=tr(f'objective.wotw.{i:02}',ru,en)
     STAGES.append((hint,condition))
+    route=[]
+    if i in DESTINATIONS:
+        x,y,z=DESTINATIONS[i]
+        route=[f"give @s minecraft:compass[minecraft:custom_name='{compass_name}',minecraft:custom_data={{wotw_route:1b}},minecraft:lodestone_tracker={{target:{{dimension:\"{D}\",pos:[I;{x},{y},{z}]}},tracked:0b}}]"]
     fn(f'story/stage/{i:02}',setscore('stage',i),setscore('clock',0),
        *([f'spawnpoint @s {cp[0]} {cp[1]} {cp[2]}'] if cp else []),
-       f'title @s actionbar {hint}', *actions)
+       f'clear @s {COMPASS}', *route, f'title @s actionbar {hint}', *actions)
 
 stage('Выйдите к почтальону у крыльца (-10, 6).','Meet the postman on the porch (-10, 6).',zone(-10,64,6,2),
       plot('morning','Пригород, 1953','Suburbia, 1953'),cp=(-10,64,14))
 stage('Подойдите к кровати дома (-14, 15).','Go to your bed at home (-14, 15).',zone(-14,64,14,2),
       f'give @s {paper}',tell('headline','Газета: «Астрономы заметили объект, движущийся к Земле».','Headline: “Astronomers Track Object on Course for Earth.”'),snd('item.book.page_turn'))
 stage('Выйдите на задний двор через боковую дверь (-10, 20).','Go out to the backyard through the side door (-10, 20).',zone(-10,64,20,2),
-      'time set 12500','effect give @s minecraft:blindness 2 0 true', 'execute positioned -5 64 16 run setblock ~ ~ ~ air', 'setblock -5 65 16 air', 'setblock -10 64 18 air','setblock -10 65 18 air',
+      'time set 13000','effect give @s minecraft:blindness 2 0 true', 'execute positioned -5 64 16 run setblock ~ ~ ~ air', 'setblock -5 65 16 air', 'setblock -10 64 18 air','setblock -10 65 18 air',
       tell('evening','Вы задремали. Вечером во дворе стало светло, как днём.','You dozed off. At dusk the backyard lit up like daylight.'))
 stage('Смотрите на восток: огонь в небе.','Look east: fire in the sky.',timer('30..'),
       *capsule(36,86,7,'meteor'),snd('entity.firework_rocket.launch',1,.6))
 stage('Сядьте в вагонетку у гаража (-23, 5) и доезжайте к кратеру (84, 5).','Ride the garage minecart (-23, 5) to the crater (84, 5).',zone(83,64,5,5),
-      clear('meteor'), *capsule(87,63,1,'landed_capsule'), particles('minecraft:explosion_emitter',87,64,1,1,'0 0 0','0'),
+      clear('meteor'), *capsule(87,62,1,'landed_capsule'), particles('minecraft:explosion_emitter',87,64,1,1,'0 0 0','0'),
       snd('entity.generic.explode'),*car('garage_car',-22,8,'light_blue_concrete'),
       'summon minecraft:minecart -22.5 64.1 5.5 {Tags:["wotw_scene","wotw_ride"]}', *car('ride_shell',-22.5,5.5,'light_blue_concrete'),
-      villager('crater_doc',83,1,'Геолог','Geologist'),npc('crowd',85,3,'Очевидец','Witness'),
+      villager('crater_doc',81,2,'Геолог','Geologist'),npc('crowd',85,3,'Очевидец','Witness'),
       *[block(x,63,z,'coarse_dirt') for x in range(83,92) for z in range(-2,5) if (x-87)**2+(z-1)**2 < 22])
 stage('Подойдите к людям у капсулы (85, 2).','Join the crowd by the capsule (85, 2).',zone(85,64,2,2.7),
       tell('crater','Геолог: «На метеорит не похоже. Видите шов на крышке?»','Geologist: “It doesn’t look like a meteorite. See the seam in the lid?”'),cp=(81,64,6))
 stage('Оставайтесь у края. Смотрите на крышку капсулы.','Stay at the rim. Watch the lid.',timer('45..'),
       *car('pickup',80,-5,'red_concrete'),npc('flag_team',84,-1,'Человек с белым флагом','Man with a white flag'),
       display('whiteflag','white_wool',(84,65,-1),(.3,.7,0),(.1,.9,1.2)),display('whiteflag','spruce_fence',(84,64,-1),(.25,0,0),(.2,2,.2)),
-      clear('landed_capsule'),*capsule(87,63,1,'open_capsule')[:2],
+      clear('landed_capsule'),*capsule(87,62,1,'open_capsule')[:2],
       display('heat_turret','copper_block',(87,64,1),(-.18,0,-.18),(.36,3.6,.36)),
       display('heat_turret','copper_block',(87,64,1),(-.68,3.6,-.61),(1.36,.36,1.22)),
       display('heat_turret','shroomlight',(87,64,1),(-.48,3.49,-.48),(.96,.12,.96),lit=True),snd('block.iron_door.open',1,.55))
@@ -296,15 +373,15 @@ stage('Вылезайте через окно на востоке подвала
 stage('Выйдите из лаборатории к дороге (32, -5).','Leave the lab and head toward the road (32, -5).',zone(32,64,-5,3),
       'clear @s minecraft:spyglass[minecraft:custom_data~{wotw_camera:1b}] 1',fill((-24,66,-21),(-14,68,-10),'air'),block(-18,64,-13,'fire'),*lens('lab_probe',34,64.4,-18),
       tell('lab','Форрестер: «Три спектра в одном объективе. Мы смогли вернуть изображение».','Forrester: “Three bands in one lens. We got the picture back.”'),cp=(31,64,-15))
-stage('Отвлеките машину: бросьте камень с улицы.','Distract the machine: throw a stone from the street.',zone(32,64,-5,6)+' if score @s wotw_throw matches 1..',
-      *saucer('lab_ship',41,71,-9),'scoreboard players set @s wotw_throw 0',f'give @s {rocks} 8',
+stage('Бросьте камень к голубой машине на дороге.','Throw a stone toward the blue car on the road.','positioned 43 64 -2 if entity @e[type=minecraft:snowball,distance=..6]',
+      *saucer('lab_ship',41,71,-9),*car('bait_car',43,-2,'light_blue_concrete'),'scoreboard players set @s wotw_throw 0',f'give @s {rocks} 8',
       tell('bait','Машина ищет лабораторию. Бросьте камень подальше от здания.','A machine is searching for the lab. Throw a stone away from the building.'))
 stage('Найдите еду в подвале кирпичного дома (10, 30; вниз по лестнице).','Find food in the brick house cellar (10, 30; down the ladder).',zone(13,60,33,3),
       tp('lab_ship',10,0,12),tell('divert','Машина уходит на звук. Лаборатория спасена.','The machine follows the sound. The lab is safe.'))
 stage('Смотрите на камеру. Достаньте топор, когда появится пилот.','Watch the camera. Draw your axe when the pilot appears.',timer('60..')+' '+held('iron_axe'),
       *lens('second_probe',15.6,60.1,32.8),tell('cellar','Снова свет трёхцветного объектива. На этот раз за ним кто-то спускается.','Light from a three-color lens again. This time someone is coming down behind it.'),cp=(10,64,28))
-stage('Выберитесь к машине над домом (19, 26) и бросьте сюжетную гранату.','Get to the ship above the house (19, 26) and throw the story grenade.',zone(19,64,26,5)+' if score @s wotw_throw matches 1..',
-      clear('pilot'),*saucer('pilot_ship',19,74,29),'clear @s minecraft:snowball[minecraft:custom_data~{wotw_rock:1b}]',
+stage('Выйдите из дома и бросьте заряд в светящийся люк машины.','Get outside and throw the charge into the ship’s glowing hatch.','positioned 19 71 29 if entity @e[type=minecraft:snowball,distance=..3]',
+      clear('pilot'),*saucer('pilot_ship',19,72,29),display('pilot_ship','shroomlight',(19,71,29),(-.5,0,-.5),(1,1,1),lit=True),'clear @s minecraft:snowball[minecraft:custom_data~{wotw_rock:1b}]',
       'scoreboard players set @s wotw_throw 0',f'give @s {grenade}',tell('pilot','Марсианин отступает к машине. У вас есть один шанс.','The Martian retreats to its machine. You have one chance.'))
 stage('Найдите Форрестера на поле (29, 40).','Find Forrester in the field (29, 40).',zone(29,64,40,4),
       clear('pilot_ship'),*saucer('wreck_house',19,68,29,True),fill((10,68,26),(18,72,36),'air'),
@@ -332,7 +409,10 @@ updates = [f'scoreboard players add #clock {O} 1',f'scoreboard players operation
 for i, (hint, condition) in enumerate(STAGES):
     # Repeat current objective after reconnect or respawn.
     updates.append(f'execute if {match("old",i)} run title @s actionbar {hint}')
-    if condition:
+    if i in INTERACTIONS:
+        extra = ' ' + has('spyglass','camera') if i == 16 else ''
+        fn('story/interact/'+INTERACTIONS[i], f'execute if {match("stage",i)}{extra} run function wotw:story/stage/{i+1:02}')
+    elif condition:
         updates.append(f'execute if {match("old",i)} {condition} run function wotw:story/stage/{i+1:02}')
     if i == 3:
         updates += [f'execute if {match("old",3)} run '+tp('meteor',1.7,-.72,-.2),

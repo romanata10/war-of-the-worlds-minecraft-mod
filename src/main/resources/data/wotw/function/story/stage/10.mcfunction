@@ -1,5 +1,7 @@
 scoreboard players set #stage wotw1953 10
 scoreboard players set #clock wotw1953 0
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;52,64,-13]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.10"}
 summon minecraft:block_display 30 64 2 {Tags:["wotw_scene","response"],block_state:{Name:"minecraft:blue_concrete"},teleport_duration:2,view_range:4f,transformation:{translation:[-1.1f,0.15f,-0.75f],scale:[2.2f,0.75f,1.5f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
 summon minecraft:block_display 30 64 2 {Tags:["wotw_scene","response"],block_state:{Name:"minecraft:gray_stained_glass"},teleport_duration:2,view_range:4f,transformation:{translation:[-0.5f,0.85f,-0.68f],scale:[1.1f,0.65f,1.36f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}

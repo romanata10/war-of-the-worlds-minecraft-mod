@@ -1,6 +1,8 @@
 scoreboard players set #stage wotw1953 27
 scoreboard players set #clock wotw1953 0
 spawnpoint @s 58 64 -18
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;-10,64,10]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.27"}
 tellraw @s {"translate":"dialogue.wotw.conclusion"}
 kill @e[tag=town_ship]

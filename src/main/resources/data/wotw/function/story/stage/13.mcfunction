@@ -1,6 +1,8 @@
 scoreboard players set #stage wotw1953 13
 scoreboard players set #clock wotw1953 0
 spawnpoint @s -23 64 2
+clear @s minecraft:compass[minecraft:custom_data~{wotw_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"item.wotw.route"}',minecraft:custom_data={wotw_route:1b},minecraft:lodestone_tracker={target:{dimension:"wotw:suburb",pos:[I;-37,64,-5]},tracked:0b}]
 title @s actionbar {"translate":"objective.wotw.13"}
 particle minecraft:dust{color:[1.0,0.06,0.02],scale:1.4} 21.0 72.5 2.0 0 0 0 0 2 force @s
 particle minecraft:dust{color:[1.0,0.06,0.02],scale:1.4} 21.36 72.2 2.28 0 0 0 0 2 force @s
