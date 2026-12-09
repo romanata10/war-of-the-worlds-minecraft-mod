@@ -93,6 +93,7 @@ def generate(fn, tr, fill, block, house, display):
     for x in range(-52,44,6): map_.append(block(x,63,2,'yellow_terracotta'))
     for x,z,c in [(29,14,'red_concrete'),(39,16,'blue_concrete'),(45,13,'white_concrete'),(53,17,'gray_concrete'),(59,13,'black_concrete'),(65,17,'yellow_concrete')]:
         map_ += [display('bay_traffic',c,(x,64,z),(-1.3,.2,-.65),(2.6,.7,1.3)),display('bay_traffic','gray_stained_glass',(x,64,z),(-.5,.92,-.61),(1,.43,1.22))]
+    map_.append(block(-96,55,-80,'polished_basalt'))
     fn('bay/build',set_('boot',3),set_('part',0))
     jobs=[]
     for offset in range(0,len(map_),384):

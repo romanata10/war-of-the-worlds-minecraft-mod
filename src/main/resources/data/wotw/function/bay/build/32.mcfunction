@@ -253,4 +253,5 @@ summon minecraft:block_display 59 64 13 {Tags:["wotw_scene","bay_traffic"],block
 summon minecraft:block_display 59 64 13 {Tags:["wotw_scene","bay_traffic"],block_state:{Name:"minecraft:gray_stained_glass"},teleport_duration:2,view_range:4f,transformation:{translation:[-0.5f,0.92f,-0.61f],scale:[1f,0.43f,1.22f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
 summon minecraft:block_display 65 64 17 {Tags:["wotw_scene","bay_traffic"],block_state:{Name:"minecraft:yellow_concrete"},teleport_duration:2,view_range:4f,transformation:{translation:[-1.3f,0.2f,-0.65f],scale:[2.6f,0.7f,1.3f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
 summon minecraft:block_display 65 64 17 {Tags:["wotw_scene","bay_traffic"],block_state:{Name:"minecraft:gray_stained_glass"},teleport_duration:2,view_range:4f,transformation:{translation:[-0.5f,0.92f,-0.61f],scale:[1f,0.43f,1.22f],left_rotation:[0f,0.0f,0f,1.0f],right_rotation:[0f,0f,0f,1f]}}
+setblock -96 55 -80 minecraft:polished_basalt
 scoreboard players set #boot wotw05 2

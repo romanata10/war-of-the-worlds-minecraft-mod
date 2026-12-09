@@ -32,7 +32,7 @@ jobs:
           touch run-gametest/server.properties
           set -o pipefail
           ./gradlew build runGameTestServer 2>&1 | tee /tmp/gradle-errors.log || {
-            while IFS= read -r line; do echo "::error::$line"; done < <(grep -E 'ERROR|Exception|[Ff]ail|[Mm]issing|[Uu]nloaded|[Tt]imed out|[Cc]ould not|[Uu]nexpected|starting|tests|[Ee][Uu][Ll][Aa]|[Cc]rash' /tmp/gradle-errors.log | cut -c1-800 | tail -44)
+            while IFS= read -r line; do echo "::error::$line"; done < <(grep -E 'ERROR|error:|Exception|[Ff]ail|[Mm]issing|[Uu]nloaded|[Tt]imed out|[Cc]ould not|[Uu]nexpected|starting|tests|[Ee][Uu][Ll][Aa]|[Cc]rash' /tmp/gradle-errors.log | cut -c1-800 | tail -44)
             exit 1
           }
 

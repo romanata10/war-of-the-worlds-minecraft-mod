@@ -82,16 +82,8 @@ public final class CampaignGameTests {
                 phase[0] = 1;
             }
             if (phase[0] == 1) {
-                if (!suburb.getBlockState(new BlockPos(-73,65,4)).is(Blocks.STONE_BUTTON)) {
-                    server.getCommands().performPrefixedCommand(source, "function wotw:bay/build_step");
-                }
-                // Once the final part ran, the harbor and the final family district both exist.
-                int complete = server.getScoreboard()
-                        .getOrCreatePlayerScore(net.minecraft.world.scores.ScoreHolder.forName("#boot"), server.getScoreboard().getObjective("wotw05")).get();
-                if (complete != 2) {
-                    server.getCommands().performPrefixedCommand(source, "function wotw:bay/build_step");
-                    helper.assertTrue(false, "Waiting for Bay terrain preparation");
-                }
+                server.getCommands().performPrefixedCommand(source, "function wotw:bay/build_step");
+                helper.assertTrue(suburb.getBlockState(new BlockPos(-96,55,-80)).is(Blocks.POLISHED_BASALT), "Waiting for Bay terrain preparation");
                 server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/01");
                 server.getCommands().performPrefixedCommand(source, "function wotw:bay/stage/28");
                 phase[0] = 2;
