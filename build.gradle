@@ -27,11 +27,6 @@ sourceSets.main.resources {
 }
 
 repositories {
-    maven {
-        name = 'FzzyMaven'
-        url = 'https://maven.fzzyhmstrs.me/'
-        content { includeGroup 'me.fzzyhmstrs' }
-    }
     mavenCentral()
     maven {
         url = "https://api.modrinth.com/maven"

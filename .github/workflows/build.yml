@@ -24,10 +24,6 @@ jobs:
       - name: Validate campaign resources
         run: python3 -m unittest discover -s tools -v
 
-      - name: Check Fzzy Config versions
-        run: |
-          curl -fsS --get --data-urlencode 'loaders=["neoforge"]' --data-urlencode 'game_versions=["1.21.1"]' https://api.modrinth.com/v2/project/fzzy-config/version | jq -r '.[0:8][] | "::notice::Fzzy: \(.version_number) \(.id)"' || true
-
       - name: Build with Gradle
         run: |
           set -o pipefail
@@ -42,3 +38,26 @@ jobs:
           name: wotw-neoforge-1.21.1
           path: build/libs/wotw-*.jar
           if-no-files-found: error
+
+  prerelease:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/arena/7c0b0ebc-war-of-the-worlds-minecraft-mo'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: wotw-neoforge-1.21.1
+          path: release
+      - name: Publish NeoForge JAR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v0.1.0-${GITHUB_SHA:0:7}"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" release/wotw-0.1.0.jar \
+              --target "$GITHUB_SHA" --prerelease --title "War of the Worlds: Stories 0.1.0" \
+              --notes "Первая версия кампании 1953. Minecraft Java 1.21.1, NeoForge 21.1.268, Java 21. Fzzy Config и Configured необязательны. Сборка проверена в CI; прохождение кампании в Minecraft ещё не проверено."
+          fi

@@ -4,7 +4,7 @@
 
 ## Как запустить
 
-Нужны **JDK 21** и доступ к репозиториям Gradle, NeoForge, Mojang и Fzzy Config. В корне проекта:
+Нужны **JDK 21** и доступ к репозиториям Gradle, NeoForge, Mojang и Modrinth Maven. В корне проекта:
 
 ```sh
 ./gradlew build

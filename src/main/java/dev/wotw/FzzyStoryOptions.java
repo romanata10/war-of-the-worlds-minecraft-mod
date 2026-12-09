@@ -23,6 +23,6 @@ public final class FzzyStoryOptions extends Config {
     }
 
     static void open() {
-        ConfigApiJava.openScreen("wotw.story_menu");
+        ConfigApiJava.INSTANCE.openScreen("wotw.story_menu");
     }
 }
