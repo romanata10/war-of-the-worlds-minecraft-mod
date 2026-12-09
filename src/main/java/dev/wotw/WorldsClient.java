@@ -1,0 +1,90 @@
+package dev.wotw;
+
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
+import net.minecraft.network.chat.Component;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.client.event.ScreenEvent;
+import net.neoforged.neoforge.client.gui.ConfigurationScreen;
+import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
+import net.neoforged.neoforge.common.NeoForge;
+
+@Mod(value = Worlds.ID, dist = Dist.CLIENT)
+public final class WorldsClient {
+    private static final String FZZY = "fzzy_config";
+
+    public WorldsClient(ModContainer container, IEventBus bus) {
+        if (ModList.get().isLoaded(FZZY)) {
+            bus.<FMLClientSetupEvent>addListener(event -> event.enqueueWork(FzzyStoryOptions::register));
+        }
+        container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
+        NeoForge.EVENT_BUS.addListener(this::addStoryButton);
+    }
+
+    private void addStoryButton(ScreenEvent.Init.Post event) {
+        if (!(event.getScreen() instanceof CreateWorldScreen parent)) return;
+        boolean selected = parent.getUiState().getGameRules().getBoolean(Worlds.STORY);
+        event.addListener(Button.builder(text(selected ? "selected" : "choose"),
+                button -> Minecraft.getInstance().setScreen(new StoryScreen(parent)))
+                .bounds(parent.width / 2 - 100, parent.height - 48, 200, 20).build());
+    }
+
+    private static Component text(String key) {
+        return Component.translatable("screen.wotw." + key);
+    }
+
+    private static final class StoryScreen extends Screen {
+        private final CreateWorldScreen parent;
+        StoryScreen(CreateWorldScreen parent) {
+            super(text("choose"));
+            this.parent = parent;
+        }
+
+        @Override protected void init() {
+            int w = Math.min(width - 24, 310);
+            int x = (width - w) / 2;
+            int y = Math.max(32, height / 2 - 65);
+            addChoice(x, y, w, "sandbox", false, true);
+            addChoice(x, y + 23, w, "1953", true, true);
+            boolean hasFzzy = ModList.get().isLoaded(FZZY);
+            boolean showPlanned = !hasFzzy || FzzyStoryOptions.showPlanned();
+            if (showPlanned) {
+                addChoice(x, y + 46, w, "2005", false, false);
+                addChoice(x, y + 69, w, "wayne", false, false);
+                addChoice(x, y + 92, w, "wells", false, false);
+            }
+            int footer = y + (showPlanned ? 115 : 46);
+            int backWidth = hasFzzy ? w / 2 - 2 : w;
+            addRenderableWidget(Button.builder(Component.translatable("gui.back"), button -> onClose())
+                    .bounds(x, footer, backWidth, 20).build());
+            if (hasFzzy) {
+                addRenderableWidget(Button.builder(text("options"), button -> FzzyStoryOptions.open())
+                        .bounds(x + backWidth + 4, footer, w - backWidth - 4, 20).build());
+            }
+        }
+
+        private void addChoice(int x, int y, int width, String label, boolean story, boolean available) {
+            var widget = addRenderableWidget(Button.builder(text(label), button -> {
+                parent.getUiState().getGameRules().getRule(Worlds.STORY).set(story, null);
+                onClose();
+            }).bounds(x, y, width, 20).build());
+            widget.active = available;
+        }
+
+        @Override public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+            renderBackground(graphics, mouseX, mouseY, partialTick);
+            super.render(graphics, mouseX, mouseY, partialTick);
+            graphics.drawCenteredString(font, title, width / 2, Math.max(12, height / 2 - 85), 0xFFFFFF);
+        }
+
+        @Override public void onClose() { minecraft.setScreen(parent); }
+    }
+}
