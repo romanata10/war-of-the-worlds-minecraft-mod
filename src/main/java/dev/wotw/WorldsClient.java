@@ -32,8 +32,9 @@ public final class WorldsClient {
 
     private void addStoryButton(ScreenEvent.Init.Post event) {
         if (!(event.getScreen() instanceof CreateWorldScreen parent)) return;
+        boolean modern = parent.getUiState().getGameRules().getBoolean(Worlds.STORY_2005);
         boolean selected = parent.getUiState().getGameRules().getBoolean(Worlds.STORY);
-        event.addListener(Button.builder(text(selected ? "selected" : "choose"),
+        event.addListener(Button.builder(text(modern ? "selected2005" : selected ? "selected" : "choose"),
                 button -> Minecraft.getInstance().setScreen(new StoryScreen(parent)))
                 .bounds(parent.width / 2 - 100, parent.height - 48, 200, 20).build());
     }
@@ -61,12 +62,12 @@ public final class WorldsClient {
             addChoice(x, y + 23, w, "1953", true, true);
             boolean hasFzzy = ModList.get().isLoaded(FZZY);
             boolean showPlanned = !hasFzzy || FzzyStoryOptions.showPlanned();
+            addChoice(x, y + 46, w, "2005", false, true);
             if (showPlanned) {
-                addChoice(x, y + 46, w, "2005", false, false);
                 addChoice(x, y + 69, w, "wayne", false, false);
                 addChoice(x, y + 92, w, "wells", false, false);
             }
-            int footer = y + (showPlanned ? 115 : 46);
+            int footer = y + (showPlanned ? 115 : 69);
             panelBottom = footer + 27;
             int backWidth = hasFzzy ? w / 2 - 2 : w;
             addRenderableWidget(Button.builder(Component.translatable("gui.back"), button -> onClose())
@@ -80,7 +81,8 @@ public final class WorldsClient {
         private void addChoice(int x, int y, int width, String label, boolean story, boolean available) {
             var widget = addRenderableWidget(Button.builder(text(label), button -> {
                 parent.getUiState().getGameRules().getRule(Worlds.STORY).set(story, null);
-                onClose();
+                parent.getUiState().getGameRules().getRule(Worlds.STORY_2005).set(label.equals("2005"), null);
+            onClose();
             }).bounds(x, y, width, 20).build());
             widget.active = available;
         }

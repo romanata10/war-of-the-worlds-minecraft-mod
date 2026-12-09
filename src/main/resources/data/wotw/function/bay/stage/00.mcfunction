@@ -1,0 +1,7 @@
+scoreboard players set #stage wotw05 0
+scoreboard players set #time wotw05 0
+clear @s minecraft:compass[minecraft:custom_data~{bay_route:1b}]
+give @s minecraft:compass[minecraft:custom_name='{"translate":"bay.wotw.compass"}',minecraft:custom_data={bay_route:1b},minecraft:lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;-73,65,4]},tracked:0b}]
+spawnpoint @s -72 64 6
+title @s actionbar {"translate":"bay.wotw.objective0"}
+tellraw @s {"translate":"bay.wotw.msg"}

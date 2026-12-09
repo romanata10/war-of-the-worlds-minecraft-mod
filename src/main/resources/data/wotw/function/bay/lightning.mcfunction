@@ -1,0 +1,21 @@
+particle minecraft:flash 39 65 3 0 0 0 0 1 force @s
+playsound minecraft:entity.lightning_bolt.thunder master @s ~ ~ ~ 1 0.7
+particle minecraft:electric_spark 38.99 66 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.64 68 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.31 70 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.10 72 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.61 74 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.23 76 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.21 78 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.60 80 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.13 82 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.29 84 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.63 86 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.01 88 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.36 90 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.69 92 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.90 94 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.39 96 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.77 98 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 38.80 100 3 .1 .3 .1 .02 5 force @s
+particle minecraft:electric_spark 39.40 102 3 .1 .3 .1 .02 5 force @s

@@ -35,7 +35,7 @@ tr('wotw.story_menu.showPlannedStories', 'Показывать будущие и
 tr('wotw.configuration.sandboxScouts', 'Марсианские разведчики в обычном мире', 'Martian scouts in regular worlds')
 
 js(ROOT / 'data/minecraft/tags/function/load.json', {'values': ['wotw:load']})
-fn('load', 'scoreboard objectives add wotw1953 dummy', 'scoreboard objectives add wotw_throw minecraft.used:minecraft.snowball')
+fn('load', 'scoreboard objectives add wotw1953 dummy', 'scoreboard objectives add wotw_throw minecraft.used:minecraft.snowball', 'scoreboard objectives add wotw05 dummy')
 D = 'minecraft:overworld'
 O = 'wotw1953'
 P = '@a[tag=wotw_protagonist,limit=1]'
@@ -203,7 +203,7 @@ for x0,x1,z in [(-42,-27,4),(-18,-7,6),(7,22,6),(24,39,6),(7,40,-5)]:
 for x,z in [(-17,10),(-7,20),(-12,20),(5,9),(22,10),(39,12),(-32,11),(-36,-13),(-29,-20),(40,22)]:
     build += [fill((x-1,63,z-1),(x+1,63,z+1),'podzol'),
               block(x-1,64,z,'poppy'),block(x,64,z-1,'dandelion'),block(x+1,64,z,'azure_bluet')]
-for cx,cz,rx,rz,h in [(78,-42,19,9,9),(102,18,12,14,10),(96,-22,12,11,7),(41,53,23,13,9),(-39,40,19,10,7)]:
+for cx,cz,rx,rz,h in [(78,-42,19,9,9),(102,18,12,14,10),(96,-22,12,11,7),(41,53,23,13,9),(-39,40,19,10,7),(19,64,25,12,14),(114,-40,25,14,24),(113,44,20,12,18)]:
     for dz in range(-rz,rz+1):
         for dx in range(-rx,rx+1):
             r=(dx/rx)**2+(dz/rz)**2
@@ -545,5 +545,8 @@ tr('entity.wotw.sedan','Седан 1953 года','1953 sedan')
 tr('entity.wotw.martian_pilot','Марсианин','Martian pilot')
 tr('entity.wotw.war_machine','Марсианская боевая машина','Martian war machine')
 tr('entity.wotw.old_tripod','Старая тренога','Old Martian tripod')
+from generate_bay import generate
+generate(fn, tr, fill, block, house, display)
+
 for lang, values in LANG.items():
     js(ROOT/f'assets/wotw/lang/{lang}.json',values)

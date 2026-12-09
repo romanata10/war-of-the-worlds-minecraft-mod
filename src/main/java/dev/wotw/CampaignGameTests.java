@@ -24,6 +24,14 @@ public final class CampaignGameTests {
             var name = ResourceLocation.fromNamespaceAndPath(Worlds.ID, function);
             helper.assertTrue(server.getFunctions().get(name).isPresent(), "Unloaded campaign function: " + name);
         }
+        for (int i = 0; i < 40; i++) {
+            var stage = ResourceLocation.fromNamespaceAndPath(Worlds.ID, String.format(java.util.Locale.ROOT, "bay/stage/%02d", i));
+            helper.assertTrue(server.getFunctions().get(stage).isPresent(), "Unloaded 2005 function: " + stage);
+        }
+        for (String path : new String[]{"bay/tick", "bay/build", "bay/update", "bay/lightning", "bay/interact/bay_ex"}) {
+            var name = ResourceLocation.fromNamespaceAndPath(Worlds.ID, path);
+            helper.assertTrue(server.getFunctions().get(name).isPresent(), "Unloaded 2005 function: " + name);
+        }
         var source = server.createCommandSourceStack().withLevel(suburb).withSuppressedOutput();
         server.getCommands().performPrefixedCommand(source, "function wotw:story/prepare");
         boolean[] built = {false};

@@ -17,6 +17,10 @@ import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 
 final class MartianRenderers {
     static void register(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(Martians.BAY_TRIPOD.get(), c -> new BayMachineRenderer(c,0));
+        event.registerEntityRenderer(Martians.UBARPOD.get(), c -> new BayMachineRenderer(c,1));
+        event.registerEntityRenderer(Martians.BAY_PROBE.get(), c -> new BayMachineRenderer(c,2));
+        event.registerEntityRenderer(Martians.BAY_ALIEN.get(), BayAlienRenderer::new);
         event.registerEntityRenderer(Martians.CAR.get(), CarRenderer::new);
         event.registerEntityRenderer(Martians.PILOT.get(), PilotRenderer::new);
         event.registerEntityRenderer(Martians.SAUCER.get(), context -> new MachineRenderer(context, false));
@@ -96,6 +100,73 @@ final class MartianRenderers {
             }
             p.popPose();
             super.render(e,yaw,delta,p,b,light);
+        }
+    }
+
+    private static final class BayAlienRenderer extends ModelRenderer<Martians.Pilot> {
+        BayAlienRenderer(EntityRendererProvider.Context context) { super(context); shadowRadius=.32f; }
+        @Override public void render(Martians.Pilot e, float yaw, float delta, PoseStack p, MultiBufferSource b, int light) {
+            p.pushPose();
+            p.mulPose(Axis.YP.rotationDegrees(-yaw));
+            float t=e.tickCount+delta;
+            part(p,b,light,Blocks.GRAY_TERRACOTTA,-.22f,.65f,-.19f,.44f,.50f,.51f);
+            part(p,b,light,Blocks.CYAN_TERRACOTTA,-.26f,1.03f,.03f,.52f,.34f,.46f);
+            part(p,b,light,Blocks.LIGHT_GRAY_TERRACOTTA,-.15f,1.36f,.09f,.30f,.18f,.33f);
+            for(int side : new int[]{-1,1}) {
+                part(p,b,LightTexture.FULL_BRIGHT,Blocks.PEARLESCENT_FROGLIGHT,side*.13f-.045f,1.17f,.465f,.09f,.075f,.042f);
+                p.pushPose(); p.translate(side*.26f,1.04,0);
+                p.mulPose(Axis.ZP.rotationDegrees(side*(23+Mth.sin(t*.33f)*7)));
+                part(p,b,light,Blocks.GRAY_TERRACOTTA,-.055f,-1.02f,-.05f,.11f,.98f,.13f);
+                part(p,b,light,Blocks.LIGHT_GRAY_TERRACOTTA,-.084f,-1.045f,-.01f,.168f,.08f,.22f);
+                p.popPose();
+            }
+            p.mulPose(Axis.XP.rotationDegrees(-24));
+            part(p,b,light,Blocks.GRAY_TERRACOTTA,-.055f,.1f,-.26f,.11f,.87f,.12f);
+            p.popPose(); super.render(e,yaw,delta,p,b,light);
+        }
+    }
+
+    private static final class BayMachineRenderer extends ModelRenderer<Martians.Machine> {
+        private final int variant;
+        BayMachineRenderer(EntityRendererProvider.Context context,int variant) { super(context); this.variant=variant; shadowRadius=variant==2?.4f:1.8f; }
+        @Override public void render(Martians.Machine e,float yaw,float delta,PoseStack p,MultiBufferSource b,int light) {
+            float t=e.tickCount+delta;
+            p.pushPose(); p.mulPose(Axis.YP.rotationDegrees(-yaw));
+            if(variant==2) {
+                p.translate(0,.18+Mth.sin(t*.18f)*.11,0);
+                part(p,b,light,Blocks.POLISHED_BLACKSTONE,-.49f,-.19f,-.29f,.98f,.43f,.64f);
+                part(p,b,LightTexture.FULL_BRIGHT,Blocks.LIGHT_BLUE_CONCRETE,-.37f,.18f,.26f,.74f,.095f,.09f);
+                part(p,b,LightTexture.FULL_BRIGHT,Blocks.LIGHT_BLUE_CONCRETE,-.37f,-.21f,.26f,.74f,.08f,.09f);
+                part(p,b,light,Blocks.BLACK_STAINED_GLASS,-.22f,-.12f,.34f,.44f,.29f,.075f);
+                part(p,b,light,Blocks.DEEPSLATE_TILES,-.06f,.17f,-.1f,.12f,1.15f,.13f);
+            } else {
+                float size=variant==1?1.32f:1f;
+                p.scale(size,size,size);
+                for(int leg=0;leg<3;leg++) {
+                    float stride=Mth.sin(t*.21f+leg*2.094f);
+                    p.pushPose(); p.mulPose(Axis.YP.rotationDegrees(leg*120+23));
+                    p.translate(0,11.45,.62); p.mulPose(Axis.XP.rotationDegrees(16+stride*8));
+                    part(p,b,light,Blocks.POLISHED_DEEPSLATE,-.17f,-5.65f,-.15f,.34f,5.65f,.30f);
+                    p.translate(0,-5.55,0); p.mulPose(Axis.XP.rotationDegrees(-8-stride*9));
+                    part(p,b,light,Blocks.DEEPSLATE_TILES,-.115f,-5.6f,-.1f,.23f,5.6f,.2f);
+                    for(int toe=-1;toe<=1;toe++) part(p,b,light,Blocks.POLISHED_BLACKSTONE,-.09f+toe*.22f,-5.75f,-.21f-toe*toe*.12f,.18f,.19f,.49f);
+                    p.popPose();
+                }
+                p.translate(0,11.45+Mth.sin(t*.21f)*.08,0);
+                part(p,b,light,Blocks.POLISHED_BLACKSTONE,-.65f,-.14f,-.60f,1.3f,2.38f,1.33f);
+                for(int i=-9;i<=9;i++) {
+                    float u=Math.abs(i)/9f;
+                    part(p,b,light,Blocks.DEEPSLATE_TILES,i*.31f-.155f,2.05f-.71f*u,-1.7f+.82f*u,.314f,.9f-.41f*u,3.56f-2.2f*u);
+                }
+                for(int side : new int[]{-1,1}) {
+                    part(p,b,LightTexture.FULL_BRIGHT,variant==1?Blocks.ORANGE_CONCRETE:Blocks.SEA_LANTERN,side*1.36f-.23f,1.98f,1.23f,.46f,.22f,.28f);
+                    p.pushPose();p.translate(side*1.25f,1.88,.52);p.mulPose(Axis.XP.rotationDegrees(-24+17*Mth.sin(t*.15f+side)));
+                    part(p,b,light,Blocks.POLISHED_BLACKSTONE,-.07f,-1.89f,-.07f,.14f,1.89f,.14f);
+                    part(p,b,LightTexture.FULL_BRIGHT,Blocks.CYAN_CONCRETE,-.073f,-2.03f,-.071f,.146f,.19f,.14f);p.popPose();
+                }
+                part(p,b,LightTexture.FULL_BRIGHT,Blocks.OCHRE_FROGLIGHT,-.23f,1.91f,1.78f,.46f,.35f,.18f);
+            }
+            p.popPose();super.render(e,yaw,delta,p,b,light);
         }
     }
 

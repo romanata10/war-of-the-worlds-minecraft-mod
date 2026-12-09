@@ -14,6 +14,8 @@ public final class Worlds {
     public static final String ID = "wotw";
     public static final GameRules.Key<GameRules.BooleanValue> STORY = GameRules.register(
             "wotw:story1953", GameRules.Category.MISC, GameRules.BooleanValue.create(false));
+    public static final GameRules.Key<GameRules.BooleanValue> STORY_2005 = GameRules.register(
+            "wotw:story2005", GameRules.Category.MISC, GameRules.BooleanValue.create(false));
     private static final ModConfigSpec SPEC;
     private static final ModConfigSpec.BooleanValue ENCOUNTERS;
     static {
@@ -36,7 +38,10 @@ public final class Worlds {
         var server = event.getServer();
         if (server.getPlayerList().getPlayerCount() == 0) return;
         var source = server.createCommandSourceStack().withSuppressedOutput();
-        if (server.overworld().getGameRules().getBoolean(STORY)) {
+        if (server.overworld().getGameRules().getBoolean(STORY_2005)) {
+            if (server.getTickCount() % 2 == 0)
+                server.getCommands().performPrefixedCommand(source, "function wotw:bay/tick");
+        } else if (server.overworld().getGameRules().getBoolean(STORY)) {
             if (server.getTickCount() % 2 == 0)
                 server.getCommands().performPrefixedCommand(source, "function wotw:story/tick");
         } else if (ENCOUNTERS.get() && server.getTickCount() % 2400 == 0) {

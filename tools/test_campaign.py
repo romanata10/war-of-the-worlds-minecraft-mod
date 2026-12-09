@@ -45,6 +45,17 @@ class CampaignResources(unittest.TestCase):
                                  fr'#(?:old|stage) wotw1953 matches {index-1}(?: .+)? run function wotw:story/stage/{index:02}\b')
         self.assertNotIn('run function wotw:story/stage/29', update)
 
+    def test_2005_stages_and_interaction_routes(self):
+        bay = FUNCTIONS / 'bay'
+        stages = sorted((bay / 'stage').glob('*.mcfunction'))
+        self.assertEqual(len(stages), 40)
+        control = (bay / 'update.mcfunction').read_text() + '\n'.join(
+            path.read_text() for path in (bay / 'interact').glob('*.mcfunction'))
+        for idx, stage in enumerate(stages):
+            self.assertEqual(stage.read_text().splitlines()[0], f'scoreboard players set #stage wotw05 {idx}')
+            if idx:
+                self.assertIn(f'run function wotw:bay/stage/{idx:02}', control)
+
     def test_translations_are_complete(self):
         languages = RES / 'assets/wotw/lang'
         ru = json.loads((languages / 'ru_ru.json').read_text(encoding='utf-8'))

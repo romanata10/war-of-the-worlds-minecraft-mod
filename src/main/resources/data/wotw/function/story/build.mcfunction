@@ -6236,6 +6236,4724 @@ setblock -36 64 48 minecraft:grass_block
 setblock -35 64 48 minecraft:grass_block
 setblock -34 64 48 minecraft:grass_block
 setblock -33 64 48 minecraft:grass_block
+setblock 17 64 53 minecraft:grass_block
+setblock 18 64 53 minecraft:grass_block
+setblock 19 64 53 minecraft:grass_block
+setblock 20 64 53 minecraft:grass_block
+setblock 21 64 53 minecraft:grass_block
+setblock 10 64 54 minecraft:grass_block
+setblock 11 64 54 minecraft:grass_block
+setblock 12 64 54 minecraft:grass_block
+setblock 13 64 54 minecraft:grass_block
+setblock 14 64 54 minecraft:dirt
+setblock 14 65 54 minecraft:grass_block
+setblock 15 64 54 minecraft:dirt
+setblock 15 65 54 minecraft:grass_block
+setblock 16 64 54 minecraft:dirt
+setblock 16 65 54 minecraft:grass_block
+setblock 17 64 54 minecraft:dirt
+setblock 17 65 54 minecraft:grass_block
+setblock 18 64 54 minecraft:dirt
+setblock 18 65 54 minecraft:grass_block
+setblock 19 64 54 minecraft:dirt
+setblock 19 65 54 minecraft:grass_block
+setblock 20 64 54 minecraft:dirt
+setblock 20 65 54 minecraft:grass_block
+setblock 21 64 54 minecraft:dirt
+setblock 21 65 54 minecraft:grass_block
+setblock 22 64 54 minecraft:dirt
+setblock 22 65 54 minecraft:grass_block
+setblock 23 64 54 minecraft:dirt
+setblock 23 65 54 minecraft:grass_block
+setblock 24 64 54 minecraft:dirt
+setblock 24 65 54 minecraft:grass_block
+setblock 25 64 54 minecraft:grass_block
+setblock 26 64 54 minecraft:grass_block
+setblock 27 64 54 minecraft:grass_block
+setblock 28 64 54 minecraft:grass_block
+setblock 6 64 55 minecraft:grass_block
+setblock 7 64 55 minecraft:grass_block
+setblock 8 64 55 minecraft:grass_block
+setblock 9 64 55 minecraft:dirt
+setblock 9 65 55 minecraft:grass_block
+setblock 10 64 55 minecraft:dirt
+setblock 10 65 55 minecraft:grass_block
+fill 11 64 55 11 65 55 minecraft:dirt
+setblock 11 66 55 minecraft:grass_block
+fill 12 64 55 12 65 55 minecraft:dirt
+setblock 12 66 55 minecraft:grass_block
+fill 13 64 55 13 65 55 minecraft:dirt
+setblock 13 66 55 minecraft:grass_block
+fill 14 64 55 14 65 55 minecraft:dirt
+setblock 14 66 55 minecraft:grass_block
+fill 15 64 55 15 66 55 minecraft:dirt
+setblock 15 67 55 minecraft:grass_block
+fill 16 64 55 16 66 55 minecraft:dirt
+setblock 16 67 55 minecraft:grass_block
+fill 17 64 55 17 66 55 minecraft:dirt
+setblock 17 67 55 minecraft:grass_block
+fill 18 64 55 18 66 55 minecraft:dirt
+setblock 18 67 55 minecraft:grass_block
+fill 19 64 55 19 66 55 minecraft:dirt
+setblock 19 67 55 minecraft:grass_block
+fill 20 64 55 20 66 55 minecraft:dirt
+setblock 20 67 55 minecraft:grass_block
+fill 21 64 55 21 66 55 minecraft:dirt
+setblock 21 67 55 minecraft:grass_block
+fill 22 64 55 22 66 55 minecraft:dirt
+setblock 22 67 55 minecraft:grass_block
+fill 23 64 55 23 66 55 minecraft:dirt
+setblock 23 67 55 minecraft:grass_block
+fill 24 64 55 24 65 55 minecraft:dirt
+setblock 24 66 55 minecraft:grass_block
+fill 25 64 55 25 65 55 minecraft:dirt
+setblock 25 66 55 minecraft:grass_block
+fill 26 64 55 26 65 55 minecraft:dirt
+setblock 26 66 55 minecraft:grass_block
+fill 27 64 55 27 65 55 minecraft:dirt
+setblock 27 66 55 minecraft:grass_block
+setblock 28 64 55 minecraft:dirt
+setblock 28 65 55 minecraft:grass_block
+setblock 29 64 55 minecraft:dirt
+setblock 29 65 55 minecraft:grass_block
+setblock 30 64 55 minecraft:grass_block
+setblock 31 64 55 minecraft:grass_block
+setblock 32 64 55 minecraft:grass_block
+setblock 4 64 56 minecraft:grass_block
+setblock 5 64 56 minecraft:grass_block
+setblock 6 64 56 minecraft:dirt
+setblock 6 65 56 minecraft:grass_block
+setblock 7 64 56 minecraft:dirt
+setblock 7 65 56 minecraft:grass_block
+fill 8 64 56 8 65 56 minecraft:dirt
+setblock 8 66 56 minecraft:grass_block
+fill 9 64 56 9 65 56 minecraft:dirt
+setblock 9 66 56 minecraft:grass_block
+fill 10 64 56 10 66 56 minecraft:dirt
+setblock 10 67 56 minecraft:grass_block
+fill 11 64 56 11 66 56 minecraft:dirt
+setblock 11 67 56 minecraft:grass_block
+fill 12 64 56 12 66 56 minecraft:dirt
+setblock 12 67 56 minecraft:grass_block
+fill 13 64 56 13 67 56 minecraft:dirt
+setblock 13 68 56 minecraft:grass_block
+fill 14 64 56 14 67 56 minecraft:dirt
+setblock 14 68 56 minecraft:grass_block
+fill 15 64 56 15 67 56 minecraft:dirt
+setblock 15 68 56 minecraft:grass_block
+fill 16 64 56 16 67 56 minecraft:dirt
+setblock 16 68 56 minecraft:grass_block
+fill 17 64 56 17 68 56 minecraft:dirt
+setblock 17 69 56 minecraft:grass_block
+fill 18 64 56 18 68 56 minecraft:dirt
+setblock 18 69 56 minecraft:grass_block
+fill 19 64 56 19 68 56 minecraft:dirt
+setblock 19 69 56 minecraft:grass_block
+fill 20 64 56 20 68 56 minecraft:dirt
+setblock 20 69 56 minecraft:grass_block
+fill 21 64 56 21 68 56 minecraft:dirt
+setblock 21 69 56 minecraft:grass_block
+fill 22 64 56 22 67 56 minecraft:dirt
+setblock 22 68 56 minecraft:grass_block
+fill 23 64 56 23 67 56 minecraft:dirt
+setblock 23 68 56 minecraft:grass_block
+fill 24 64 56 24 67 56 minecraft:dirt
+setblock 24 68 56 minecraft:grass_block
+fill 25 64 56 25 67 56 minecraft:dirt
+setblock 25 68 56 minecraft:grass_block
+fill 26 64 56 26 66 56 minecraft:dirt
+setblock 26 67 56 minecraft:grass_block
+fill 27 64 56 27 66 56 minecraft:dirt
+setblock 27 67 56 minecraft:grass_block
+fill 28 64 56 28 66 56 minecraft:dirt
+setblock 28 67 56 minecraft:grass_block
+fill 29 64 56 29 65 56 minecraft:dirt
+setblock 29 66 56 minecraft:grass_block
+fill 30 64 56 30 65 56 minecraft:dirt
+setblock 30 66 56 minecraft:grass_block
+setblock 31 64 56 minecraft:dirt
+setblock 31 65 56 minecraft:grass_block
+setblock 32 64 56 minecraft:dirt
+setblock 32 65 56 minecraft:grass_block
+setblock 33 64 56 minecraft:grass_block
+setblock 34 64 56 minecraft:grass_block
+setblock 2 64 57 minecraft:grass_block
+setblock 3 64 57 minecraft:dirt
+setblock 3 65 57 minecraft:grass_block
+setblock 4 64 57 minecraft:dirt
+setblock 4 65 57 minecraft:grass_block
+fill 5 64 57 5 65 57 minecraft:dirt
+setblock 5 66 57 minecraft:grass_block
+fill 6 64 57 6 65 57 minecraft:dirt
+setblock 6 66 57 minecraft:grass_block
+fill 7 64 57 7 66 57 minecraft:dirt
+setblock 7 67 57 minecraft:grass_block
+fill 8 64 57 8 66 57 minecraft:dirt
+setblock 8 67 57 minecraft:grass_block
+fill 9 64 57 9 67 57 minecraft:dirt
+setblock 9 68 57 minecraft:grass_block
+fill 10 64 57 10 67 57 minecraft:dirt
+setblock 10 68 57 minecraft:grass_block
+fill 11 64 57 11 68 57 minecraft:dirt
+setblock 11 69 57 minecraft:grass_block
+fill 12 64 57 12 68 57 minecraft:dirt
+setblock 12 69 57 minecraft:grass_block
+fill 13 64 57 13 68 57 minecraft:dirt
+setblock 13 69 57 minecraft:grass_block
+fill 14 64 57 14 69 57 minecraft:dirt
+setblock 14 70 57 minecraft:grass_block
+fill 15 64 57 15 69 57 minecraft:dirt
+setblock 15 70 57 minecraft:grass_block
+fill 16 64 57 16 69 57 minecraft:dirt
+setblock 16 70 57 minecraft:grass_block
+fill 17 64 57 17 69 57 minecraft:dirt
+setblock 17 70 57 minecraft:grass_block
+fill 18 64 57 18 69 57 minecraft:dirt
+setblock 18 70 57 minecraft:grass_block
+fill 19 64 57 19 69 57 minecraft:dirt
+setblock 19 70 57 minecraft:grass_block
+fill 20 64 57 20 69 57 minecraft:dirt
+setblock 20 70 57 minecraft:grass_block
+fill 21 64 57 21 69 57 minecraft:dirt
+setblock 21 70 57 minecraft:grass_block
+fill 22 64 57 22 69 57 minecraft:dirt
+setblock 22 70 57 minecraft:grass_block
+fill 23 64 57 23 69 57 minecraft:dirt
+setblock 23 70 57 minecraft:grass_block
+fill 24 64 57 24 69 57 minecraft:dirt
+setblock 24 70 57 minecraft:grass_block
+fill 25 64 57 25 68 57 minecraft:dirt
+setblock 25 69 57 minecraft:grass_block
+fill 26 64 57 26 68 57 minecraft:dirt
+setblock 26 69 57 minecraft:grass_block
+fill 27 64 57 27 68 57 minecraft:dirt
+setblock 27 69 57 minecraft:grass_block
+fill 28 64 57 28 67 57 minecraft:dirt
+setblock 28 68 57 minecraft:grass_block
+fill 29 64 57 29 67 57 minecraft:dirt
+setblock 29 68 57 minecraft:grass_block
+fill 30 64 57 30 66 57 minecraft:dirt
+setblock 30 67 57 minecraft:grass_block
+fill 31 64 57 31 66 57 minecraft:dirt
+setblock 31 67 57 minecraft:grass_block
+fill 32 64 57 32 65 57 minecraft:dirt
+setblock 32 66 57 minecraft:grass_block
+fill 33 64 57 33 65 57 minecraft:dirt
+setblock 33 66 57 minecraft:grass_block
+setblock 34 64 57 minecraft:dirt
+setblock 34 65 57 minecraft:grass_block
+setblock 35 64 57 minecraft:dirt
+setblock 35 65 57 minecraft:grass_block
+setblock 36 64 57 minecraft:grass_block
+setblock 0 64 58 minecraft:grass_block
+setblock 1 64 58 minecraft:grass_block
+setblock 2 64 58 minecraft:dirt
+setblock 2 65 58 minecraft:grass_block
+fill 3 64 58 3 65 58 minecraft:dirt
+setblock 3 66 58 minecraft:grass_block
+fill 4 64 58 4 65 58 minecraft:dirt
+setblock 4 66 58 minecraft:grass_block
+fill 5 64 58 5 66 58 minecraft:dirt
+setblock 5 67 58 minecraft:grass_block
+fill 6 64 58 6 67 58 minecraft:dirt
+setblock 6 68 58 minecraft:grass_block
+fill 7 64 58 7 67 58 minecraft:dirt
+setblock 7 68 58 minecraft:grass_block
+fill 8 64 58 8 68 58 minecraft:dirt
+setblock 8 69 58 minecraft:grass_block
+fill 9 64 58 9 68 58 minecraft:dirt
+setblock 9 69 58 minecraft:grass_block
+fill 10 64 58 10 69 58 minecraft:dirt
+setblock 10 70 58 minecraft:grass_block
+fill 11 64 58 11 69 58 minecraft:dirt
+setblock 11 70 58 minecraft:grass_block
+fill 12 64 58 12 70 58 minecraft:dirt
+setblock 12 71 58 minecraft:grass_block
+fill 13 64 58 13 70 58 minecraft:dirt
+setblock 13 71 58 minecraft:grass_block
+fill 14 64 58 14 70 58 minecraft:dirt
+setblock 14 71 58 minecraft:grass_block
+fill 15 64 58 15 70 58 minecraft:dirt
+setblock 15 71 58 minecraft:grass_block
+fill 16 64 58 16 71 58 minecraft:dirt
+setblock 16 72 58 minecraft:grass_block
+fill 17 64 58 17 71 58 minecraft:dirt
+setblock 17 72 58 minecraft:grass_block
+fill 17 73 58 17 76 58 minecraft:spruce_log
+fill 16 76 57 18 77 59 minecraft:spruce_leaves[persistent=true]
+fill 18 64 58 18 71 58 minecraft:dirt
+setblock 18 72 58 minecraft:grass_block
+fill 19 64 58 19 71 58 minecraft:dirt
+setblock 19 72 58 minecraft:grass_block
+fill 20 64 58 20 71 58 minecraft:dirt
+setblock 20 72 58 minecraft:grass_block
+fill 21 64 58 21 71 58 minecraft:dirt
+setblock 21 72 58 minecraft:grass_block
+fill 22 64 58 22 71 58 minecraft:dirt
+setblock 22 72 58 minecraft:grass_block
+fill 23 64 58 23 70 58 minecraft:dirt
+setblock 23 71 58 minecraft:grass_block
+fill 24 64 58 24 70 58 minecraft:dirt
+setblock 24 71 58 minecraft:grass_block
+fill 25 64 58 25 70 58 minecraft:dirt
+setblock 25 71 58 minecraft:grass_block
+fill 26 64 58 26 70 58 minecraft:dirt
+setblock 26 71 58 minecraft:grass_block
+fill 27 64 58 27 69 58 minecraft:dirt
+setblock 27 70 58 minecraft:grass_block
+fill 28 64 58 28 69 58 minecraft:dirt
+setblock 28 70 58 minecraft:grass_block
+fill 29 64 58 29 68 58 minecraft:dirt
+setblock 29 69 58 minecraft:grass_block
+fill 30 64 58 30 68 58 minecraft:dirt
+setblock 30 69 58 minecraft:grass_block
+fill 31 64 58 31 67 58 minecraft:dirt
+setblock 31 68 58 minecraft:grass_block
+fill 32 64 58 32 67 58 minecraft:dirt
+setblock 32 68 58 minecraft:grass_block
+fill 33 64 58 33 66 58 minecraft:dirt
+setblock 33 67 58 minecraft:grass_block
+fill 34 64 58 34 65 58 minecraft:dirt
+setblock 34 66 58 minecraft:grass_block
+fill 35 64 58 35 65 58 minecraft:dirt
+setblock 35 66 58 minecraft:grass_block
+setblock 36 64 58 minecraft:dirt
+setblock 36 65 58 minecraft:grass_block
+setblock 37 64 58 minecraft:grass_block
+setblock 38 64 58 minecraft:grass_block
+setblock -1 64 59 minecraft:grass_block
+setblock 0 64 59 minecraft:grass_block
+setblock 1 64 59 minecraft:dirt
+setblock 1 65 59 minecraft:grass_block
+fill 2 64 59 2 65 59 minecraft:dirt
+setblock 2 66 59 minecraft:grass_block
+fill 3 64 59 3 66 59 minecraft:dirt
+setblock 3 67 59 minecraft:grass_block
+fill 4 64 59 4 66 59 minecraft:dirt
+setblock 4 67 59 minecraft:grass_block
+fill 5 64 59 5 67 59 minecraft:dirt
+setblock 5 68 59 minecraft:grass_block
+fill 6 64 59 6 68 59 minecraft:dirt
+setblock 6 69 59 minecraft:grass_block
+fill 7 64 59 7 68 59 minecraft:dirt
+setblock 7 69 59 minecraft:grass_block
+fill 8 64 59 8 69 59 minecraft:dirt
+setblock 8 70 59 minecraft:grass_block
+fill 9 64 59 9 69 59 minecraft:dirt
+setblock 9 70 59 minecraft:grass_block
+fill 10 64 59 10 70 59 minecraft:dirt
+setblock 10 71 59 minecraft:grass_block
+fill 11 64 59 11 70 59 minecraft:dirt
+setblock 11 71 59 minecraft:grass_block
+fill 12 64 59 12 71 59 minecraft:dirt
+setblock 12 72 59 minecraft:grass_block
+fill 13 64 59 13 71 59 minecraft:dirt
+setblock 13 72 59 minecraft:grass_block
+fill 14 64 59 14 72 59 minecraft:dirt
+setblock 14 73 59 minecraft:grass_block
+fill 15 64 59 15 72 59 minecraft:dirt
+setblock 15 73 59 minecraft:grass_block
+fill 16 64 59 16 72 59 minecraft:dirt
+setblock 16 73 59 minecraft:grass_block
+fill 17 64 59 17 72 59 minecraft:dirt
+setblock 17 73 59 minecraft:grass_block
+fill 18 64 59 18 72 59 minecraft:dirt
+setblock 18 73 59 minecraft:grass_block
+fill 19 64 59 19 72 59 minecraft:dirt
+setblock 19 73 59 minecraft:grass_block
+fill 20 64 59 20 72 59 minecraft:dirt
+setblock 20 73 59 minecraft:grass_block
+fill 21 64 59 21 72 59 minecraft:dirt
+setblock 21 73 59 minecraft:grass_block
+fill 22 64 59 22 72 59 minecraft:dirt
+setblock 22 73 59 minecraft:grass_block
+fill 23 64 59 23 72 59 minecraft:dirt
+setblock 23 73 59 minecraft:grass_block
+fill 24 64 59 24 72 59 minecraft:dirt
+setblock 24 73 59 minecraft:grass_block
+fill 25 64 59 25 71 59 minecraft:dirt
+setblock 25 72 59 minecraft:grass_block
+fill 26 64 59 26 71 59 minecraft:dirt
+setblock 26 72 59 minecraft:grass_block
+fill 27 64 59 27 70 59 minecraft:dirt
+setblock 27 71 59 minecraft:grass_block
+fill 28 64 59 28 70 59 minecraft:dirt
+setblock 28 71 59 minecraft:grass_block
+fill 29 64 59 29 69 59 minecraft:dirt
+setblock 29 70 59 minecraft:grass_block
+fill 30 64 59 30 69 59 minecraft:dirt
+setblock 30 70 59 minecraft:grass_block
+fill 31 64 59 31 68 59 minecraft:dirt
+setblock 31 69 59 minecraft:grass_block
+fill 32 64 59 32 68 59 minecraft:dirt
+setblock 32 69 59 minecraft:grass_block
+fill 33 64 59 33 67 59 minecraft:dirt
+setblock 33 68 59 minecraft:grass_block
+fill 34 64 59 34 66 59 minecraft:dirt
+setblock 34 67 59 minecraft:grass_block
+fill 35 64 59 35 66 59 minecraft:dirt
+setblock 35 67 59 minecraft:grass_block
+fill 36 64 59 36 65 59 minecraft:dirt
+setblock 36 66 59 minecraft:grass_block
+setblock 37 64 59 minecraft:dirt
+setblock 37 65 59 minecraft:grass_block
+setblock 38 64 59 minecraft:grass_block
+setblock 39 64 59 minecraft:grass_block
+setblock -2 64 60 minecraft:grass_block
+setblock -1 64 60 minecraft:grass_block
+setblock 0 64 60 minecraft:dirt
+setblock 0 65 60 minecraft:grass_block
+fill 1 64 60 1 65 60 minecraft:dirt
+setblock 1 66 60 minecraft:grass_block
+fill 2 64 60 2 66 60 minecraft:dirt
+setblock 2 67 60 minecraft:grass_block
+fill 3 64 60 3 66 60 minecraft:dirt
+setblock 3 67 60 minecraft:grass_block
+fill 4 64 60 4 67 60 minecraft:dirt
+setblock 4 68 60 minecraft:grass_block
+fill 5 64 60 5 68 60 minecraft:dirt
+setblock 5 69 60 minecraft:grass_block
+fill 6 64 60 6 69 60 minecraft:dirt
+setblock 6 70 60 minecraft:grass_block
+fill 7 64 60 7 69 60 minecraft:dirt
+setblock 7 70 60 minecraft:grass_block
+fill 8 64 60 8 70 60 minecraft:dirt
+setblock 8 71 60 minecraft:grass_block
+fill 9 64 60 9 70 60 minecraft:dirt
+setblock 9 71 60 minecraft:grass_block
+fill 10 64 60 10 71 60 minecraft:dirt
+setblock 10 72 60 minecraft:grass_block
+fill 11 64 60 11 72 60 minecraft:dirt
+setblock 11 73 60 minecraft:grass_block
+fill 12 64 60 12 72 60 minecraft:dirt
+setblock 12 73 60 minecraft:grass_block
+fill 13 64 60 13 72 60 minecraft:dirt
+setblock 13 73 60 minecraft:grass_block
+fill 14 64 60 14 73 60 minecraft:dirt
+setblock 14 74 60 minecraft:grass_block
+fill 15 64 60 15 73 60 minecraft:dirt
+setblock 15 74 60 minecraft:grass_block
+fill 16 64 60 16 73 60 minecraft:dirt
+setblock 16 74 60 minecraft:grass_block
+fill 17 64 60 17 73 60 minecraft:dirt
+setblock 17 74 60 minecraft:grass_block
+fill 18 64 60 18 73 60 minecraft:dirt
+setblock 18 74 60 minecraft:grass_block
+fill 19 64 60 19 73 60 minecraft:dirt
+setblock 19 74 60 minecraft:grass_block
+fill 20 64 60 20 73 60 minecraft:dirt
+setblock 20 74 60 minecraft:grass_block
+fill 21 64 60 21 73 60 minecraft:dirt
+setblock 21 74 60 minecraft:grass_block
+fill 22 64 60 22 73 60 minecraft:dirt
+setblock 22 74 60 minecraft:grass_block
+fill 23 64 60 23 73 60 minecraft:dirt
+setblock 23 74 60 minecraft:grass_block
+fill 24 64 60 24 73 60 minecraft:dirt
+setblock 24 74 60 minecraft:grass_block
+fill 25 64 60 25 72 60 minecraft:dirt
+setblock 25 73 60 minecraft:grass_block
+fill 26 64 60 26 72 60 minecraft:dirt
+setblock 26 73 60 minecraft:grass_block
+fill 27 64 60 27 72 60 minecraft:dirt
+setblock 27 73 60 minecraft:grass_block
+fill 28 64 60 28 71 60 minecraft:dirt
+setblock 28 72 60 minecraft:grass_block
+fill 29 64 60 29 70 60 minecraft:dirt
+setblock 29 71 60 minecraft:grass_block
+fill 30 64 60 30 70 60 minecraft:dirt
+setblock 30 71 60 minecraft:grass_block
+fill 31 64 60 31 69 60 minecraft:dirt
+setblock 31 70 60 minecraft:grass_block
+fill 32 64 60 32 69 60 minecraft:dirt
+setblock 32 70 60 minecraft:grass_block
+fill 33 64 60 33 68 60 minecraft:dirt
+setblock 33 69 60 minecraft:grass_block
+fill 34 64 60 34 67 60 minecraft:dirt
+setblock 34 68 60 minecraft:grass_block
+fill 35 64 60 35 66 60 minecraft:dirt
+setblock 35 67 60 minecraft:grass_block
+fill 36 64 60 36 66 60 minecraft:dirt
+setblock 36 67 60 minecraft:grass_block
+fill 36 68 60 36 71 60 minecraft:spruce_log
+fill 35 71 59 37 72 61 minecraft:spruce_leaves[persistent=true]
+fill 37 64 60 37 65 60 minecraft:dirt
+setblock 37 66 60 minecraft:grass_block
+setblock 38 64 60 minecraft:dirt
+setblock 38 65 60 minecraft:grass_block
+setblock 39 64 60 minecraft:grass_block
+setblock 40 64 60 minecraft:grass_block
+setblock -3 64 61 minecraft:grass_block
+setblock -2 64 61 minecraft:grass_block
+setblock -1 64 61 minecraft:dirt
+setblock -1 65 61 minecraft:grass_block
+fill 0 64 61 0 65 61 minecraft:dirt
+setblock 0 66 61 minecraft:grass_block
+fill 1 64 61 1 66 61 minecraft:dirt
+setblock 1 67 61 minecraft:grass_block
+fill 1 68 61 1 71 61 minecraft:spruce_log
+fill 0 71 60 2 72 62 minecraft:spruce_leaves[persistent=true]
+fill 2 64 61 2 66 61 minecraft:dirt
+setblock 2 67 61 minecraft:grass_block
+fill 3 64 61 3 67 61 minecraft:dirt
+setblock 3 68 61 minecraft:grass_block
+fill 4 64 61 4 68 61 minecraft:dirt
+setblock 4 69 61 minecraft:grass_block
+fill 5 64 61 5 69 61 minecraft:dirt
+setblock 5 70 61 minecraft:grass_block
+fill 6 64 61 6 69 61 minecraft:dirt
+setblock 6 70 61 minecraft:grass_block
+fill 7 64 61 7 70 61 minecraft:dirt
+setblock 7 71 61 minecraft:grass_block
+fill 8 64 61 8 71 61 minecraft:dirt
+setblock 8 72 61 minecraft:grass_block
+fill 9 64 61 9 71 61 minecraft:dirt
+setblock 9 72 61 minecraft:grass_block
+fill 10 64 61 10 72 61 minecraft:dirt
+setblock 10 73 61 minecraft:grass_block
+fill 11 64 61 11 72 61 minecraft:dirt
+setblock 11 73 61 minecraft:grass_block
+fill 12 64 61 12 73 61 minecraft:dirt
+setblock 12 74 61 minecraft:grass_block
+fill 13 64 61 13 73 61 minecraft:dirt
+setblock 13 74 61 minecraft:grass_block
+fill 14 64 61 14 74 61 minecraft:dirt
+setblock 14 75 61 minecraft:grass_block
+fill 15 64 61 15 74 61 minecraft:dirt
+setblock 15 75 61 minecraft:grass_block
+fill 16 64 61 16 74 61 minecraft:dirt
+setblock 16 75 61 minecraft:grass_block
+fill 17 64 61 17 74 61 minecraft:dirt
+setblock 17 75 61 minecraft:grass_block
+fill 18 64 61 18 74 61 minecraft:dirt
+setblock 18 75 61 minecraft:grass_block
+fill 19 64 61 19 74 61 minecraft:dirt
+setblock 19 75 61 minecraft:grass_block
+fill 20 64 61 20 74 61 minecraft:dirt
+setblock 20 75 61 minecraft:grass_block
+fill 21 64 61 21 74 61 minecraft:dirt
+setblock 21 75 61 minecraft:grass_block
+fill 22 64 61 22 74 61 minecraft:dirt
+setblock 22 75 61 minecraft:grass_block
+fill 23 64 61 23 74 61 minecraft:dirt
+setblock 23 75 61 minecraft:grass_block
+fill 24 64 61 24 74 61 minecraft:dirt
+setblock 24 75 61 minecraft:grass_block
+fill 25 64 61 25 73 61 minecraft:dirt
+setblock 25 74 61 minecraft:grass_block
+fill 26 64 61 26 73 61 minecraft:dirt
+setblock 26 74 61 minecraft:grass_block
+fill 27 64 61 27 72 61 minecraft:dirt
+setblock 27 73 61 minecraft:grass_block
+fill 28 64 61 28 72 61 minecraft:dirt
+setblock 28 73 61 minecraft:grass_block
+fill 29 64 61 29 71 61 minecraft:dirt
+setblock 29 72 61 minecraft:grass_block
+fill 30 64 61 30 71 61 minecraft:dirt
+setblock 30 72 61 minecraft:grass_block
+fill 31 64 61 31 70 61 minecraft:dirt
+setblock 31 71 61 minecraft:grass_block
+fill 32 64 61 32 69 61 minecraft:dirt
+setblock 32 70 61 minecraft:grass_block
+fill 33 64 61 33 69 61 minecraft:dirt
+setblock 33 70 61 minecraft:grass_block
+fill 34 64 61 34 68 61 minecraft:dirt
+setblock 34 69 61 minecraft:grass_block
+fill 35 64 61 35 67 61 minecraft:dirt
+setblock 35 68 61 minecraft:grass_block
+fill 36 64 61 36 66 61 minecraft:dirt
+setblock 36 67 61 minecraft:grass_block
+fill 37 64 61 37 66 61 minecraft:dirt
+setblock 37 67 61 minecraft:grass_block
+fill 38 64 61 38 65 61 minecraft:dirt
+setblock 38 66 61 minecraft:grass_block
+setblock 39 64 61 minecraft:dirt
+setblock 39 65 61 minecraft:grass_block
+setblock 40 64 61 minecraft:grass_block
+setblock 41 64 61 minecraft:grass_block
+setblock -3 64 62 minecraft:grass_block
+setblock -2 64 62 minecraft:dirt
+setblock -2 65 62 minecraft:grass_block
+setblock -1 64 62 minecraft:dirt
+setblock -1 65 62 minecraft:grass_block
+fill 0 64 62 0 65 62 minecraft:dirt
+setblock 0 66 62 minecraft:grass_block
+fill 1 64 62 1 66 62 minecraft:dirt
+setblock 1 67 62 minecraft:grass_block
+fill 2 64 62 2 67 62 minecraft:dirt
+setblock 2 68 62 minecraft:grass_block
+fill 3 64 62 3 68 62 minecraft:dirt
+setblock 3 69 62 minecraft:grass_block
+fill 4 64 62 4 69 62 minecraft:dirt
+setblock 4 70 62 minecraft:grass_block
+fill 5 64 62 5 69 62 minecraft:dirt
+setblock 5 70 62 minecraft:grass_block
+fill 6 64 62 6 70 62 minecraft:dirt
+setblock 6 71 62 minecraft:grass_block
+fill 7 64 62 7 71 62 minecraft:dirt
+setblock 7 72 62 minecraft:grass_block
+fill 8 64 62 8 71 62 minecraft:dirt
+setblock 8 72 62 minecraft:grass_block
+fill 9 64 62 9 72 62 minecraft:dirt
+setblock 9 73 62 minecraft:grass_block
+fill 10 64 62 10 73 62 minecraft:dirt
+setblock 10 74 62 minecraft:grass_block
+fill 11 64 62 11 73 62 minecraft:dirt
+setblock 11 74 62 minecraft:grass_block
+fill 12 64 62 12 73 62 minecraft:dirt
+setblock 12 74 62 minecraft:grass_block
+fill 13 64 62 13 74 62 minecraft:dirt
+setblock 13 75 62 minecraft:grass_block
+fill 14 64 62 14 74 62 minecraft:dirt
+setblock 14 75 62 minecraft:grass_block
+fill 15 64 62 15 74 62 minecraft:dirt
+setblock 15 75 62 minecraft:grass_block
+fill 16 64 62 16 75 62 minecraft:dirt
+setblock 16 76 62 minecraft:grass_block
+fill 17 64 62 17 75 62 minecraft:dirt
+setblock 17 76 62 minecraft:grass_block
+fill 18 64 62 18 75 62 minecraft:dirt
+setblock 18 76 62 minecraft:grass_block
+fill 19 64 62 19 75 62 minecraft:dirt
+setblock 19 76 62 minecraft:grass_block
+fill 20 64 62 20 75 62 minecraft:dirt
+setblock 20 76 62 minecraft:grass_block
+fill 21 64 62 21 75 62 minecraft:dirt
+setblock 21 76 62 minecraft:grass_block
+fill 22 64 62 22 75 62 minecraft:dirt
+setblock 22 76 62 minecraft:grass_block
+fill 23 64 62 23 74 62 minecraft:dirt
+setblock 23 75 62 minecraft:grass_block
+fill 24 64 62 24 74 62 minecraft:dirt
+setblock 24 75 62 minecraft:grass_block
+fill 25 64 62 25 74 62 minecraft:dirt
+setblock 25 75 62 minecraft:grass_block
+fill 26 64 62 26 73 62 minecraft:dirt
+setblock 26 74 62 minecraft:grass_block
+fill 27 64 62 27 73 62 minecraft:dirt
+setblock 27 74 62 minecraft:grass_block
+fill 28 64 62 28 73 62 minecraft:dirt
+setblock 28 74 62 minecraft:grass_block
+fill 29 64 62 29 72 62 minecraft:dirt
+setblock 29 73 62 minecraft:grass_block
+fill 30 64 62 30 71 62 minecraft:dirt
+setblock 30 72 62 minecraft:grass_block
+fill 31 64 62 31 71 62 minecraft:dirt
+setblock 31 72 62 minecraft:grass_block
+fill 32 64 62 32 70 62 minecraft:dirt
+setblock 32 71 62 minecraft:grass_block
+fill 33 64 62 33 69 62 minecraft:dirt
+setblock 33 70 62 minecraft:grass_block
+fill 34 64 62 34 69 62 minecraft:dirt
+setblock 34 70 62 minecraft:grass_block
+fill 35 64 62 35 68 62 minecraft:dirt
+setblock 35 69 62 minecraft:grass_block
+fill 36 64 62 36 67 62 minecraft:dirt
+setblock 36 68 62 minecraft:grass_block
+fill 37 64 62 37 66 62 minecraft:dirt
+setblock 37 67 62 minecraft:grass_block
+fill 38 64 62 38 65 62 minecraft:dirt
+setblock 38 66 62 minecraft:grass_block
+setblock 39 64 62 minecraft:dirt
+setblock 39 65 62 minecraft:grass_block
+setblock 40 64 62 minecraft:dirt
+setblock 40 65 62 minecraft:grass_block
+setblock 41 64 62 minecraft:grass_block
+setblock -3 64 63 minecraft:grass_block
+setblock -2 64 63 minecraft:dirt
+setblock -2 65 63 minecraft:grass_block
+fill -1 64 63 -1 65 63 minecraft:dirt
+setblock -1 66 63 minecraft:grass_block
+fill 0 64 63 0 66 63 minecraft:dirt
+setblock 0 67 63 minecraft:grass_block
+fill 1 64 63 1 66 63 minecraft:dirt
+setblock 1 67 63 minecraft:grass_block
+fill 2 64 63 2 67 63 minecraft:dirt
+setblock 2 68 63 minecraft:grass_block
+fill 3 64 63 3 68 63 minecraft:dirt
+setblock 3 69 63 minecraft:grass_block
+fill 4 64 63 4 69 63 minecraft:dirt
+setblock 4 70 63 minecraft:grass_block
+fill 5 64 63 5 70 63 minecraft:dirt
+setblock 5 71 63 minecraft:grass_block
+fill 6 64 63 6 70 63 minecraft:dirt
+setblock 6 71 63 minecraft:grass_block
+fill 7 64 63 7 71 63 minecraft:dirt
+setblock 7 72 63 minecraft:grass_block
+fill 8 64 63 8 72 63 minecraft:dirt
+setblock 8 73 63 minecraft:grass_block
+fill 9 64 63 9 72 63 minecraft:dirt
+setblock 9 73 63 minecraft:grass_block
+fill 10 64 63 10 73 63 minecraft:dirt
+setblock 10 74 63 minecraft:grass_block
+fill 11 64 63 11 73 63 minecraft:dirt
+setblock 11 74 63 minecraft:grass_block
+fill 12 64 63 12 74 63 minecraft:dirt
+setblock 12 75 63 minecraft:grass_block
+fill 13 64 63 13 74 63 minecraft:dirt
+setblock 13 75 63 minecraft:grass_block
+fill 14 64 63 14 75 63 minecraft:dirt
+setblock 14 76 63 minecraft:grass_block
+fill 15 64 63 15 75 63 minecraft:dirt
+setblock 15 76 63 minecraft:grass_block
+fill 16 64 63 16 75 63 minecraft:dirt
+setblock 16 76 63 minecraft:grass_block
+fill 17 64 63 17 75 63 minecraft:dirt
+setblock 17 76 63 minecraft:grass_block
+fill 18 64 63 18 75 63 minecraft:dirt
+setblock 18 76 63 minecraft:grass_block
+fill 19 64 63 19 75 63 minecraft:dirt
+setblock 19 76 63 minecraft:grass_block
+fill 20 64 63 20 75 63 minecraft:dirt
+setblock 20 76 63 minecraft:grass_block
+fill 20 77 63 20 80 63 minecraft:spruce_log
+fill 19 80 62 21 81 64 minecraft:spruce_leaves[persistent=true]
+fill 21 64 63 21 75 63 minecraft:dirt
+setblock 21 76 63 minecraft:grass_block
+fill 22 64 63 22 75 63 minecraft:dirt
+setblock 22 76 63 minecraft:grass_block
+fill 23 64 63 23 75 63 minecraft:dirt
+setblock 23 76 63 minecraft:grass_block
+fill 24 64 63 24 75 63 minecraft:dirt
+setblock 24 76 63 minecraft:grass_block
+fill 25 64 63 25 74 63 minecraft:dirt
+setblock 25 75 63 minecraft:grass_block
+fill 26 64 63 26 74 63 minecraft:dirt
+setblock 26 75 63 minecraft:grass_block
+fill 27 64 63 27 73 63 minecraft:dirt
+setblock 27 74 63 minecraft:grass_block
+fill 28 64 63 28 73 63 minecraft:dirt
+setblock 28 74 63 minecraft:grass_block
+fill 29 64 63 29 72 63 minecraft:dirt
+setblock 29 73 63 minecraft:grass_block
+fill 30 64 63 30 72 63 minecraft:dirt
+setblock 30 73 63 minecraft:grass_block
+fill 31 64 63 31 71 63 minecraft:dirt
+setblock 31 72 63 minecraft:grass_block
+fill 32 64 63 32 70 63 minecraft:dirt
+setblock 32 71 63 minecraft:grass_block
+fill 33 64 63 33 70 63 minecraft:dirt
+setblock 33 71 63 minecraft:grass_block
+fill 34 64 63 34 69 63 minecraft:dirt
+setblock 34 70 63 minecraft:grass_block
+fill 35 64 63 35 68 63 minecraft:dirt
+setblock 35 69 63 minecraft:grass_block
+fill 36 64 63 36 67 63 minecraft:dirt
+setblock 36 68 63 minecraft:grass_block
+fill 37 64 63 37 66 63 minecraft:dirt
+setblock 37 67 63 minecraft:grass_block
+fill 38 64 63 38 66 63 minecraft:dirt
+setblock 38 67 63 minecraft:grass_block
+fill 39 64 63 39 65 63 minecraft:dirt
+setblock 39 66 63 minecraft:grass_block
+setblock 40 64 63 minecraft:dirt
+setblock 40 65 63 minecraft:grass_block
+setblock 41 64 63 minecraft:grass_block
+setblock -4 64 64 minecraft:grass_block
+setblock -3 64 64 minecraft:grass_block
+setblock -2 64 64 minecraft:dirt
+setblock -2 65 64 minecraft:grass_block
+fill -1 64 64 -1 65 64 minecraft:dirt
+setblock -1 66 64 minecraft:grass_block
+fill 0 64 64 0 66 64 minecraft:dirt
+setblock 0 67 64 minecraft:grass_block
+fill 1 64 64 1 67 64 minecraft:dirt
+setblock 1 68 64 minecraft:grass_block
+fill 2 64 64 2 67 64 minecraft:dirt
+setblock 2 68 64 minecraft:grass_block
+fill 3 64 64 3 68 64 minecraft:dirt
+setblock 3 69 64 minecraft:grass_block
+fill 4 64 64 4 69 64 minecraft:dirt
+setblock 4 70 64 minecraft:grass_block
+fill 5 64 64 5 70 64 minecraft:dirt
+setblock 5 71 64 minecraft:grass_block
+fill 6 64 64 6 71 64 minecraft:dirt
+setblock 6 72 64 minecraft:grass_block
+fill 7 64 64 7 71 64 minecraft:dirt
+setblock 7 72 64 minecraft:grass_block
+fill 8 64 64 8 72 64 minecraft:dirt
+setblock 8 73 64 minecraft:grass_block
+fill 9 64 64 9 72 64 minecraft:dirt
+setblock 9 73 64 minecraft:grass_block
+fill 10 64 64 10 73 64 minecraft:dirt
+setblock 10 74 64 minecraft:grass_block
+fill 11 64 64 11 74 64 minecraft:dirt
+setblock 11 75 64 minecraft:grass_block
+fill 12 64 64 12 74 64 minecraft:dirt
+setblock 12 75 64 minecraft:grass_block
+fill 13 64 64 13 74 64 minecraft:dirt
+setblock 13 75 64 minecraft:grass_block
+fill 14 64 64 14 75 64 minecraft:dirt
+setblock 14 76 64 minecraft:grass_block
+fill 15 64 64 15 75 64 minecraft:dirt
+setblock 15 76 64 minecraft:grass_block
+fill 16 64 64 16 75 64 minecraft:dirt
+setblock 16 76 64 minecraft:grass_block
+fill 17 64 64 17 75 64 minecraft:dirt
+setblock 17 76 64 minecraft:grass_block
+fill 18 64 64 18 75 64 minecraft:dirt
+setblock 18 76 64 minecraft:grass_block
+fill 19 64 64 19 76 64 minecraft:dirt
+setblock 19 77 64 minecraft:grass_block
+fill 20 64 64 20 75 64 minecraft:dirt
+setblock 20 76 64 minecraft:grass_block
+fill 21 64 64 21 75 64 minecraft:dirt
+setblock 21 76 64 minecraft:grass_block
+fill 22 64 64 22 75 64 minecraft:dirt
+setblock 22 76 64 minecraft:grass_block
+fill 23 64 64 23 75 64 minecraft:dirt
+setblock 23 76 64 minecraft:grass_block
+fill 24 64 64 24 75 64 minecraft:dirt
+setblock 24 76 64 minecraft:grass_block
+fill 25 64 64 25 74 64 minecraft:dirt
+setblock 25 75 64 minecraft:grass_block
+fill 26 64 64 26 74 64 minecraft:dirt
+setblock 26 75 64 minecraft:grass_block
+fill 27 64 64 27 74 64 minecraft:dirt
+setblock 27 75 64 minecraft:grass_block
+fill 28 64 64 28 73 64 minecraft:dirt
+setblock 28 74 64 minecraft:grass_block
+fill 29 64 64 29 72 64 minecraft:dirt
+setblock 29 73 64 minecraft:grass_block
+fill 30 64 64 30 72 64 minecraft:dirt
+setblock 30 73 64 minecraft:grass_block
+fill 31 64 64 31 71 64 minecraft:dirt
+setblock 31 72 64 minecraft:grass_block
+fill 32 64 64 32 71 64 minecraft:dirt
+setblock 32 72 64 minecraft:grass_block
+fill 33 64 64 33 70 64 minecraft:dirt
+setblock 33 71 64 minecraft:grass_block
+fill 34 64 64 34 69 64 minecraft:dirt
+setblock 34 70 64 minecraft:grass_block
+fill 35 64 64 35 68 64 minecraft:dirt
+setblock 35 69 64 minecraft:grass_block
+fill 36 64 64 36 67 64 minecraft:dirt
+setblock 36 68 64 minecraft:grass_block
+fill 37 64 64 37 67 64 minecraft:dirt
+setblock 37 68 64 minecraft:grass_block
+fill 38 64 64 38 66 64 minecraft:dirt
+setblock 38 67 64 minecraft:grass_block
+fill 39 64 64 39 65 64 minecraft:dirt
+setblock 39 66 64 minecraft:grass_block
+setblock 40 64 64 minecraft:dirt
+setblock 40 65 64 minecraft:grass_block
+setblock 41 64 64 minecraft:grass_block
+setblock 42 64 64 minecraft:grass_block
+setblock -3 64 65 minecraft:grass_block
+setblock -2 64 65 minecraft:dirt
+setblock -2 65 65 minecraft:grass_block
+fill -1 64 65 -1 65 65 minecraft:dirt
+setblock -1 66 65 minecraft:grass_block
+fill 0 64 65 0 66 65 minecraft:dirt
+setblock 0 67 65 minecraft:grass_block
+fill 1 64 65 1 66 65 minecraft:dirt
+setblock 1 67 65 minecraft:grass_block
+fill 2 64 65 2 67 65 minecraft:dirt
+setblock 2 68 65 minecraft:grass_block
+fill 3 64 65 3 68 65 minecraft:dirt
+setblock 3 69 65 minecraft:grass_block
+fill 4 64 65 4 69 65 minecraft:dirt
+setblock 4 70 65 minecraft:grass_block
+fill 5 64 65 5 70 65 minecraft:dirt
+setblock 5 71 65 minecraft:grass_block
+fill 6 64 65 6 70 65 minecraft:dirt
+setblock 6 71 65 minecraft:grass_block
+fill 7 64 65 7 71 65 minecraft:dirt
+setblock 7 72 65 minecraft:grass_block
+fill 8 64 65 8 72 65 minecraft:dirt
+setblock 8 73 65 minecraft:grass_block
+fill 9 64 65 9 72 65 minecraft:dirt
+setblock 9 73 65 minecraft:grass_block
+fill 10 64 65 10 73 65 minecraft:dirt
+setblock 10 74 65 minecraft:grass_block
+fill 11 64 65 11 73 65 minecraft:dirt
+setblock 11 74 65 minecraft:grass_block
+fill 12 64 65 12 74 65 minecraft:dirt
+setblock 12 75 65 minecraft:grass_block
+fill 13 64 65 13 74 65 minecraft:dirt
+setblock 13 75 65 minecraft:grass_block
+fill 14 64 65 14 75 65 minecraft:dirt
+setblock 14 76 65 minecraft:grass_block
+fill 15 64 65 15 75 65 minecraft:dirt
+setblock 15 76 65 minecraft:grass_block
+fill 16 64 65 16 75 65 minecraft:dirt
+setblock 16 76 65 minecraft:grass_block
+fill 17 64 65 17 75 65 minecraft:dirt
+setblock 17 76 65 minecraft:grass_block
+fill 18 64 65 18 75 65 minecraft:dirt
+setblock 18 76 65 minecraft:grass_block
+fill 19 64 65 19 75 65 minecraft:dirt
+setblock 19 76 65 minecraft:grass_block
+fill 20 64 65 20 75 65 minecraft:dirt
+setblock 20 76 65 minecraft:grass_block
+fill 21 64 65 21 75 65 minecraft:dirt
+setblock 21 76 65 minecraft:grass_block
+fill 22 64 65 22 75 65 minecraft:dirt
+setblock 22 76 65 minecraft:grass_block
+fill 23 64 65 23 75 65 minecraft:dirt
+setblock 23 76 65 minecraft:grass_block
+fill 24 64 65 24 75 65 minecraft:dirt
+setblock 24 76 65 minecraft:grass_block
+fill 25 64 65 25 74 65 minecraft:dirt
+setblock 25 75 65 minecraft:grass_block
+fill 26 64 65 26 74 65 minecraft:dirt
+setblock 26 75 65 minecraft:grass_block
+fill 27 64 65 27 73 65 minecraft:dirt
+setblock 27 74 65 minecraft:grass_block
+fill 28 64 65 28 73 65 minecraft:dirt
+setblock 28 74 65 minecraft:grass_block
+fill 29 64 65 29 72 65 minecraft:dirt
+setblock 29 73 65 minecraft:grass_block
+fill 30 64 65 30 72 65 minecraft:dirt
+setblock 30 73 65 minecraft:grass_block
+fill 31 64 65 31 71 65 minecraft:dirt
+setblock 31 72 65 minecraft:grass_block
+fill 32 64 65 32 70 65 minecraft:dirt
+setblock 32 71 65 minecraft:grass_block
+fill 33 64 65 33 70 65 minecraft:dirt
+setblock 33 71 65 minecraft:grass_block
+fill 34 64 65 34 69 65 minecraft:dirt
+setblock 34 70 65 minecraft:grass_block
+fill 35 64 65 35 68 65 minecraft:dirt
+setblock 35 69 65 minecraft:grass_block
+fill 36 64 65 36 67 65 minecraft:dirt
+setblock 36 68 65 minecraft:grass_block
+fill 37 64 65 37 66 65 minecraft:dirt
+setblock 37 67 65 minecraft:grass_block
+fill 38 64 65 38 66 65 minecraft:dirt
+setblock 38 67 65 minecraft:grass_block
+fill 39 64 65 39 65 65 minecraft:dirt
+setblock 39 66 65 minecraft:grass_block
+fill 39 67 65 39 70 65 minecraft:spruce_log
+fill 38 70 64 40 71 66 minecraft:spruce_leaves[persistent=true]
+setblock 40 64 65 minecraft:dirt
+setblock 40 65 65 minecraft:grass_block
+setblock 41 64 65 minecraft:grass_block
+setblock -3 64 66 minecraft:grass_block
+setblock -2 64 66 minecraft:dirt
+setblock -2 65 66 minecraft:grass_block
+setblock -1 64 66 minecraft:dirt
+setblock -1 65 66 minecraft:grass_block
+fill 0 64 66 0 65 66 minecraft:dirt
+setblock 0 66 66 minecraft:grass_block
+fill 1 64 66 1 66 66 minecraft:dirt
+setblock 1 67 66 minecraft:grass_block
+fill 2 64 66 2 67 66 minecraft:dirt
+setblock 2 68 66 minecraft:grass_block
+fill 3 64 66 3 68 66 minecraft:dirt
+setblock 3 69 66 minecraft:grass_block
+fill 4 64 66 4 69 66 minecraft:dirt
+setblock 4 70 66 minecraft:grass_block
+fill 4 71 66 4 74 66 minecraft:spruce_log
+fill 3 74 65 5 75 67 minecraft:spruce_leaves[persistent=true]
+fill 5 64 66 5 69 66 minecraft:dirt
+setblock 5 70 66 minecraft:grass_block
+fill 6 64 66 6 70 66 minecraft:dirt
+setblock 6 71 66 minecraft:grass_block
+fill 7 64 66 7 71 66 minecraft:dirt
+setblock 7 72 66 minecraft:grass_block
+fill 8 64 66 8 71 66 minecraft:dirt
+setblock 8 72 66 minecraft:grass_block
+fill 9 64 66 9 72 66 minecraft:dirt
+setblock 9 73 66 minecraft:grass_block
+fill 10 64 66 10 73 66 minecraft:dirt
+setblock 10 74 66 minecraft:grass_block
+fill 11 64 66 11 73 66 minecraft:dirt
+setblock 11 74 66 minecraft:grass_block
+fill 12 64 66 12 73 66 minecraft:dirt
+setblock 12 74 66 minecraft:grass_block
+fill 13 64 66 13 74 66 minecraft:dirt
+setblock 13 75 66 minecraft:grass_block
+fill 14 64 66 14 74 66 minecraft:dirt
+setblock 14 75 66 minecraft:grass_block
+fill 15 64 66 15 74 66 minecraft:dirt
+setblock 15 75 66 minecraft:grass_block
+fill 16 64 66 16 75 66 minecraft:dirt
+setblock 16 76 66 minecraft:grass_block
+fill 17 64 66 17 75 66 minecraft:dirt
+setblock 17 76 66 minecraft:grass_block
+fill 18 64 66 18 75 66 minecraft:dirt
+setblock 18 76 66 minecraft:grass_block
+fill 19 64 66 19 75 66 minecraft:dirt
+setblock 19 76 66 minecraft:grass_block
+fill 20 64 66 20 75 66 minecraft:dirt
+setblock 20 76 66 minecraft:grass_block
+fill 21 64 66 21 75 66 minecraft:dirt
+setblock 21 76 66 minecraft:grass_block
+fill 22 64 66 22 75 66 minecraft:dirt
+setblock 22 76 66 minecraft:grass_block
+fill 23 64 66 23 74 66 minecraft:dirt
+setblock 23 75 66 minecraft:grass_block
+fill 24 64 66 24 74 66 minecraft:dirt
+setblock 24 75 66 minecraft:grass_block
+fill 25 64 66 25 74 66 minecraft:dirt
+setblock 25 75 66 minecraft:grass_block
+fill 26 64 66 26 73 66 minecraft:dirt
+setblock 26 74 66 minecraft:grass_block
+fill 27 64 66 27 73 66 minecraft:dirt
+setblock 27 74 66 minecraft:grass_block
+fill 28 64 66 28 73 66 minecraft:dirt
+setblock 28 74 66 minecraft:grass_block
+fill 29 64 66 29 72 66 minecraft:dirt
+setblock 29 73 66 minecraft:grass_block
+fill 30 64 66 30 71 66 minecraft:dirt
+setblock 30 72 66 minecraft:grass_block
+fill 31 64 66 31 71 66 minecraft:dirt
+setblock 31 72 66 minecraft:grass_block
+fill 32 64 66 32 70 66 minecraft:dirt
+setblock 32 71 66 minecraft:grass_block
+fill 33 64 66 33 69 66 minecraft:dirt
+setblock 33 70 66 minecraft:grass_block
+fill 34 64 66 34 69 66 minecraft:dirt
+setblock 34 70 66 minecraft:grass_block
+fill 35 64 66 35 68 66 minecraft:dirt
+setblock 35 69 66 minecraft:grass_block
+fill 36 64 66 36 67 66 minecraft:dirt
+setblock 36 68 66 minecraft:grass_block
+fill 37 64 66 37 66 66 minecraft:dirt
+setblock 37 67 66 minecraft:grass_block
+fill 38 64 66 38 65 66 minecraft:dirt
+setblock 38 66 66 minecraft:grass_block
+setblock 39 64 66 minecraft:dirt
+setblock 39 65 66 minecraft:grass_block
+setblock 40 64 66 minecraft:dirt
+setblock 40 65 66 minecraft:grass_block
+setblock 41 64 66 minecraft:grass_block
+setblock -3 64 67 minecraft:grass_block
+setblock -2 64 67 minecraft:grass_block
+setblock -1 64 67 minecraft:dirt
+setblock -1 65 67 minecraft:grass_block
+fill 0 64 67 0 65 67 minecraft:dirt
+setblock 0 66 67 minecraft:grass_block
+fill 1 64 67 1 66 67 minecraft:dirt
+setblock 1 67 67 minecraft:grass_block
+fill 2 64 67 2 66 67 minecraft:dirt
+setblock 2 67 67 minecraft:grass_block
+fill 3 64 67 3 67 67 minecraft:dirt
+setblock 3 68 67 minecraft:grass_block
+fill 4 64 67 4 68 67 minecraft:dirt
+setblock 4 69 67 minecraft:grass_block
+fill 5 64 67 5 69 67 minecraft:dirt
+setblock 5 70 67 minecraft:grass_block
+fill 6 64 67 6 69 67 minecraft:dirt
+setblock 6 70 67 minecraft:grass_block
+fill 7 64 67 7 70 67 minecraft:dirt
+setblock 7 71 67 minecraft:grass_block
+fill 8 64 67 8 71 67 minecraft:dirt
+setblock 8 72 67 minecraft:grass_block
+fill 9 64 67 9 71 67 minecraft:dirt
+setblock 9 72 67 minecraft:grass_block
+fill 10 64 67 10 72 67 minecraft:dirt
+setblock 10 73 67 minecraft:grass_block
+fill 11 64 67 11 72 67 minecraft:dirt
+setblock 11 73 67 minecraft:grass_block
+fill 12 64 67 12 73 67 minecraft:dirt
+setblock 12 74 67 minecraft:grass_block
+fill 13 64 67 13 73 67 minecraft:dirt
+setblock 13 74 67 minecraft:grass_block
+fill 14 64 67 14 74 67 minecraft:dirt
+setblock 14 75 67 minecraft:grass_block
+fill 15 64 67 15 74 67 minecraft:dirt
+setblock 15 75 67 minecraft:grass_block
+fill 16 64 67 16 74 67 minecraft:dirt
+setblock 16 75 67 minecraft:grass_block
+fill 17 64 67 17 74 67 minecraft:dirt
+setblock 17 75 67 minecraft:grass_block
+fill 18 64 67 18 74 67 minecraft:dirt
+setblock 18 75 67 minecraft:grass_block
+fill 19 64 67 19 74 67 minecraft:dirt
+setblock 19 75 67 minecraft:grass_block
+fill 20 64 67 20 74 67 minecraft:dirt
+setblock 20 75 67 minecraft:grass_block
+fill 21 64 67 21 74 67 minecraft:dirt
+setblock 21 75 67 minecraft:grass_block
+fill 22 64 67 22 74 67 minecraft:dirt
+setblock 22 75 67 minecraft:grass_block
+fill 23 64 67 23 74 67 minecraft:dirt
+setblock 23 75 67 minecraft:grass_block
+fill 24 64 67 24 74 67 minecraft:dirt
+setblock 24 75 67 minecraft:grass_block
+fill 25 64 67 25 73 67 minecraft:dirt
+setblock 25 74 67 minecraft:grass_block
+fill 26 64 67 26 73 67 minecraft:dirt
+setblock 26 74 67 minecraft:grass_block
+fill 27 64 67 27 72 67 minecraft:dirt
+setblock 27 73 67 minecraft:grass_block
+fill 28 64 67 28 72 67 minecraft:dirt
+setblock 28 73 67 minecraft:grass_block
+fill 29 64 67 29 71 67 minecraft:dirt
+setblock 29 72 67 minecraft:grass_block
+fill 30 64 67 30 71 67 minecraft:dirt
+setblock 30 72 67 minecraft:grass_block
+fill 31 64 67 31 70 67 minecraft:dirt
+setblock 31 71 67 minecraft:grass_block
+fill 32 64 67 32 69 67 minecraft:dirt
+setblock 32 70 67 minecraft:grass_block
+fill 33 64 67 33 69 67 minecraft:dirt
+setblock 33 70 67 minecraft:grass_block
+fill 34 64 67 34 68 67 minecraft:dirt
+setblock 34 69 67 minecraft:grass_block
+fill 35 64 67 35 67 67 minecraft:dirt
+setblock 35 68 67 minecraft:grass_block
+fill 36 64 67 36 66 67 minecraft:dirt
+setblock 36 67 67 minecraft:grass_block
+fill 37 64 67 37 66 67 minecraft:dirt
+setblock 37 67 67 minecraft:grass_block
+fill 38 64 67 38 65 67 minecraft:dirt
+setblock 38 66 67 minecraft:grass_block
+setblock 39 64 67 minecraft:dirt
+setblock 39 65 67 minecraft:grass_block
+setblock 40 64 67 minecraft:grass_block
+setblock 41 64 67 minecraft:grass_block
+setblock -2 64 68 minecraft:grass_block
+setblock -1 64 68 minecraft:grass_block
+setblock 0 64 68 minecraft:dirt
+setblock 0 65 68 minecraft:grass_block
+fill 1 64 68 1 65 68 minecraft:dirt
+setblock 1 66 68 minecraft:grass_block
+fill 2 64 68 2 66 68 minecraft:dirt
+setblock 2 67 68 minecraft:grass_block
+fill 3 64 68 3 66 68 minecraft:dirt
+setblock 3 67 68 minecraft:grass_block
+fill 4 64 68 4 67 68 minecraft:dirt
+setblock 4 68 68 minecraft:grass_block
+fill 5 64 68 5 68 68 minecraft:dirt
+setblock 5 69 68 minecraft:grass_block
+fill 6 64 68 6 69 68 minecraft:dirt
+setblock 6 70 68 minecraft:grass_block
+fill 7 64 68 7 69 68 minecraft:dirt
+setblock 7 70 68 minecraft:grass_block
+fill 8 64 68 8 70 68 minecraft:dirt
+setblock 8 71 68 minecraft:grass_block
+fill 9 64 68 9 70 68 minecraft:dirt
+setblock 9 71 68 minecraft:grass_block
+fill 10 64 68 10 71 68 minecraft:dirt
+setblock 10 72 68 minecraft:grass_block
+fill 11 64 68 11 72 68 minecraft:dirt
+setblock 11 73 68 minecraft:grass_block
+fill 12 64 68 12 72 68 minecraft:dirt
+setblock 12 73 68 minecraft:grass_block
+fill 13 64 68 13 72 68 minecraft:dirt
+setblock 13 73 68 minecraft:grass_block
+fill 14 64 68 14 73 68 minecraft:dirt
+setblock 14 74 68 minecraft:grass_block
+fill 15 64 68 15 73 68 minecraft:dirt
+setblock 15 74 68 minecraft:grass_block
+fill 16 64 68 16 73 68 minecraft:dirt
+setblock 16 74 68 minecraft:grass_block
+fill 17 64 68 17 73 68 minecraft:dirt
+setblock 17 74 68 minecraft:grass_block
+fill 18 64 68 18 73 68 minecraft:dirt
+setblock 18 74 68 minecraft:grass_block
+fill 19 64 68 19 73 68 minecraft:dirt
+setblock 19 74 68 minecraft:grass_block
+fill 20 64 68 20 73 68 minecraft:dirt
+setblock 20 74 68 minecraft:grass_block
+fill 21 64 68 21 73 68 minecraft:dirt
+setblock 21 74 68 minecraft:grass_block
+fill 22 64 68 22 73 68 minecraft:dirt
+setblock 22 74 68 minecraft:grass_block
+fill 23 64 68 23 73 68 minecraft:dirt
+setblock 23 74 68 minecraft:grass_block
+fill 23 75 68 23 78 68 minecraft:spruce_log
+fill 22 78 67 24 79 69 minecraft:spruce_leaves[persistent=true]
+fill 24 64 68 24 73 68 minecraft:dirt
+setblock 24 74 68 minecraft:grass_block
+fill 25 64 68 25 72 68 minecraft:dirt
+setblock 25 73 68 minecraft:grass_block
+fill 26 64 68 26 72 68 minecraft:dirt
+setblock 26 73 68 minecraft:grass_block
+fill 27 64 68 27 72 68 minecraft:dirt
+setblock 27 73 68 minecraft:grass_block
+fill 28 64 68 28 71 68 minecraft:dirt
+setblock 28 72 68 minecraft:grass_block
+fill 29 64 68 29 70 68 minecraft:dirt
+setblock 29 71 68 minecraft:grass_block
+fill 30 64 68 30 70 68 minecraft:dirt
+setblock 30 71 68 minecraft:grass_block
+fill 31 64 68 31 69 68 minecraft:dirt
+setblock 31 70 68 minecraft:grass_block
+fill 32 64 68 32 69 68 minecraft:dirt
+setblock 32 70 68 minecraft:grass_block
+fill 33 64 68 33 68 68 minecraft:dirt
+setblock 33 69 68 minecraft:grass_block
+fill 34 64 68 34 67 68 minecraft:dirt
+setblock 34 68 68 minecraft:grass_block
+fill 35 64 68 35 66 68 minecraft:dirt
+setblock 35 67 68 minecraft:grass_block
+fill 36 64 68 36 66 68 minecraft:dirt
+setblock 36 67 68 minecraft:grass_block
+fill 37 64 68 37 65 68 minecraft:dirt
+setblock 37 66 68 minecraft:grass_block
+setblock 38 64 68 minecraft:dirt
+setblock 38 65 68 minecraft:grass_block
+setblock 39 64 68 minecraft:grass_block
+setblock 40 64 68 minecraft:grass_block
+setblock -1 64 69 minecraft:grass_block
+setblock 0 64 69 minecraft:grass_block
+setblock 1 64 69 minecraft:dirt
+setblock 1 65 69 minecraft:grass_block
+fill 2 64 69 2 65 69 minecraft:dirt
+setblock 2 66 69 minecraft:grass_block
+fill 3 64 69 3 66 69 minecraft:dirt
+setblock 3 67 69 minecraft:grass_block
+fill 4 64 69 4 66 69 minecraft:dirt
+setblock 4 67 69 minecraft:grass_block
+fill 5 64 69 5 67 69 minecraft:dirt
+setblock 5 68 69 minecraft:grass_block
+fill 6 64 69 6 68 69 minecraft:dirt
+setblock 6 69 69 minecraft:grass_block
+fill 7 64 69 7 68 69 minecraft:dirt
+setblock 7 69 69 minecraft:grass_block
+fill 8 64 69 8 69 69 minecraft:dirt
+setblock 8 70 69 minecraft:grass_block
+fill 9 64 69 9 69 69 minecraft:dirt
+setblock 9 70 69 minecraft:grass_block
+fill 10 64 69 10 70 69 minecraft:dirt
+setblock 10 71 69 minecraft:grass_block
+fill 11 64 69 11 70 69 minecraft:dirt
+setblock 11 71 69 minecraft:grass_block
+fill 12 64 69 12 71 69 minecraft:dirt
+setblock 12 72 69 minecraft:grass_block
+fill 13 64 69 13 71 69 minecraft:dirt
+setblock 13 72 69 minecraft:grass_block
+fill 14 64 69 14 72 69 minecraft:dirt
+setblock 14 73 69 minecraft:grass_block
+fill 15 64 69 15 72 69 minecraft:dirt
+setblock 15 73 69 minecraft:grass_block
+fill 16 64 69 16 72 69 minecraft:dirt
+setblock 16 73 69 minecraft:grass_block
+fill 17 64 69 17 72 69 minecraft:dirt
+setblock 17 73 69 minecraft:grass_block
+fill 18 64 69 18 72 69 minecraft:dirt
+setblock 18 73 69 minecraft:grass_block
+fill 19 64 69 19 72 69 minecraft:dirt
+setblock 19 73 69 minecraft:grass_block
+fill 20 64 69 20 72 69 minecraft:dirt
+setblock 20 73 69 minecraft:grass_block
+fill 21 64 69 21 72 69 minecraft:dirt
+setblock 21 73 69 minecraft:grass_block
+fill 22 64 69 22 72 69 minecraft:dirt
+setblock 22 73 69 minecraft:grass_block
+fill 23 64 69 23 72 69 minecraft:dirt
+setblock 23 73 69 minecraft:grass_block
+fill 24 64 69 24 72 69 minecraft:dirt
+setblock 24 73 69 minecraft:grass_block
+fill 25 64 69 25 71 69 minecraft:dirt
+setblock 25 72 69 minecraft:grass_block
+fill 26 64 69 26 71 69 minecraft:dirt
+setblock 26 72 69 minecraft:grass_block
+fill 27 64 69 27 70 69 minecraft:dirt
+setblock 27 71 69 minecraft:grass_block
+fill 28 64 69 28 70 69 minecraft:dirt
+setblock 28 71 69 minecraft:grass_block
+fill 29 64 69 29 69 69 minecraft:dirt
+setblock 29 70 69 minecraft:grass_block
+fill 30 64 69 30 69 69 minecraft:dirt
+setblock 30 70 69 minecraft:grass_block
+fill 31 64 69 31 68 69 minecraft:dirt
+setblock 31 69 69 minecraft:grass_block
+fill 32 64 69 32 68 69 minecraft:dirt
+setblock 32 69 69 minecraft:grass_block
+fill 33 64 69 33 67 69 minecraft:dirt
+setblock 33 68 69 minecraft:grass_block
+fill 34 64 69 34 66 69 minecraft:dirt
+setblock 34 67 69 minecraft:grass_block
+fill 35 64 69 35 66 69 minecraft:dirt
+setblock 35 67 69 minecraft:grass_block
+fill 36 64 69 36 65 69 minecraft:dirt
+setblock 36 66 69 minecraft:grass_block
+setblock 37 64 69 minecraft:dirt
+setblock 37 65 69 minecraft:grass_block
+setblock 38 64 69 minecraft:grass_block
+setblock 39 64 69 minecraft:grass_block
+setblock 0 64 70 minecraft:grass_block
+setblock 1 64 70 minecraft:grass_block
+setblock 2 64 70 minecraft:dirt
+setblock 2 65 70 minecraft:grass_block
+fill 3 64 70 3 65 70 minecraft:dirt
+setblock 3 66 70 minecraft:grass_block
+fill 4 64 70 4 65 70 minecraft:dirt
+setblock 4 66 70 minecraft:grass_block
+fill 5 64 70 5 66 70 minecraft:dirt
+setblock 5 67 70 minecraft:grass_block
+fill 6 64 70 6 67 70 minecraft:dirt
+setblock 6 68 70 minecraft:grass_block
+fill 7 64 70 7 67 70 minecraft:dirt
+setblock 7 68 70 minecraft:grass_block
+fill 8 64 70 8 68 70 minecraft:dirt
+setblock 8 69 70 minecraft:grass_block
+fill 9 64 70 9 68 70 minecraft:dirt
+setblock 9 69 70 minecraft:grass_block
+fill 10 64 70 10 69 70 minecraft:dirt
+setblock 10 70 70 minecraft:grass_block
+fill 11 64 70 11 69 70 minecraft:dirt
+setblock 11 70 70 minecraft:grass_block
+fill 12 64 70 12 70 70 minecraft:dirt
+setblock 12 71 70 minecraft:grass_block
+fill 13 64 70 13 70 70 minecraft:dirt
+setblock 13 71 70 minecraft:grass_block
+fill 14 64 70 14 70 70 minecraft:dirt
+setblock 14 71 70 minecraft:grass_block
+fill 15 64 70 15 70 70 minecraft:dirt
+setblock 15 71 70 minecraft:grass_block
+fill 16 64 70 16 71 70 minecraft:dirt
+setblock 16 72 70 minecraft:grass_block
+fill 17 64 70 17 71 70 minecraft:dirt
+setblock 17 72 70 minecraft:grass_block
+fill 18 64 70 18 71 70 minecraft:dirt
+setblock 18 72 70 minecraft:grass_block
+fill 19 64 70 19 71 70 minecraft:dirt
+setblock 19 72 70 minecraft:grass_block
+fill 20 64 70 20 71 70 minecraft:dirt
+setblock 20 72 70 minecraft:grass_block
+fill 21 64 70 21 71 70 minecraft:dirt
+setblock 21 72 70 minecraft:grass_block
+fill 22 64 70 22 71 70 minecraft:dirt
+setblock 22 72 70 minecraft:grass_block
+fill 23 64 70 23 70 70 minecraft:dirt
+setblock 23 71 70 minecraft:grass_block
+fill 24 64 70 24 70 70 minecraft:dirt
+setblock 24 71 70 minecraft:grass_block
+fill 25 64 70 25 70 70 minecraft:dirt
+setblock 25 71 70 minecraft:grass_block
+fill 26 64 70 26 70 70 minecraft:dirt
+setblock 26 71 70 minecraft:grass_block
+fill 27 64 70 27 69 70 minecraft:dirt
+setblock 27 70 70 minecraft:grass_block
+fill 28 64 70 28 69 70 minecraft:dirt
+setblock 28 70 70 minecraft:grass_block
+fill 29 64 70 29 68 70 minecraft:dirt
+setblock 29 69 70 minecraft:grass_block
+fill 30 64 70 30 68 70 minecraft:dirt
+setblock 30 69 70 minecraft:grass_block
+fill 31 64 70 31 67 70 minecraft:dirt
+setblock 31 68 70 minecraft:grass_block
+fill 32 64 70 32 67 70 minecraft:dirt
+setblock 32 68 70 minecraft:grass_block
+fill 33 64 70 33 66 70 minecraft:dirt
+setblock 33 67 70 minecraft:grass_block
+fill 34 64 70 34 65 70 minecraft:dirt
+setblock 34 66 70 minecraft:grass_block
+fill 35 64 70 35 65 70 minecraft:dirt
+setblock 35 66 70 minecraft:grass_block
+setblock 36 64 70 minecraft:dirt
+setblock 36 65 70 minecraft:grass_block
+setblock 37 64 70 minecraft:grass_block
+setblock 38 64 70 minecraft:grass_block
+setblock 2 64 71 minecraft:grass_block
+setblock 3 64 71 minecraft:dirt
+setblock 3 65 71 minecraft:grass_block
+setblock 4 64 71 minecraft:dirt
+setblock 4 65 71 minecraft:grass_block
+fill 5 64 71 5 65 71 minecraft:dirt
+setblock 5 66 71 minecraft:grass_block
+fill 6 64 71 6 65 71 minecraft:dirt
+setblock 6 66 71 minecraft:grass_block
+fill 7 64 71 7 66 71 minecraft:dirt
+setblock 7 67 71 minecraft:grass_block
+fill 7 68 71 7 71 71 minecraft:spruce_log
+fill 6 71 70 8 72 72 minecraft:spruce_leaves[persistent=true]
+fill 8 64 71 8 66 71 minecraft:dirt
+setblock 8 67 71 minecraft:grass_block
+fill 9 64 71 9 67 71 minecraft:dirt
+setblock 9 68 71 minecraft:grass_block
+fill 10 64 71 10 67 71 minecraft:dirt
+setblock 10 68 71 minecraft:grass_block
+fill 11 64 71 11 68 71 minecraft:dirt
+setblock 11 69 71 minecraft:grass_block
+fill 12 64 71 12 68 71 minecraft:dirt
+setblock 12 69 71 minecraft:grass_block
+fill 13 64 71 13 68 71 minecraft:dirt
+setblock 13 69 71 minecraft:grass_block
+fill 14 64 71 14 69 71 minecraft:dirt
+setblock 14 70 71 minecraft:grass_block
+fill 15 64 71 15 69 71 minecraft:dirt
+setblock 15 70 71 minecraft:grass_block
+fill 16 64 71 16 69 71 minecraft:dirt
+setblock 16 70 71 minecraft:grass_block
+fill 17 64 71 17 69 71 minecraft:dirt
+setblock 17 70 71 minecraft:grass_block
+fill 18 64 71 18 69 71 minecraft:dirt
+setblock 18 70 71 minecraft:grass_block
+fill 19 64 71 19 69 71 minecraft:dirt
+setblock 19 70 71 minecraft:grass_block
+fill 20 64 71 20 69 71 minecraft:dirt
+setblock 20 70 71 minecraft:grass_block
+fill 21 64 71 21 69 71 minecraft:dirt
+setblock 21 70 71 minecraft:grass_block
+fill 22 64 71 22 69 71 minecraft:dirt
+setblock 22 70 71 minecraft:grass_block
+fill 23 64 71 23 69 71 minecraft:dirt
+setblock 23 70 71 minecraft:grass_block
+fill 24 64 71 24 69 71 minecraft:dirt
+setblock 24 70 71 minecraft:grass_block
+fill 25 64 71 25 68 71 minecraft:dirt
+setblock 25 69 71 minecraft:grass_block
+fill 26 64 71 26 68 71 minecraft:dirt
+setblock 26 69 71 minecraft:grass_block
+fill 27 64 71 27 68 71 minecraft:dirt
+setblock 27 69 71 minecraft:grass_block
+fill 28 64 71 28 67 71 minecraft:dirt
+setblock 28 68 71 minecraft:grass_block
+fill 29 64 71 29 67 71 minecraft:dirt
+setblock 29 68 71 minecraft:grass_block
+fill 30 64 71 30 66 71 minecraft:dirt
+setblock 30 67 71 minecraft:grass_block
+fill 31 64 71 31 66 71 minecraft:dirt
+setblock 31 67 71 minecraft:grass_block
+fill 32 64 71 32 65 71 minecraft:dirt
+setblock 32 66 71 minecraft:grass_block
+fill 33 64 71 33 65 71 minecraft:dirt
+setblock 33 66 71 minecraft:grass_block
+setblock 34 64 71 minecraft:dirt
+setblock 34 65 71 minecraft:grass_block
+setblock 35 64 71 minecraft:dirt
+setblock 35 65 71 minecraft:grass_block
+setblock 36 64 71 minecraft:grass_block
+setblock 4 64 72 minecraft:grass_block
+setblock 5 64 72 minecraft:grass_block
+setblock 6 64 72 minecraft:dirt
+setblock 6 65 72 minecraft:grass_block
+setblock 7 64 72 minecraft:dirt
+setblock 7 65 72 minecraft:grass_block
+fill 8 64 72 8 65 72 minecraft:dirt
+setblock 8 66 72 minecraft:grass_block
+fill 9 64 72 9 65 72 minecraft:dirt
+setblock 9 66 72 minecraft:grass_block
+fill 10 64 72 10 66 72 minecraft:dirt
+setblock 10 67 72 minecraft:grass_block
+fill 11 64 72 11 66 72 minecraft:dirt
+setblock 11 67 72 minecraft:grass_block
+fill 12 64 72 12 66 72 minecraft:dirt
+setblock 12 67 72 minecraft:grass_block
+fill 13 64 72 13 67 72 minecraft:dirt
+setblock 13 68 72 minecraft:grass_block
+fill 14 64 72 14 67 72 minecraft:dirt
+setblock 14 68 72 minecraft:grass_block
+fill 15 64 72 15 67 72 minecraft:dirt
+setblock 15 68 72 minecraft:grass_block
+fill 16 64 72 16 67 72 minecraft:dirt
+setblock 16 68 72 minecraft:grass_block
+fill 17 64 72 17 68 72 minecraft:dirt
+setblock 17 69 72 minecraft:grass_block
+fill 18 64 72 18 68 72 minecraft:dirt
+setblock 18 69 72 minecraft:grass_block
+fill 19 64 72 19 68 72 minecraft:dirt
+setblock 19 69 72 minecraft:grass_block
+fill 20 64 72 20 68 72 minecraft:dirt
+setblock 20 69 72 minecraft:grass_block
+fill 21 64 72 21 68 72 minecraft:dirt
+setblock 21 69 72 minecraft:grass_block
+fill 22 64 72 22 67 72 minecraft:dirt
+setblock 22 68 72 minecraft:grass_block
+fill 23 64 72 23 67 72 minecraft:dirt
+setblock 23 68 72 minecraft:grass_block
+fill 24 64 72 24 67 72 minecraft:dirt
+setblock 24 68 72 minecraft:grass_block
+fill 25 64 72 25 67 72 minecraft:dirt
+setblock 25 68 72 minecraft:grass_block
+fill 26 64 72 26 66 72 minecraft:dirt
+setblock 26 67 72 minecraft:grass_block
+fill 27 64 72 27 66 72 minecraft:dirt
+setblock 27 67 72 minecraft:grass_block
+fill 28 64 72 28 66 72 minecraft:dirt
+setblock 28 67 72 minecraft:grass_block
+fill 29 64 72 29 65 72 minecraft:dirt
+setblock 29 66 72 minecraft:grass_block
+fill 30 64 72 30 65 72 minecraft:dirt
+setblock 30 66 72 minecraft:grass_block
+setblock 31 64 72 minecraft:dirt
+setblock 31 65 72 minecraft:grass_block
+setblock 32 64 72 minecraft:dirt
+setblock 32 65 72 minecraft:grass_block
+setblock 33 64 72 minecraft:grass_block
+setblock 34 64 72 minecraft:grass_block
+setblock 6 64 73 minecraft:grass_block
+setblock 7 64 73 minecraft:grass_block
+setblock 8 64 73 minecraft:grass_block
+setblock 9 64 73 minecraft:dirt
+setblock 9 65 73 minecraft:grass_block
+setblock 10 64 73 minecraft:dirt
+setblock 10 65 73 minecraft:grass_block
+fill 11 64 73 11 65 73 minecraft:dirt
+setblock 11 66 73 minecraft:grass_block
+fill 12 64 73 12 65 73 minecraft:dirt
+setblock 12 66 73 minecraft:grass_block
+fill 13 64 73 13 65 73 minecraft:dirt
+setblock 13 66 73 minecraft:grass_block
+fill 14 64 73 14 65 73 minecraft:dirt
+setblock 14 66 73 minecraft:grass_block
+fill 15 64 73 15 66 73 minecraft:dirt
+setblock 15 67 73 minecraft:grass_block
+fill 16 64 73 16 66 73 minecraft:dirt
+setblock 16 67 73 minecraft:grass_block
+fill 17 64 73 17 66 73 minecraft:dirt
+setblock 17 67 73 minecraft:grass_block
+fill 18 64 73 18 66 73 minecraft:dirt
+setblock 18 67 73 minecraft:grass_block
+fill 19 64 73 19 66 73 minecraft:dirt
+setblock 19 67 73 minecraft:grass_block
+fill 20 64 73 20 66 73 minecraft:dirt
+setblock 20 67 73 minecraft:grass_block
+fill 21 64 73 21 66 73 minecraft:dirt
+setblock 21 67 73 minecraft:grass_block
+fill 22 64 73 22 66 73 minecraft:dirt
+setblock 22 67 73 minecraft:grass_block
+fill 23 64 73 23 66 73 minecraft:dirt
+setblock 23 67 73 minecraft:grass_block
+fill 24 64 73 24 65 73 minecraft:dirt
+setblock 24 66 73 minecraft:grass_block
+fill 25 64 73 25 65 73 minecraft:dirt
+setblock 25 66 73 minecraft:grass_block
+fill 26 64 73 26 65 73 minecraft:dirt
+setblock 26 66 73 minecraft:grass_block
+fill 26 67 73 26 70 73 minecraft:spruce_log
+fill 25 70 72 27 71 74 minecraft:spruce_leaves[persistent=true]
+fill 27 64 73 27 65 73 minecraft:dirt
+setblock 27 66 73 minecraft:grass_block
+setblock 28 64 73 minecraft:dirt
+setblock 28 65 73 minecraft:grass_block
+setblock 29 64 73 minecraft:dirt
+setblock 29 65 73 minecraft:grass_block
+setblock 30 64 73 minecraft:grass_block
+setblock 31 64 73 minecraft:grass_block
+setblock 32 64 73 minecraft:grass_block
+setblock 10 64 74 minecraft:grass_block
+setblock 11 64 74 minecraft:grass_block
+setblock 12 64 74 minecraft:grass_block
+setblock 13 64 74 minecraft:grass_block
+setblock 14 64 74 minecraft:dirt
+setblock 14 65 74 minecraft:grass_block
+setblock 15 64 74 minecraft:dirt
+setblock 15 65 74 minecraft:grass_block
+setblock 16 64 74 minecraft:dirt
+setblock 16 65 74 minecraft:grass_block
+setblock 17 64 74 minecraft:dirt
+setblock 17 65 74 minecraft:grass_block
+setblock 18 64 74 minecraft:dirt
+setblock 18 65 74 minecraft:grass_block
+setblock 19 64 74 minecraft:dirt
+setblock 19 65 74 minecraft:grass_block
+setblock 20 64 74 minecraft:dirt
+setblock 20 65 74 minecraft:grass_block
+setblock 21 64 74 minecraft:dirt
+setblock 21 65 74 minecraft:grass_block
+setblock 22 64 74 minecraft:dirt
+setblock 22 65 74 minecraft:grass_block
+setblock 23 64 74 minecraft:dirt
+setblock 23 65 74 minecraft:grass_block
+setblock 24 64 74 minecraft:dirt
+setblock 24 65 74 minecraft:grass_block
+setblock 25 64 74 minecraft:grass_block
+setblock 26 64 74 minecraft:grass_block
+setblock 27 64 74 minecraft:grass_block
+setblock 28 64 74 minecraft:grass_block
+setblock 17 64 75 minecraft:grass_block
+setblock 18 64 75 minecraft:grass_block
+setblock 19 64 75 minecraft:grass_block
+setblock 20 64 75 minecraft:grass_block
+setblock 21 64 75 minecraft:grass_block
+setblock 110 64 -53 minecraft:grass_block
+setblock 111 64 -53 minecraft:grass_block
+setblock 112 64 -53 minecraft:grass_block
+setblock 113 64 -53 minecraft:grass_block
+setblock 114 64 -53 minecraft:grass_block
+setblock 115 64 -53 minecraft:grass_block
+setblock 116 64 -53 minecraft:grass_block
+setblock 117 64 -53 minecraft:grass_block
+setblock 118 64 -53 minecraft:grass_block
+setblock 104 64 -52 minecraft:grass_block
+setblock 105 64 -52 minecraft:grass_block
+setblock 106 64 -52 minecraft:grass_block
+setblock 107 64 -52 minecraft:dirt
+setblock 107 65 -52 minecraft:grass_block
+setblock 108 64 -52 minecraft:dirt
+setblock 108 65 -52 minecraft:grass_block
+setblock 109 64 -52 minecraft:dirt
+setblock 109 65 -52 minecraft:grass_block
+fill 110 64 -52 110 65 -52 minecraft:dirt
+setblock 110 66 -52 minecraft:grass_block
+fill 111 64 -52 111 65 -52 minecraft:dirt
+setblock 111 66 -52 minecraft:grass_block
+fill 112 64 -52 112 65 -52 minecraft:dirt
+setblock 112 66 -52 minecraft:grass_block
+fill 113 64 -52 113 65 -52 minecraft:dirt
+setblock 113 66 -52 minecraft:grass_block
+fill 114 64 -52 114 65 -52 minecraft:dirt
+setblock 114 66 -52 minecraft:grass_block
+fill 115 64 -52 115 65 -52 minecraft:dirt
+setblock 115 66 -52 minecraft:grass_block
+fill 116 64 -52 116 65 -52 minecraft:dirt
+setblock 116 66 -52 minecraft:grass_block
+fill 117 64 -52 117 65 -52 minecraft:dirt
+setblock 117 66 -52 minecraft:grass_block
+fill 118 64 -52 118 65 -52 minecraft:dirt
+setblock 118 66 -52 minecraft:grass_block
+setblock 119 64 -52 minecraft:dirt
+setblock 119 65 -52 minecraft:grass_block
+setblock 120 64 -52 minecraft:dirt
+setblock 120 65 -52 minecraft:grass_block
+setblock 121 64 -52 minecraft:dirt
+setblock 121 65 -52 minecraft:grass_block
+setblock 122 64 -52 minecraft:grass_block
+setblock 123 64 -52 minecraft:grass_block
+setblock 124 64 -52 minecraft:grass_block
+setblock 101 64 -51 minecraft:grass_block
+setblock 102 64 -51 minecraft:grass_block
+setblock 103 64 -51 minecraft:dirt
+setblock 103 65 -51 minecraft:grass_block
+setblock 104 64 -51 minecraft:dirt
+setblock 104 65 -51 minecraft:grass_block
+fill 105 64 -51 105 65 -51 minecraft:dirt
+setblock 105 66 -51 minecraft:grass_block
+fill 106 64 -51 106 66 -51 minecraft:dirt
+setblock 106 67 -51 minecraft:grass_block
+fill 107 64 -51 107 66 -51 minecraft:dirt
+setblock 107 67 -51 minecraft:grass_block
+fill 108 64 -51 108 66 -51 minecraft:dirt
+setblock 108 67 -51 minecraft:grass_block
+fill 109 64 -51 109 67 -51 minecraft:dirt
+setblock 109 68 -51 minecraft:grass_block
+fill 110 64 -51 110 67 -51 minecraft:dirt
+setblock 110 68 -51 minecraft:grass_block
+fill 111 64 -51 111 67 -51 minecraft:dirt
+setblock 111 68 -51 minecraft:grass_block
+fill 112 64 -51 112 68 -51 minecraft:dirt
+setblock 112 69 -51 minecraft:grass_block
+fill 113 64 -51 113 68 -51 minecraft:dirt
+setblock 113 69 -51 minecraft:grass_block
+fill 114 64 -51 114 68 -51 minecraft:dirt
+setblock 114 69 -51 minecraft:grass_block
+fill 115 64 -51 115 68 -51 minecraft:dirt
+setblock 115 69 -51 minecraft:grass_block
+fill 116 64 -51 116 68 -51 minecraft:dirt
+setblock 116 69 -51 minecraft:grass_block
+fill 117 64 -51 117 67 -51 minecraft:dirt
+setblock 117 68 -51 minecraft:grass_block
+fill 118 64 -51 118 67 -51 minecraft:dirt
+setblock 118 68 -51 minecraft:grass_block
+fill 119 64 -51 119 67 -51 minecraft:dirt
+setblock 119 68 -51 minecraft:grass_block
+fill 120 64 -51 120 66 -51 minecraft:dirt
+setblock 120 67 -51 minecraft:grass_block
+fill 121 64 -51 121 66 -51 minecraft:dirt
+setblock 121 67 -51 minecraft:grass_block
+fill 122 64 -51 122 66 -51 minecraft:dirt
+setblock 122 67 -51 minecraft:grass_block
+fill 123 64 -51 123 65 -51 minecraft:dirt
+setblock 123 66 -51 minecraft:grass_block
+setblock 124 64 -51 minecraft:dirt
+setblock 124 65 -51 minecraft:grass_block
+setblock 125 64 -51 minecraft:dirt
+setblock 125 65 -51 minecraft:grass_block
+setblock 126 64 -51 minecraft:grass_block
+setblock 127 64 -51 minecraft:grass_block
+setblock 99 64 -50 minecraft:grass_block
+setblock 100 64 -50 minecraft:dirt
+setblock 100 65 -50 minecraft:grass_block
+setblock 101 64 -50 minecraft:dirt
+setblock 101 65 -50 minecraft:grass_block
+fill 102 64 -50 102 65 -50 minecraft:dirt
+setblock 102 66 -50 minecraft:grass_block
+fill 103 64 -50 103 66 -50 minecraft:dirt
+setblock 103 67 -50 minecraft:grass_block
+fill 104 64 -50 104 67 -50 minecraft:dirt
+setblock 104 68 -50 minecraft:grass_block
+fill 105 64 -50 105 67 -50 minecraft:dirt
+setblock 105 68 -50 minecraft:grass_block
+fill 106 64 -50 106 68 -50 minecraft:dirt
+setblock 106 69 -50 minecraft:grass_block
+fill 107 64 -50 107 68 -50 minecraft:dirt
+setblock 107 69 -50 minecraft:grass_block
+fill 108 64 -50 108 69 -50 minecraft:dirt
+setblock 108 70 -50 minecraft:grass_block
+fill 109 64 -50 109 69 -50 minecraft:dirt
+setblock 109 70 -50 minecraft:grass_block
+fill 110 64 -50 110 70 -50 minecraft:dirt
+setblock 110 71 -50 minecraft:grass_block
+fill 111 64 -50 111 70 -50 minecraft:dirt
+setblock 111 71 -50 minecraft:grass_block
+fill 112 64 -50 112 70 -50 minecraft:dirt
+setblock 112 71 -50 minecraft:grass_block
+fill 113 64 -50 113 70 -50 minecraft:dirt
+setblock 113 71 -50 minecraft:grass_block
+fill 114 64 -50 114 70 -50 minecraft:dirt
+setblock 114 71 -50 minecraft:grass_block
+fill 115 64 -50 115 70 -50 minecraft:dirt
+setblock 115 71 -50 minecraft:grass_block
+fill 116 64 -50 116 70 -50 minecraft:dirt
+setblock 116 71 -50 minecraft:grass_block
+fill 117 64 -50 117 70 -50 minecraft:dirt
+setblock 117 71 -50 minecraft:grass_block
+fill 118 64 -50 118 70 -50 minecraft:dirt
+setblock 118 71 -50 minecraft:grass_block
+fill 119 64 -50 119 69 -50 minecraft:dirt
+setblock 119 70 -50 minecraft:grass_block
+fill 120 64 -50 120 69 -50 minecraft:dirt
+setblock 120 70 -50 minecraft:grass_block
+fill 121 64 -50 121 68 -50 minecraft:dirt
+setblock 121 69 -50 minecraft:grass_block
+fill 122 64 -50 122 68 -50 minecraft:dirt
+setblock 122 69 -50 minecraft:grass_block
+fill 123 64 -50 123 67 -50 minecraft:dirt
+setblock 123 68 -50 minecraft:grass_block
+fill 124 64 -50 124 67 -50 minecraft:dirt
+setblock 124 68 -50 minecraft:grass_block
+fill 125 64 -50 125 66 -50 minecraft:dirt
+setblock 125 67 -50 minecraft:grass_block
+fill 126 64 -50 126 65 -50 minecraft:dirt
+setblock 126 66 -50 minecraft:grass_block
+setblock 127 64 -50 minecraft:dirt
+setblock 127 65 -50 minecraft:grass_block
+setblock 128 64 -50 minecraft:dirt
+setblock 128 65 -50 minecraft:grass_block
+setblock 129 64 -50 minecraft:grass_block
+setblock 97 64 -49 minecraft:grass_block
+setblock 98 64 -49 minecraft:dirt
+setblock 98 65 -49 minecraft:grass_block
+fill 99 64 -49 99 65 -49 minecraft:dirt
+setblock 99 66 -49 minecraft:grass_block
+fill 100 64 -49 100 65 -49 minecraft:dirt
+setblock 100 66 -49 minecraft:grass_block
+fill 101 64 -49 101 66 -49 minecraft:dirt
+setblock 101 67 -49 minecraft:grass_block
+fill 102 64 -49 102 67 -49 minecraft:dirt
+setblock 102 68 -49 minecraft:grass_block
+fill 103 64 -49 103 68 -49 minecraft:dirt
+setblock 103 69 -49 minecraft:grass_block
+fill 104 64 -49 104 69 -49 minecraft:dirt
+setblock 104 70 -49 minecraft:grass_block
+fill 105 64 -49 105 70 -49 minecraft:dirt
+setblock 105 71 -49 minecraft:grass_block
+fill 106 64 -49 106 70 -49 minecraft:dirt
+setblock 106 71 -49 minecraft:grass_block
+fill 107 64 -49 107 71 -49 minecraft:dirt
+setblock 107 72 -49 minecraft:grass_block
+fill 108 64 -49 108 71 -49 minecraft:dirt
+setblock 108 72 -49 minecraft:grass_block
+fill 109 64 -49 109 72 -49 minecraft:dirt
+setblock 109 73 -49 minecraft:grass_block
+fill 110 64 -49 110 72 -49 minecraft:dirt
+setblock 110 73 -49 minecraft:grass_block
+fill 111 64 -49 111 72 -49 minecraft:dirt
+setblock 111 73 -49 minecraft:grass_block
+fill 112 64 -49 112 73 -49 minecraft:dirt
+setblock 112 74 -49 minecraft:grass_block
+fill 113 64 -49 113 73 -49 minecraft:dirt
+setblock 113 74 -49 minecraft:grass_block
+fill 113 75 -49 113 78 -49 minecraft:spruce_log
+fill 112 78 -50 114 79 -48 minecraft:spruce_leaves[persistent=true]
+fill 114 64 -49 114 73 -49 minecraft:dirt
+setblock 114 74 -49 minecraft:grass_block
+fill 115 64 -49 115 73 -49 minecraft:dirt
+setblock 115 74 -49 minecraft:grass_block
+fill 116 64 -49 116 73 -49 minecraft:dirt
+setblock 116 74 -49 minecraft:grass_block
+fill 117 64 -49 117 72 -49 minecraft:dirt
+setblock 117 73 -49 minecraft:grass_block
+fill 118 64 -49 118 72 -49 minecraft:dirt
+setblock 118 73 -49 minecraft:grass_block
+fill 119 64 -49 119 72 -49 minecraft:dirt
+setblock 119 73 -49 minecraft:grass_block
+fill 120 64 -49 120 71 -49 minecraft:dirt
+setblock 120 72 -49 minecraft:grass_block
+fill 121 64 -49 121 71 -49 minecraft:dirt
+setblock 121 72 -49 minecraft:grass_block
+fill 122 64 -49 122 70 -49 minecraft:dirt
+setblock 122 71 -49 minecraft:grass_block
+fill 123 64 -49 123 70 -49 minecraft:dirt
+setblock 123 71 -49 minecraft:grass_block
+fill 124 64 -49 124 69 -49 minecraft:dirt
+setblock 124 70 -49 minecraft:grass_block
+fill 125 64 -49 125 68 -49 minecraft:dirt
+setblock 125 69 -49 minecraft:grass_block
+fill 126 64 -49 126 67 -49 minecraft:dirt
+setblock 126 68 -49 minecraft:grass_block
+fill 127 64 -49 127 66 -49 minecraft:dirt
+setblock 127 67 -49 minecraft:grass_block
+fill 128 64 -49 128 65 -49 minecraft:dirt
+setblock 128 66 -49 minecraft:grass_block
+fill 129 64 -49 129 65 -49 minecraft:dirt
+setblock 129 66 -49 minecraft:grass_block
+setblock 130 64 -49 minecraft:dirt
+setblock 130 65 -49 minecraft:grass_block
+setblock 131 64 -49 minecraft:grass_block
+setblock 96 64 -48 minecraft:grass_block
+setblock 97 64 -48 minecraft:dirt
+setblock 97 65 -48 minecraft:grass_block
+fill 98 64 -48 98 65 -48 minecraft:dirt
+setblock 98 66 -48 minecraft:grass_block
+fill 99 64 -48 99 66 -48 minecraft:dirt
+setblock 99 67 -48 minecraft:grass_block
+fill 100 64 -48 100 67 -48 minecraft:dirt
+setblock 100 68 -48 minecraft:grass_block
+fill 101 64 -48 101 68 -48 minecraft:dirt
+setblock 101 69 -48 minecraft:grass_block
+fill 102 64 -48 102 69 -48 minecraft:dirt
+setblock 102 70 -48 minecraft:grass_block
+fill 103 64 -48 103 70 -48 minecraft:dirt
+setblock 103 71 -48 minecraft:grass_block
+fill 104 64 -48 104 71 -48 minecraft:dirt
+setblock 104 72 -48 minecraft:grass_block
+fill 105 64 -48 105 72 -48 minecraft:dirt
+setblock 105 73 -48 minecraft:grass_block
+fill 106 64 -48 106 72 -48 minecraft:dirt
+setblock 106 73 -48 minecraft:grass_block
+fill 107 64 -48 107 73 -48 minecraft:dirt
+setblock 107 74 -48 minecraft:grass_block
+fill 108 64 -48 108 74 -48 minecraft:dirt
+setblock 108 75 -48 minecraft:grass_block
+fill 109 64 -48 109 74 -48 minecraft:dirt
+setblock 109 75 -48 minecraft:grass_block
+fill 110 64 -48 110 75 -48 minecraft:dirt
+setblock 110 76 -48 minecraft:grass_block
+fill 111 64 -48 111 75 -48 minecraft:dirt
+setblock 111 76 -48 minecraft:grass_block
+fill 112 64 -48 112 75 -48 minecraft:dirt
+setblock 112 76 -48 minecraft:grass_block
+fill 113 64 -48 113 75 -48 minecraft:dirt
+setblock 113 76 -48 minecraft:grass_block
+fill 114 64 -48 114 75 -48 minecraft:dirt
+setblock 114 76 -48 minecraft:grass_block
+fill 115 64 -48 115 75 -48 minecraft:dirt
+setblock 115 76 -48 minecraft:grass_block
+fill 116 64 -48 116 75 -48 minecraft:dirt
+setblock 116 76 -48 minecraft:grass_block
+fill 117 64 -48 117 75 -48 minecraft:dirt
+setblock 117 76 -48 minecraft:grass_block
+fill 118 64 -48 118 75 -48 minecraft:dirt
+setblock 118 76 -48 minecraft:grass_block
+fill 119 64 -48 119 74 -48 minecraft:dirt
+setblock 119 75 -48 minecraft:grass_block
+fill 120 64 -48 120 74 -48 minecraft:dirt
+setblock 120 75 -48 minecraft:grass_block
+fill 121 64 -48 121 73 -48 minecraft:dirt
+setblock 121 74 -48 minecraft:grass_block
+fill 122 64 -48 122 72 -48 minecraft:dirt
+setblock 122 73 -48 minecraft:grass_block
+fill 123 64 -48 123 72 -48 minecraft:dirt
+setblock 123 73 -48 minecraft:grass_block
+fill 124 64 -48 124 71 -48 minecraft:dirt
+setblock 124 72 -48 minecraft:grass_block
+fill 125 64 -48 125 70 -48 minecraft:dirt
+setblock 125 71 -48 minecraft:grass_block
+fill 126 64 -48 126 69 -48 minecraft:dirt
+setblock 126 70 -48 minecraft:grass_block
+fill 127 64 -48 127 68 -48 minecraft:dirt
+setblock 127 69 -48 minecraft:grass_block
+fill 128 64 -48 128 67 -48 minecraft:dirt
+setblock 128 68 -48 minecraft:grass_block
+fill 129 64 -48 129 66 -48 minecraft:dirt
+setblock 129 67 -48 minecraft:grass_block
+fill 130 64 -48 130 65 -48 minecraft:dirt
+setblock 130 66 -48 minecraft:grass_block
+setblock 131 64 -48 minecraft:dirt
+setblock 131 65 -48 minecraft:grass_block
+setblock 132 64 -48 minecraft:grass_block
+setblock 94 64 -47 minecraft:grass_block
+setblock 95 64 -47 minecraft:dirt
+setblock 95 65 -47 minecraft:grass_block
+fill 96 64 -47 96 65 -47 minecraft:dirt
+setblock 96 66 -47 minecraft:grass_block
+fill 97 64 -47 97 66 -47 minecraft:dirt
+setblock 97 67 -47 minecraft:grass_block
+fill 98 64 -47 98 67 -47 minecraft:dirt
+setblock 98 68 -47 minecraft:grass_block
+fill 99 64 -47 99 68 -47 minecraft:dirt
+setblock 99 69 -47 minecraft:grass_block
+fill 100 64 -47 100 69 -47 minecraft:dirt
+setblock 100 70 -47 minecraft:grass_block
+fill 101 64 -47 101 70 -47 minecraft:dirt
+setblock 101 71 -47 minecraft:grass_block
+fill 102 64 -47 102 71 -47 minecraft:dirt
+setblock 102 72 -47 minecraft:grass_block
+fill 103 64 -47 103 72 -47 minecraft:dirt
+setblock 103 73 -47 minecraft:grass_block
+fill 104 64 -47 104 73 -47 minecraft:dirt
+setblock 104 74 -47 minecraft:grass_block
+fill 105 64 -47 105 74 -47 minecraft:dirt
+setblock 105 75 -47 minecraft:grass_block
+fill 106 64 -47 106 75 -47 minecraft:dirt
+setblock 106 76 -47 minecraft:grass_block
+fill 107 64 -47 107 75 -47 minecraft:dirt
+setblock 107 76 -47 minecraft:grass_block
+fill 108 64 -47 108 76 -47 minecraft:dirt
+setblock 108 77 -47 minecraft:grass_block
+fill 109 64 -47 109 76 -47 minecraft:dirt
+setblock 109 77 -47 minecraft:grass_block
+fill 110 64 -47 110 77 -47 minecraft:dirt
+setblock 110 78 -47 minecraft:grass_block
+fill 111 64 -47 111 77 -47 minecraft:dirt
+setblock 111 78 -47 minecraft:grass_block
+fill 112 64 -47 112 77 -47 minecraft:dirt
+setblock 112 78 -47 minecraft:grass_block
+fill 113 64 -47 113 77 -47 minecraft:dirt
+setblock 113 78 -47 minecraft:grass_block
+fill 114 64 -47 114 78 -47 minecraft:dirt
+setblock 114 79 -47 minecraft:grass_block
+fill 115 64 -47 115 77 -47 minecraft:dirt
+setblock 115 78 -47 minecraft:grass_block
+fill 116 64 -47 116 77 -47 minecraft:dirt
+setblock 116 78 -47 minecraft:grass_block
+fill 117 64 -47 117 77 -47 minecraft:dirt
+setblock 117 78 -47 minecraft:grass_block
+fill 118 64 -47 118 77 -47 minecraft:dirt
+setblock 118 78 -47 minecraft:grass_block
+fill 119 64 -47 119 76 -47 minecraft:dirt
+setblock 119 77 -47 minecraft:grass_block
+fill 120 64 -47 120 76 -47 minecraft:dirt
+setblock 120 77 -47 minecraft:grass_block
+fill 121 64 -47 121 75 -47 minecraft:dirt
+setblock 121 76 -47 minecraft:grass_block
+fill 122 64 -47 122 75 -47 minecraft:dirt
+setblock 122 76 -47 minecraft:grass_block
+fill 123 64 -47 123 74 -47 minecraft:dirt
+setblock 123 75 -47 minecraft:grass_block
+fill 124 64 -47 124 73 -47 minecraft:dirt
+setblock 124 74 -47 minecraft:grass_block
+fill 125 64 -47 125 72 -47 minecraft:dirt
+setblock 125 73 -47 minecraft:grass_block
+fill 126 64 -47 126 71 -47 minecraft:dirt
+setblock 126 72 -47 minecraft:grass_block
+fill 127 64 -47 127 70 -47 minecraft:dirt
+setblock 127 71 -47 minecraft:grass_block
+fill 128 64 -47 128 69 -47 minecraft:dirt
+setblock 128 70 -47 minecraft:grass_block
+fill 129 64 -47 129 68 -47 minecraft:dirt
+setblock 129 69 -47 minecraft:grass_block
+fill 130 64 -47 130 67 -47 minecraft:dirt
+setblock 130 68 -47 minecraft:grass_block
+fill 131 64 -47 131 66 -47 minecraft:dirt
+setblock 131 67 -47 minecraft:grass_block
+fill 132 64 -47 132 65 -47 minecraft:dirt
+setblock 132 66 -47 minecraft:grass_block
+fill 132 67 -47 132 70 -47 minecraft:spruce_log
+fill 131 70 -48 133 71 -46 minecraft:spruce_leaves[persistent=true]
+setblock 133 64 -47 minecraft:dirt
+setblock 133 65 -47 minecraft:grass_block
+setblock 134 64 -47 minecraft:grass_block
+setblock 93 64 -46 minecraft:grass_block
+setblock 94 64 -46 minecraft:dirt
+setblock 94 65 -46 minecraft:grass_block
+fill 95 64 -46 95 65 -46 minecraft:dirt
+setblock 95 66 -46 minecraft:grass_block
+fill 96 64 -46 96 66 -46 minecraft:dirt
+setblock 96 67 -46 minecraft:grass_block
+fill 97 64 -46 97 67 -46 minecraft:dirt
+setblock 97 68 -46 minecraft:grass_block
+fill 97 69 -46 97 72 -46 minecraft:spruce_log
+fill 96 72 -47 98 73 -45 minecraft:spruce_leaves[persistent=true]
+fill 98 64 -46 98 68 -46 minecraft:dirt
+setblock 98 69 -46 minecraft:grass_block
+fill 99 64 -46 99 70 -46 minecraft:dirt
+setblock 99 71 -46 minecraft:grass_block
+fill 100 64 -46 100 71 -46 minecraft:dirt
+setblock 100 72 -46 minecraft:grass_block
+fill 101 64 -46 101 72 -46 minecraft:dirt
+setblock 101 73 -46 minecraft:grass_block
+fill 102 64 -46 102 73 -46 minecraft:dirt
+setblock 102 74 -46 minecraft:grass_block
+fill 103 64 -46 103 74 -46 minecraft:dirt
+setblock 103 75 -46 minecraft:grass_block
+fill 104 64 -46 104 75 -46 minecraft:dirt
+setblock 104 76 -46 minecraft:grass_block
+fill 105 64 -46 105 76 -46 minecraft:dirt
+setblock 105 77 -46 minecraft:grass_block
+fill 106 64 -46 106 76 -46 minecraft:dirt
+setblock 106 77 -46 minecraft:grass_block
+fill 107 64 -46 107 77 -46 minecraft:dirt
+setblock 107 78 -46 minecraft:grass_block
+fill 108 64 -46 108 78 -46 minecraft:dirt
+setblock 108 79 -46 minecraft:grass_block
+fill 109 64 -46 109 78 -46 minecraft:dirt
+setblock 109 79 -46 minecraft:grass_block
+fill 110 64 -46 110 79 -46 minecraft:dirt
+setblock 110 80 -46 minecraft:grass_block
+fill 111 64 -46 111 79 -46 minecraft:dirt
+setblock 111 80 -46 minecraft:grass_block
+fill 112 64 -46 112 79 -46 minecraft:dirt
+setblock 112 80 -46 minecraft:grass_block
+fill 113 64 -46 113 80 -46 minecraft:dirt
+setblock 113 81 -46 minecraft:grass_block
+fill 114 64 -46 114 80 -46 minecraft:dirt
+setblock 114 81 -46 minecraft:grass_block
+fill 115 64 -46 115 80 -46 minecraft:dirt
+setblock 115 81 -46 minecraft:grass_block
+fill 116 64 -46 116 79 -46 minecraft:dirt
+setblock 116 80 -46 minecraft:grass_block
+fill 117 64 -46 117 79 -46 minecraft:dirt
+setblock 117 80 -46 minecraft:grass_block
+fill 118 64 -46 118 79 -46 minecraft:dirt
+setblock 118 80 -46 minecraft:grass_block
+fill 119 64 -46 119 78 -46 minecraft:dirt
+setblock 119 79 -46 minecraft:grass_block
+fill 120 64 -46 120 78 -46 minecraft:dirt
+setblock 120 79 -46 minecraft:grass_block
+fill 121 64 -46 121 77 -46 minecraft:dirt
+setblock 121 78 -46 minecraft:grass_block
+fill 122 64 -46 122 76 -46 minecraft:dirt
+setblock 122 77 -46 minecraft:grass_block
+fill 123 64 -46 123 76 -46 minecraft:dirt
+setblock 123 77 -46 minecraft:grass_block
+fill 124 64 -46 124 75 -46 minecraft:dirt
+setblock 124 76 -46 minecraft:grass_block
+fill 125 64 -46 125 74 -46 minecraft:dirt
+setblock 125 75 -46 minecraft:grass_block
+fill 126 64 -46 126 73 -46 minecraft:dirt
+setblock 126 74 -46 minecraft:grass_block
+fill 127 64 -46 127 72 -46 minecraft:dirt
+setblock 127 73 -46 minecraft:grass_block
+fill 128 64 -46 128 71 -46 minecraft:dirt
+setblock 128 72 -46 minecraft:grass_block
+fill 129 64 -46 129 70 -46 minecraft:dirt
+setblock 129 71 -46 minecraft:grass_block
+fill 130 64 -46 130 68 -46 minecraft:dirt
+setblock 130 69 -46 minecraft:grass_block
+fill 131 64 -46 131 67 -46 minecraft:dirt
+setblock 131 68 -46 minecraft:grass_block
+fill 132 64 -46 132 66 -46 minecraft:dirt
+setblock 132 67 -46 minecraft:grass_block
+fill 133 64 -46 133 65 -46 minecraft:dirt
+setblock 133 66 -46 minecraft:grass_block
+setblock 134 64 -46 minecraft:dirt
+setblock 134 65 -46 minecraft:grass_block
+setblock 135 64 -46 minecraft:grass_block
+setblock 93 64 -45 minecraft:grass_block
+fill 94 64 -45 94 65 -45 minecraft:dirt
+setblock 94 66 -45 minecraft:grass_block
+fill 95 64 -45 95 66 -45 minecraft:dirt
+setblock 95 67 -45 minecraft:grass_block
+fill 96 64 -45 96 67 -45 minecraft:dirt
+setblock 96 68 -45 minecraft:grass_block
+fill 97 64 -45 97 68 -45 minecraft:dirt
+setblock 97 69 -45 minecraft:grass_block
+fill 98 64 -45 98 70 -45 minecraft:dirt
+setblock 98 71 -45 minecraft:grass_block
+fill 99 64 -45 99 71 -45 minecraft:dirt
+setblock 99 72 -45 minecraft:grass_block
+fill 100 64 -45 100 72 -45 minecraft:dirt
+setblock 100 73 -45 minecraft:grass_block
+fill 101 64 -45 101 73 -45 minecraft:dirt
+setblock 101 74 -45 minecraft:grass_block
+fill 102 64 -45 102 74 -45 minecraft:dirt
+setblock 102 75 -45 minecraft:grass_block
+fill 103 64 -45 103 75 -45 minecraft:dirt
+setblock 103 76 -45 minecraft:grass_block
+fill 104 64 -45 104 76 -45 minecraft:dirt
+setblock 104 77 -45 minecraft:grass_block
+fill 105 64 -45 105 77 -45 minecraft:dirt
+setblock 105 78 -45 minecraft:grass_block
+fill 106 64 -45 106 78 -45 minecraft:dirt
+setblock 106 79 -45 minecraft:grass_block
+fill 107 64 -45 107 79 -45 minecraft:dirt
+setblock 107 80 -45 minecraft:grass_block
+fill 108 64 -45 108 80 -45 minecraft:dirt
+setblock 108 81 -45 minecraft:grass_block
+fill 109 64 -45 109 80 -45 minecraft:dirt
+setblock 109 81 -45 minecraft:grass_block
+fill 110 64 -45 110 81 -45 minecraft:dirt
+setblock 110 82 -45 minecraft:grass_block
+fill 111 64 -45 111 81 -45 minecraft:dirt
+setblock 111 82 -45 minecraft:grass_block
+fill 112 64 -45 112 81 -45 minecraft:dirt
+setblock 112 82 -45 minecraft:grass_block
+fill 113 64 -45 113 81 -45 minecraft:dirt
+setblock 113 82 -45 minecraft:grass_block
+fill 114 64 -45 114 81 -45 minecraft:dirt
+setblock 114 82 -45 minecraft:grass_block
+fill 115 64 -45 115 81 -45 minecraft:dirt
+setblock 115 82 -45 minecraft:grass_block
+fill 116 64 -45 116 81 -45 minecraft:dirt
+setblock 116 82 -45 minecraft:grass_block
+fill 117 64 -45 117 81 -45 minecraft:dirt
+setblock 117 82 -45 minecraft:grass_block
+fill 118 64 -45 118 81 -45 minecraft:dirt
+setblock 118 82 -45 minecraft:grass_block
+fill 119 64 -45 119 80 -45 minecraft:dirt
+setblock 119 81 -45 minecraft:grass_block
+fill 120 64 -45 120 80 -45 minecraft:dirt
+setblock 120 81 -45 minecraft:grass_block
+fill 121 64 -45 121 79 -45 minecraft:dirt
+setblock 121 80 -45 minecraft:grass_block
+fill 122 64 -45 122 78 -45 minecraft:dirt
+setblock 122 79 -45 minecraft:grass_block
+fill 123 64 -45 123 77 -45 minecraft:dirt
+setblock 123 78 -45 minecraft:grass_block
+fill 124 64 -45 124 76 -45 minecraft:dirt
+setblock 124 77 -45 minecraft:grass_block
+fill 125 64 -45 125 75 -45 minecraft:dirt
+setblock 125 76 -45 minecraft:grass_block
+fill 126 64 -45 126 74 -45 minecraft:dirt
+setblock 126 75 -45 minecraft:grass_block
+fill 127 64 -45 127 73 -45 minecraft:dirt
+setblock 127 74 -45 minecraft:grass_block
+fill 128 64 -45 128 72 -45 minecraft:dirt
+setblock 128 73 -45 minecraft:grass_block
+fill 129 64 -45 129 71 -45 minecraft:dirt
+setblock 129 72 -45 minecraft:grass_block
+fill 130 64 -45 130 70 -45 minecraft:dirt
+setblock 130 71 -45 minecraft:grass_block
+fill 131 64 -45 131 68 -45 minecraft:dirt
+setblock 131 69 -45 minecraft:grass_block
+fill 132 64 -45 132 67 -45 minecraft:dirt
+setblock 132 68 -45 minecraft:grass_block
+fill 133 64 -45 133 66 -45 minecraft:dirt
+setblock 133 67 -45 minecraft:grass_block
+fill 134 64 -45 134 65 -45 minecraft:dirt
+setblock 134 66 -45 minecraft:grass_block
+setblock 135 64 -45 minecraft:grass_block
+setblock 92 64 -44 minecraft:grass_block
+setblock 93 64 -44 minecraft:dirt
+setblock 93 65 -44 minecraft:grass_block
+fill 94 64 -44 94 66 -44 minecraft:dirt
+setblock 94 67 -44 minecraft:grass_block
+fill 95 64 -44 95 67 -44 minecraft:dirt
+setblock 95 68 -44 minecraft:grass_block
+fill 96 64 -44 96 68 -44 minecraft:dirt
+setblock 96 69 -44 minecraft:grass_block
+fill 97 64 -44 97 69 -44 minecraft:dirt
+setblock 97 70 -44 minecraft:grass_block
+fill 98 64 -44 98 71 -44 minecraft:dirt
+setblock 98 72 -44 minecraft:grass_block
+fill 99 64 -44 99 72 -44 minecraft:dirt
+setblock 99 73 -44 minecraft:grass_block
+fill 100 64 -44 100 73 -44 minecraft:dirt
+setblock 100 74 -44 minecraft:grass_block
+fill 101 64 -44 101 75 -44 minecraft:dirt
+setblock 101 76 -44 minecraft:grass_block
+fill 102 64 -44 102 76 -44 minecraft:dirt
+setblock 102 77 -44 minecraft:grass_block
+fill 103 64 -44 103 77 -44 minecraft:dirt
+setblock 103 78 -44 minecraft:grass_block
+fill 104 64 -44 104 78 -44 minecraft:dirt
+setblock 104 79 -44 minecraft:grass_block
+fill 105 64 -44 105 79 -44 minecraft:dirt
+setblock 105 80 -44 minecraft:grass_block
+fill 106 64 -44 106 80 -44 minecraft:dirt
+setblock 106 81 -44 minecraft:grass_block
+fill 107 64 -44 107 80 -44 minecraft:dirt
+setblock 107 81 -44 minecraft:grass_block
+fill 108 64 -44 108 81 -44 minecraft:dirt
+setblock 108 82 -44 minecraft:grass_block
+fill 109 64 -44 109 82 -44 minecraft:dirt
+setblock 109 83 -44 minecraft:grass_block
+fill 110 64 -44 110 82 -44 minecraft:dirt
+setblock 110 83 -44 minecraft:grass_block
+fill 111 64 -44 111 82 -44 minecraft:dirt
+setblock 111 83 -44 minecraft:grass_block
+fill 112 64 -44 112 83 -44 minecraft:dirt
+setblock 112 84 -44 minecraft:grass_block
+fill 113 64 -44 113 83 -44 minecraft:dirt
+setblock 113 84 -44 minecraft:grass_block
+fill 114 64 -44 114 83 -44 minecraft:dirt
+setblock 114 84 -44 minecraft:grass_block
+fill 115 64 -44 115 83 -44 minecraft:dirt
+setblock 115 84 -44 minecraft:grass_block
+fill 116 64 -44 116 83 -44 minecraft:dirt
+setblock 116 84 -44 minecraft:grass_block
+fill 116 85 -44 116 88 -44 minecraft:spruce_log
+fill 115 88 -45 117 89 -43 minecraft:spruce_leaves[persistent=true]
+fill 117 64 -44 117 82 -44 minecraft:dirt
+setblock 117 83 -44 minecraft:grass_block
+fill 118 64 -44 118 82 -44 minecraft:dirt
+setblock 118 83 -44 minecraft:grass_block
+fill 119 64 -44 119 82 -44 minecraft:dirt
+setblock 119 83 -44 minecraft:grass_block
+fill 120 64 -44 120 81 -44 minecraft:dirt
+setblock 120 82 -44 minecraft:grass_block
+fill 121 64 -44 121 80 -44 minecraft:dirt
+setblock 121 81 -44 minecraft:grass_block
+fill 122 64 -44 122 80 -44 minecraft:dirt
+setblock 122 81 -44 minecraft:grass_block
+fill 123 64 -44 123 79 -44 minecraft:dirt
+setblock 123 80 -44 minecraft:grass_block
+fill 124 64 -44 124 78 -44 minecraft:dirt
+setblock 124 79 -44 minecraft:grass_block
+fill 125 64 -44 125 77 -44 minecraft:dirt
+setblock 125 78 -44 minecraft:grass_block
+fill 126 64 -44 126 76 -44 minecraft:dirt
+setblock 126 77 -44 minecraft:grass_block
+fill 127 64 -44 127 75 -44 minecraft:dirt
+setblock 127 76 -44 minecraft:grass_block
+fill 128 64 -44 128 73 -44 minecraft:dirt
+setblock 128 74 -44 minecraft:grass_block
+fill 129 64 -44 129 72 -44 minecraft:dirt
+setblock 129 73 -44 minecraft:grass_block
+fill 130 64 -44 130 71 -44 minecraft:dirt
+setblock 130 72 -44 minecraft:grass_block
+fill 131 64 -44 131 69 -44 minecraft:dirt
+setblock 131 70 -44 minecraft:grass_block
+fill 132 64 -44 132 68 -44 minecraft:dirt
+setblock 132 69 -44 minecraft:grass_block
+fill 133 64 -44 133 67 -44 minecraft:dirt
+setblock 133 68 -44 minecraft:grass_block
+fill 134 64 -44 134 66 -44 minecraft:dirt
+setblock 134 67 -44 minecraft:grass_block
+setblock 135 64 -44 minecraft:dirt
+setblock 135 65 -44 minecraft:grass_block
+setblock 136 64 -44 minecraft:grass_block
+setblock 91 64 -43 minecraft:grass_block
+setblock 92 64 -43 minecraft:dirt
+setblock 92 65 -43 minecraft:grass_block
+fill 93 64 -43 93 65 -43 minecraft:dirt
+setblock 93 66 -43 minecraft:grass_block
+fill 94 64 -43 94 66 -43 minecraft:dirt
+setblock 94 67 -43 minecraft:grass_block
+fill 95 64 -43 95 68 -43 minecraft:dirt
+setblock 95 69 -43 minecraft:grass_block
+fill 96 64 -43 96 69 -43 minecraft:dirt
+setblock 96 70 -43 minecraft:grass_block
+fill 97 64 -43 97 70 -43 minecraft:dirt
+setblock 97 71 -43 minecraft:grass_block
+fill 98 64 -43 98 72 -43 minecraft:dirt
+setblock 98 73 -43 minecraft:grass_block
+fill 99 64 -43 99 73 -43 minecraft:dirt
+setblock 99 74 -43 minecraft:grass_block
+fill 100 64 -43 100 74 -43 minecraft:dirt
+setblock 100 75 -43 minecraft:grass_block
+fill 101 64 -43 101 76 -43 minecraft:dirt
+setblock 101 77 -43 minecraft:grass_block
+fill 102 64 -43 102 77 -43 minecraft:dirt
+setblock 102 78 -43 minecraft:grass_block
+fill 103 64 -43 103 78 -43 minecraft:dirt
+setblock 103 79 -43 minecraft:grass_block
+fill 104 64 -43 104 79 -43 minecraft:dirt
+setblock 104 80 -43 minecraft:grass_block
+fill 105 64 -43 105 80 -43 minecraft:dirt
+setblock 105 81 -43 minecraft:grass_block
+fill 106 64 -43 106 81 -43 minecraft:dirt
+setblock 106 82 -43 minecraft:grass_block
+fill 107 64 -43 107 81 -43 minecraft:dirt
+setblock 107 82 -43 minecraft:grass_block
+fill 108 64 -43 108 82 -43 minecraft:dirt
+setblock 108 83 -43 minecraft:grass_block
+fill 109 64 -43 109 83 -43 minecraft:dirt
+setblock 109 84 -43 minecraft:grass_block
+fill 110 64 -43 110 83 -43 minecraft:dirt
+setblock 110 84 -43 minecraft:grass_block
+fill 111 64 -43 111 83 -43 minecraft:dirt
+setblock 111 84 -43 minecraft:grass_block
+fill 112 64 -43 112 84 -43 minecraft:dirt
+setblock 112 85 -43 minecraft:grass_block
+fill 113 64 -43 113 84 -43 minecraft:dirt
+setblock 113 85 -43 minecraft:grass_block
+fill 114 64 -43 114 84 -43 minecraft:dirt
+setblock 114 85 -43 minecraft:grass_block
+fill 115 64 -43 115 84 -43 minecraft:dirt
+setblock 115 85 -43 minecraft:grass_block
+fill 116 64 -43 116 84 -43 minecraft:dirt
+setblock 116 85 -43 minecraft:grass_block
+fill 117 64 -43 117 83 -43 minecraft:dirt
+setblock 117 84 -43 minecraft:grass_block
+fill 118 64 -43 118 83 -43 minecraft:dirt
+setblock 118 84 -43 minecraft:grass_block
+fill 119 64 -43 119 83 -43 minecraft:dirt
+setblock 119 84 -43 minecraft:grass_block
+fill 120 64 -43 120 82 -43 minecraft:dirt
+setblock 120 83 -43 minecraft:grass_block
+fill 121 64 -43 121 81 -43 minecraft:dirt
+setblock 121 82 -43 minecraft:grass_block
+fill 122 64 -43 122 81 -43 minecraft:dirt
+setblock 122 82 -43 minecraft:grass_block
+fill 123 64 -43 123 80 -43 minecraft:dirt
+setblock 123 81 -43 minecraft:grass_block
+fill 124 64 -43 124 79 -43 minecraft:dirt
+setblock 124 80 -43 minecraft:grass_block
+fill 125 64 -43 125 78 -43 minecraft:dirt
+setblock 125 79 -43 minecraft:grass_block
+fill 126 64 -43 126 77 -43 minecraft:dirt
+setblock 126 78 -43 minecraft:grass_block
+fill 127 64 -43 127 76 -43 minecraft:dirt
+setblock 127 77 -43 minecraft:grass_block
+fill 128 64 -43 128 74 -43 minecraft:dirt
+setblock 128 75 -43 minecraft:grass_block
+fill 129 64 -43 129 73 -43 minecraft:dirt
+setblock 129 74 -43 minecraft:grass_block
+fill 130 64 -43 130 72 -43 minecraft:dirt
+setblock 130 73 -43 minecraft:grass_block
+fill 131 64 -43 131 70 -43 minecraft:dirt
+setblock 131 71 -43 minecraft:grass_block
+fill 132 64 -43 132 69 -43 minecraft:dirt
+setblock 132 70 -43 minecraft:grass_block
+fill 133 64 -43 133 68 -43 minecraft:dirt
+setblock 133 69 -43 minecraft:grass_block
+fill 134 64 -43 134 66 -43 minecraft:dirt
+setblock 134 67 -43 minecraft:grass_block
+fill 135 64 -43 135 65 -43 minecraft:dirt
+setblock 135 66 -43 minecraft:grass_block
+setblock 136 64 -43 minecraft:dirt
+setblock 136 65 -43 minecraft:grass_block
+setblock 137 64 -43 minecraft:grass_block
+setblock 91 64 -42 minecraft:grass_block
+setblock 92 64 -42 minecraft:dirt
+setblock 92 65 -42 minecraft:grass_block
+fill 93 64 -42 93 65 -42 minecraft:dirt
+setblock 93 66 -42 minecraft:grass_block
+fill 94 64 -42 94 67 -42 minecraft:dirt
+setblock 94 68 -42 minecraft:grass_block
+fill 95 64 -42 95 68 -42 minecraft:dirt
+setblock 95 69 -42 minecraft:grass_block
+fill 96 64 -42 96 70 -42 minecraft:dirt
+setblock 96 71 -42 minecraft:grass_block
+fill 97 64 -42 97 71 -42 minecraft:dirt
+setblock 97 72 -42 minecraft:grass_block
+fill 98 64 -42 98 72 -42 minecraft:dirt
+setblock 98 73 -42 minecraft:grass_block
+fill 99 64 -42 99 74 -42 minecraft:dirt
+setblock 99 75 -42 minecraft:grass_block
+fill 100 64 -42 100 75 -42 minecraft:dirt
+setblock 100 76 -42 minecraft:grass_block
+fill 101 64 -42 101 76 -42 minecraft:dirt
+setblock 101 77 -42 minecraft:grass_block
+fill 102 64 -42 102 78 -42 minecraft:dirt
+setblock 102 79 -42 minecraft:grass_block
+fill 103 64 -42 103 79 -42 minecraft:dirt
+setblock 103 80 -42 minecraft:grass_block
+fill 104 64 -42 104 80 -42 minecraft:dirt
+setblock 104 81 -42 minecraft:grass_block
+fill 105 64 -42 105 81 -42 minecraft:dirt
+setblock 105 82 -42 minecraft:grass_block
+fill 106 64 -42 106 81 -42 minecraft:dirt
+setblock 106 82 -42 minecraft:grass_block
+fill 107 64 -42 107 82 -42 minecraft:dirt
+setblock 107 83 -42 minecraft:grass_block
+fill 108 64 -42 108 83 -42 minecraft:dirt
+setblock 108 84 -42 minecraft:grass_block
+fill 109 64 -42 109 83 -42 minecraft:dirt
+setblock 109 84 -42 minecraft:grass_block
+fill 110 64 -42 110 84 -42 minecraft:dirt
+setblock 110 85 -42 minecraft:grass_block
+fill 111 64 -42 111 84 -42 minecraft:dirt
+setblock 111 85 -42 minecraft:grass_block
+fill 112 64 -42 112 85 -42 minecraft:dirt
+setblock 112 86 -42 minecraft:grass_block
+fill 113 64 -42 113 85 -42 minecraft:dirt
+setblock 113 86 -42 minecraft:grass_block
+fill 114 64 -42 114 85 -42 minecraft:dirt
+setblock 114 86 -42 minecraft:grass_block
+fill 115 64 -42 115 85 -42 minecraft:dirt
+setblock 115 86 -42 minecraft:grass_block
+fill 116 64 -42 116 85 -42 minecraft:dirt
+setblock 116 86 -42 minecraft:grass_block
+fill 117 64 -42 117 84 -42 minecraft:dirt
+setblock 117 85 -42 minecraft:grass_block
+fill 118 64 -42 118 84 -42 minecraft:dirt
+setblock 118 85 -42 minecraft:grass_block
+fill 119 64 -42 119 83 -42 minecraft:dirt
+setblock 119 84 -42 minecraft:grass_block
+fill 120 64 -42 120 83 -42 minecraft:dirt
+setblock 120 84 -42 minecraft:grass_block
+fill 121 64 -42 121 82 -42 minecraft:dirt
+setblock 121 83 -42 minecraft:grass_block
+fill 122 64 -42 122 81 -42 minecraft:dirt
+setblock 122 82 -42 minecraft:grass_block
+fill 123 64 -42 123 81 -42 minecraft:dirt
+setblock 123 82 -42 minecraft:grass_block
+fill 124 64 -42 124 80 -42 minecraft:dirt
+setblock 124 81 -42 minecraft:grass_block
+fill 125 64 -42 125 79 -42 minecraft:dirt
+setblock 125 80 -42 minecraft:grass_block
+fill 126 64 -42 126 78 -42 minecraft:dirt
+setblock 126 79 -42 minecraft:grass_block
+fill 127 64 -42 127 76 -42 minecraft:dirt
+setblock 127 77 -42 minecraft:grass_block
+fill 128 64 -42 128 75 -42 minecraft:dirt
+setblock 128 76 -42 minecraft:grass_block
+fill 129 64 -42 129 74 -42 minecraft:dirt
+setblock 129 75 -42 minecraft:grass_block
+fill 130 64 -42 130 72 -42 minecraft:dirt
+setblock 130 73 -42 minecraft:grass_block
+fill 131 64 -42 131 71 -42 minecraft:dirt
+setblock 131 72 -42 minecraft:grass_block
+fill 132 64 -42 132 70 -42 minecraft:dirt
+setblock 132 71 -42 minecraft:grass_block
+fill 133 64 -42 133 68 -42 minecraft:dirt
+setblock 133 69 -42 minecraft:grass_block
+fill 134 64 -42 134 67 -42 minecraft:dirt
+setblock 134 68 -42 minecraft:grass_block
+fill 135 64 -42 135 65 -42 minecraft:dirt
+setblock 135 66 -42 minecraft:grass_block
+fill 135 67 -42 135 70 -42 minecraft:spruce_log
+fill 134 70 -43 136 71 -41 minecraft:spruce_leaves[persistent=true]
+setblock 136 64 -42 minecraft:dirt
+setblock 136 65 -42 minecraft:grass_block
+setblock 137 64 -42 minecraft:grass_block
+setblock 91 64 -41 minecraft:grass_block
+setblock 92 64 -41 minecraft:dirt
+setblock 92 65 -41 minecraft:grass_block
+fill 93 64 -41 93 66 -41 minecraft:dirt
+setblock 93 67 -41 minecraft:grass_block
+fill 94 64 -41 94 67 -41 minecraft:dirt
+setblock 94 68 -41 minecraft:grass_block
+fill 95 64 -41 95 69 -41 minecraft:dirt
+setblock 95 70 -41 minecraft:grass_block
+fill 96 64 -41 96 70 -41 minecraft:dirt
+setblock 96 71 -41 minecraft:grass_block
+fill 97 64 -41 97 71 -41 minecraft:dirt
+setblock 97 72 -41 minecraft:grass_block
+fill 98 64 -41 98 73 -41 minecraft:dirt
+setblock 98 74 -41 minecraft:grass_block
+fill 99 64 -41 99 74 -41 minecraft:dirt
+setblock 99 75 -41 minecraft:grass_block
+fill 100 64 -41 100 76 -41 minecraft:dirt
+setblock 100 77 -41 minecraft:grass_block
+fill 100 78 -41 100 81 -41 minecraft:spruce_log
+fill 99 81 -42 101 82 -40 minecraft:spruce_leaves[persistent=true]
+fill 101 64 -41 101 77 -41 minecraft:dirt
+setblock 101 78 -41 minecraft:grass_block
+fill 102 64 -41 102 78 -41 minecraft:dirt
+setblock 102 79 -41 minecraft:grass_block
+fill 103 64 -41 103 79 -41 minecraft:dirt
+setblock 103 80 -41 minecraft:grass_block
+fill 104 64 -41 104 80 -41 minecraft:dirt
+setblock 104 81 -41 minecraft:grass_block
+fill 105 64 -41 105 81 -41 minecraft:dirt
+setblock 105 82 -41 minecraft:grass_block
+fill 106 64 -41 106 82 -41 minecraft:dirt
+setblock 106 83 -41 minecraft:grass_block
+fill 107 64 -41 107 83 -41 minecraft:dirt
+setblock 107 84 -41 minecraft:grass_block
+fill 108 64 -41 108 83 -41 minecraft:dirt
+setblock 108 84 -41 minecraft:grass_block
+fill 109 64 -41 109 84 -41 minecraft:dirt
+setblock 109 85 -41 minecraft:grass_block
+fill 110 64 -41 110 84 -41 minecraft:dirt
+setblock 110 85 -41 minecraft:grass_block
+fill 111 64 -41 111 85 -41 minecraft:dirt
+setblock 111 86 -41 minecraft:grass_block
+fill 112 64 -41 112 85 -41 minecraft:dirt
+setblock 112 86 -41 minecraft:grass_block
+fill 113 64 -41 113 85 -41 minecraft:dirt
+setblock 113 86 -41 minecraft:grass_block
+fill 114 64 -41 114 85 -41 minecraft:dirt
+setblock 114 86 -41 minecraft:grass_block
+fill 115 64 -41 115 85 -41 minecraft:dirt
+setblock 115 86 -41 minecraft:grass_block
+fill 116 64 -41 116 85 -41 minecraft:dirt
+setblock 116 86 -41 minecraft:grass_block
+fill 117 64 -41 117 85 -41 minecraft:dirt
+setblock 117 86 -41 minecraft:grass_block
+fill 118 64 -41 118 84 -41 minecraft:dirt
+setblock 118 85 -41 minecraft:grass_block
+fill 119 64 -41 119 84 -41 minecraft:dirt
+setblock 119 85 -41 minecraft:grass_block
+fill 120 64 -41 120 83 -41 minecraft:dirt
+setblock 120 84 -41 minecraft:grass_block
+fill 121 64 -41 121 83 -41 minecraft:dirt
+setblock 121 84 -41 minecraft:grass_block
+fill 122 64 -41 122 82 -41 minecraft:dirt
+setblock 122 83 -41 minecraft:grass_block
+fill 123 64 -41 123 81 -41 minecraft:dirt
+setblock 123 82 -41 minecraft:grass_block
+fill 124 64 -41 124 80 -41 minecraft:dirt
+setblock 124 81 -41 minecraft:grass_block
+fill 125 64 -41 125 79 -41 minecraft:dirt
+setblock 125 80 -41 minecraft:grass_block
+fill 126 64 -41 126 78 -41 minecraft:dirt
+setblock 126 79 -41 minecraft:grass_block
+fill 127 64 -41 127 77 -41 minecraft:dirt
+setblock 127 78 -41 minecraft:grass_block
+fill 128 64 -41 128 76 -41 minecraft:dirt
+setblock 128 77 -41 minecraft:grass_block
+fill 129 64 -41 129 74 -41 minecraft:dirt
+setblock 129 75 -41 minecraft:grass_block
+fill 130 64 -41 130 73 -41 minecraft:dirt
+setblock 130 74 -41 minecraft:grass_block
+fill 131 64 -41 131 71 -41 minecraft:dirt
+setblock 131 72 -41 minecraft:grass_block
+fill 132 64 -41 132 70 -41 minecraft:dirt
+setblock 132 71 -41 minecraft:grass_block
+fill 133 64 -41 133 69 -41 minecraft:dirt
+setblock 133 70 -41 minecraft:grass_block
+fill 134 64 -41 134 67 -41 minecraft:dirt
+setblock 134 68 -41 minecraft:grass_block
+fill 135 64 -41 135 66 -41 minecraft:dirt
+setblock 135 67 -41 minecraft:grass_block
+setblock 136 64 -41 minecraft:dirt
+setblock 136 65 -41 minecraft:grass_block
+setblock 137 64 -41 minecraft:grass_block
+setblock 91 64 -40 minecraft:grass_block
+setblock 92 64 -40 minecraft:dirt
+setblock 92 65 -40 minecraft:grass_block
+fill 93 64 -40 93 66 -40 minecraft:dirt
+setblock 93 67 -40 minecraft:grass_block
+fill 94 64 -40 94 67 -40 minecraft:dirt
+setblock 94 68 -40 minecraft:grass_block
+fill 95 64 -40 95 69 -40 minecraft:dirt
+setblock 95 70 -40 minecraft:grass_block
+fill 96 64 -40 96 70 -40 minecraft:dirt
+setblock 96 71 -40 minecraft:grass_block
+fill 97 64 -40 97 72 -40 minecraft:dirt
+setblock 97 73 -40 minecraft:grass_block
+fill 98 64 -40 98 73 -40 minecraft:dirt
+setblock 98 74 -40 minecraft:grass_block
+fill 99 64 -40 99 74 -40 minecraft:dirt
+setblock 99 75 -40 minecraft:grass_block
+fill 100 64 -40 100 76 -40 minecraft:dirt
+setblock 100 77 -40 minecraft:grass_block
+fill 101 64 -40 101 77 -40 minecraft:dirt
+setblock 101 78 -40 minecraft:grass_block
+fill 102 64 -40 102 78 -40 minecraft:dirt
+setblock 102 79 -40 minecraft:grass_block
+fill 103 64 -40 103 79 -40 minecraft:dirt
+setblock 103 80 -40 minecraft:grass_block
+fill 104 64 -40 104 80 -40 minecraft:dirt
+setblock 104 81 -40 minecraft:grass_block
+fill 105 64 -40 105 81 -40 minecraft:dirt
+setblock 105 82 -40 minecraft:grass_block
+fill 106 64 -40 106 82 -40 minecraft:dirt
+setblock 106 83 -40 minecraft:grass_block
+fill 107 64 -40 107 83 -40 minecraft:dirt
+setblock 107 84 -40 minecraft:grass_block
+fill 108 64 -40 108 84 -40 minecraft:dirt
+setblock 108 85 -40 minecraft:grass_block
+fill 109 64 -40 109 84 -40 minecraft:dirt
+setblock 109 85 -40 minecraft:grass_block
+fill 110 64 -40 110 85 -40 minecraft:dirt
+setblock 110 86 -40 minecraft:grass_block
+fill 111 64 -40 111 85 -40 minecraft:dirt
+setblock 111 86 -40 minecraft:grass_block
+fill 112 64 -40 112 85 -40 minecraft:dirt
+setblock 112 86 -40 minecraft:grass_block
+fill 113 64 -40 113 85 -40 minecraft:dirt
+setblock 113 86 -40 minecraft:grass_block
+fill 114 64 -40 114 86 -40 minecraft:dirt
+setblock 114 87 -40 minecraft:grass_block
+fill 115 64 -40 115 85 -40 minecraft:dirt
+setblock 115 86 -40 minecraft:grass_block
+fill 116 64 -40 116 85 -40 minecraft:dirt
+setblock 116 86 -40 minecraft:grass_block
+fill 117 64 -40 117 85 -40 minecraft:dirt
+setblock 117 86 -40 minecraft:grass_block
+fill 118 64 -40 118 85 -40 minecraft:dirt
+setblock 118 86 -40 minecraft:grass_block
+fill 119 64 -40 119 84 -40 minecraft:dirt
+setblock 119 85 -40 minecraft:grass_block
+fill 120 64 -40 120 84 -40 minecraft:dirt
+setblock 120 85 -40 minecraft:grass_block
+fill 121 64 -40 121 83 -40 minecraft:dirt
+setblock 121 84 -40 minecraft:grass_block
+fill 122 64 -40 122 82 -40 minecraft:dirt
+setblock 122 83 -40 minecraft:grass_block
+fill 123 64 -40 123 81 -40 minecraft:dirt
+setblock 123 82 -40 minecraft:grass_block
+fill 124 64 -40 124 80 -40 minecraft:dirt
+setblock 124 81 -40 minecraft:grass_block
+fill 125 64 -40 125 79 -40 minecraft:dirt
+setblock 125 80 -40 minecraft:grass_block
+fill 126 64 -40 126 78 -40 minecraft:dirt
+setblock 126 79 -40 minecraft:grass_block
+fill 127 64 -40 127 77 -40 minecraft:dirt
+setblock 127 78 -40 minecraft:grass_block
+fill 128 64 -40 128 76 -40 minecraft:dirt
+setblock 128 77 -40 minecraft:grass_block
+fill 129 64 -40 129 74 -40 minecraft:dirt
+setblock 129 75 -40 minecraft:grass_block
+fill 130 64 -40 130 73 -40 minecraft:dirt
+setblock 130 74 -40 minecraft:grass_block
+fill 131 64 -40 131 72 -40 minecraft:dirt
+setblock 131 73 -40 minecraft:grass_block
+fill 132 64 -40 132 70 -40 minecraft:dirt
+setblock 132 71 -40 minecraft:grass_block
+fill 133 64 -40 133 69 -40 minecraft:dirt
+setblock 133 70 -40 minecraft:grass_block
+fill 134 64 -40 134 67 -40 minecraft:dirt
+setblock 134 68 -40 minecraft:grass_block
+fill 135 64 -40 135 66 -40 minecraft:dirt
+setblock 135 67 -40 minecraft:grass_block
+setblock 136 64 -40 minecraft:dirt
+setblock 136 65 -40 minecraft:grass_block
+setblock 137 64 -40 minecraft:grass_block
+setblock 91 64 -39 minecraft:grass_block
+setblock 92 64 -39 minecraft:dirt
+setblock 92 65 -39 minecraft:grass_block
+fill 93 64 -39 93 66 -39 minecraft:dirt
+setblock 93 67 -39 minecraft:grass_block
+fill 94 64 -39 94 67 -39 minecraft:dirt
+setblock 94 68 -39 minecraft:grass_block
+fill 95 64 -39 95 69 -39 minecraft:dirt
+setblock 95 70 -39 minecraft:grass_block
+fill 96 64 -39 96 70 -39 minecraft:dirt
+setblock 96 71 -39 minecraft:grass_block
+fill 97 64 -39 97 71 -39 minecraft:dirt
+setblock 97 72 -39 minecraft:grass_block
+fill 98 64 -39 98 73 -39 minecraft:dirt
+setblock 98 74 -39 minecraft:grass_block
+fill 99 64 -39 99 74 -39 minecraft:dirt
+setblock 99 75 -39 minecraft:grass_block
+fill 100 64 -39 100 76 -39 minecraft:dirt
+setblock 100 77 -39 minecraft:grass_block
+fill 101 64 -39 101 77 -39 minecraft:dirt
+setblock 101 78 -39 minecraft:grass_block
+fill 102 64 -39 102 78 -39 minecraft:dirt
+setblock 102 79 -39 minecraft:grass_block
+fill 103 64 -39 103 79 -39 minecraft:dirt
+setblock 103 80 -39 minecraft:grass_block
+fill 104 64 -39 104 80 -39 minecraft:dirt
+setblock 104 81 -39 minecraft:grass_block
+fill 105 64 -39 105 81 -39 minecraft:dirt
+setblock 105 82 -39 minecraft:grass_block
+fill 106 64 -39 106 82 -39 minecraft:dirt
+setblock 106 83 -39 minecraft:grass_block
+fill 107 64 -39 107 83 -39 minecraft:dirt
+setblock 107 84 -39 minecraft:grass_block
+fill 108 64 -39 108 83 -39 minecraft:dirt
+setblock 108 84 -39 minecraft:grass_block
+fill 109 64 -39 109 84 -39 minecraft:dirt
+setblock 109 85 -39 minecraft:grass_block
+fill 110 64 -39 110 84 -39 minecraft:dirt
+setblock 110 85 -39 minecraft:grass_block
+fill 111 64 -39 111 85 -39 minecraft:dirt
+setblock 111 86 -39 minecraft:grass_block
+fill 112 64 -39 112 85 -39 minecraft:dirt
+setblock 112 86 -39 minecraft:grass_block
+fill 113 64 -39 113 85 -39 minecraft:dirt
+setblock 113 86 -39 minecraft:grass_block
+fill 114 64 -39 114 85 -39 minecraft:dirt
+setblock 114 86 -39 minecraft:grass_block
+fill 115 64 -39 115 85 -39 minecraft:dirt
+setblock 115 86 -39 minecraft:grass_block
+fill 116 64 -39 116 85 -39 minecraft:dirt
+setblock 116 86 -39 minecraft:grass_block
+fill 117 64 -39 117 85 -39 minecraft:dirt
+setblock 117 86 -39 minecraft:grass_block
+fill 118 64 -39 118 84 -39 minecraft:dirt
+setblock 118 85 -39 minecraft:grass_block
+fill 119 64 -39 119 84 -39 minecraft:dirt
+setblock 119 85 -39 minecraft:grass_block
+fill 119 86 -39 119 89 -39 minecraft:spruce_log
+fill 118 89 -40 120 90 -38 minecraft:spruce_leaves[persistent=true]
+fill 120 64 -39 120 83 -39 minecraft:dirt
+setblock 120 84 -39 minecraft:grass_block
+fill 121 64 -39 121 83 -39 minecraft:dirt
+setblock 121 84 -39 minecraft:grass_block
+fill 122 64 -39 122 82 -39 minecraft:dirt
+setblock 122 83 -39 minecraft:grass_block
+fill 123 64 -39 123 81 -39 minecraft:dirt
+setblock 123 82 -39 minecraft:grass_block
+fill 124 64 -39 124 80 -39 minecraft:dirt
+setblock 124 81 -39 minecraft:grass_block
+fill 125 64 -39 125 79 -39 minecraft:dirt
+setblock 125 80 -39 minecraft:grass_block
+fill 126 64 -39 126 78 -39 minecraft:dirt
+setblock 126 79 -39 minecraft:grass_block
+fill 127 64 -39 127 77 -39 minecraft:dirt
+setblock 127 78 -39 minecraft:grass_block
+fill 128 64 -39 128 76 -39 minecraft:dirt
+setblock 128 77 -39 minecraft:grass_block
+fill 129 64 -39 129 74 -39 minecraft:dirt
+setblock 129 75 -39 minecraft:grass_block
+fill 130 64 -39 130 73 -39 minecraft:dirt
+setblock 130 74 -39 minecraft:grass_block
+fill 131 64 -39 131 71 -39 minecraft:dirt
+setblock 131 72 -39 minecraft:grass_block
+fill 132 64 -39 132 70 -39 minecraft:dirt
+setblock 132 71 -39 minecraft:grass_block
+fill 133 64 -39 133 69 -39 minecraft:dirt
+setblock 133 70 -39 minecraft:grass_block
+fill 134 64 -39 134 67 -39 minecraft:dirt
+setblock 134 68 -39 minecraft:grass_block
+fill 135 64 -39 135 66 -39 minecraft:dirt
+setblock 135 67 -39 minecraft:grass_block
+setblock 136 64 -39 minecraft:dirt
+setblock 136 65 -39 minecraft:grass_block
+setblock 137 64 -39 minecraft:grass_block
+setblock 91 64 -38 minecraft:grass_block
+setblock 92 64 -38 minecraft:dirt
+setblock 92 65 -38 minecraft:grass_block
+fill 93 64 -38 93 65 -38 minecraft:dirt
+setblock 93 66 -38 minecraft:grass_block
+fill 94 64 -38 94 67 -38 minecraft:dirt
+setblock 94 68 -38 minecraft:grass_block
+fill 95 64 -38 95 68 -38 minecraft:dirt
+setblock 95 69 -38 minecraft:grass_block
+fill 96 64 -38 96 70 -38 minecraft:dirt
+setblock 96 71 -38 minecraft:grass_block
+fill 97 64 -38 97 71 -38 minecraft:dirt
+setblock 97 72 -38 minecraft:grass_block
+fill 98 64 -38 98 72 -38 minecraft:dirt
+setblock 98 73 -38 minecraft:grass_block
+fill 99 64 -38 99 74 -38 minecraft:dirt
+setblock 99 75 -38 minecraft:grass_block
+fill 100 64 -38 100 75 -38 minecraft:dirt
+setblock 100 76 -38 minecraft:grass_block
+fill 101 64 -38 101 76 -38 minecraft:dirt
+setblock 101 77 -38 minecraft:grass_block
+fill 102 64 -38 102 78 -38 minecraft:dirt
+setblock 102 79 -38 minecraft:grass_block
+fill 103 64 -38 103 79 -38 minecraft:dirt
+setblock 103 80 -38 minecraft:grass_block
+fill 104 64 -38 104 80 -38 minecraft:dirt
+setblock 104 81 -38 minecraft:grass_block
+fill 105 64 -38 105 81 -38 minecraft:dirt
+setblock 105 82 -38 minecraft:grass_block
+fill 106 64 -38 106 81 -38 minecraft:dirt
+setblock 106 82 -38 minecraft:grass_block
+fill 107 64 -38 107 82 -38 minecraft:dirt
+setblock 107 83 -38 minecraft:grass_block
+fill 108 64 -38 108 83 -38 minecraft:dirt
+setblock 108 84 -38 minecraft:grass_block
+fill 109 64 -38 109 83 -38 minecraft:dirt
+setblock 109 84 -38 minecraft:grass_block
+fill 110 64 -38 110 84 -38 minecraft:dirt
+setblock 110 85 -38 minecraft:grass_block
+fill 111 64 -38 111 84 -38 minecraft:dirt
+setblock 111 85 -38 minecraft:grass_block
+fill 112 64 -38 112 85 -38 minecraft:dirt
+setblock 112 86 -38 minecraft:grass_block
+fill 113 64 -38 113 85 -38 minecraft:dirt
+setblock 113 86 -38 minecraft:grass_block
+fill 114 64 -38 114 85 -38 minecraft:dirt
+setblock 114 86 -38 minecraft:grass_block
+fill 115 64 -38 115 85 -38 minecraft:dirt
+setblock 115 86 -38 minecraft:grass_block
+fill 116 64 -38 116 85 -38 minecraft:dirt
+setblock 116 86 -38 minecraft:grass_block
+fill 117 64 -38 117 84 -38 minecraft:dirt
+setblock 117 85 -38 minecraft:grass_block
+fill 118 64 -38 118 84 -38 minecraft:dirt
+setblock 118 85 -38 minecraft:grass_block
+fill 119 64 -38 119 83 -38 minecraft:dirt
+setblock 119 84 -38 minecraft:grass_block
+fill 120 64 -38 120 83 -38 minecraft:dirt
+setblock 120 84 -38 minecraft:grass_block
+fill 121 64 -38 121 82 -38 minecraft:dirt
+setblock 121 83 -38 minecraft:grass_block
+fill 122 64 -38 122 81 -38 minecraft:dirt
+setblock 122 82 -38 minecraft:grass_block
+fill 123 64 -38 123 81 -38 minecraft:dirt
+setblock 123 82 -38 minecraft:grass_block
+fill 124 64 -38 124 80 -38 minecraft:dirt
+setblock 124 81 -38 minecraft:grass_block
+fill 125 64 -38 125 79 -38 minecraft:dirt
+setblock 125 80 -38 minecraft:grass_block
+fill 126 64 -38 126 78 -38 minecraft:dirt
+setblock 126 79 -38 minecraft:grass_block
+fill 127 64 -38 127 76 -38 minecraft:dirt
+setblock 127 77 -38 minecraft:grass_block
+fill 128 64 -38 128 75 -38 minecraft:dirt
+setblock 128 76 -38 minecraft:grass_block
+fill 129 64 -38 129 74 -38 minecraft:dirt
+setblock 129 75 -38 minecraft:grass_block
+fill 130 64 -38 130 72 -38 minecraft:dirt
+setblock 130 73 -38 minecraft:grass_block
+fill 131 64 -38 131 71 -38 minecraft:dirt
+setblock 131 72 -38 minecraft:grass_block
+fill 132 64 -38 132 70 -38 minecraft:dirt
+setblock 132 71 -38 minecraft:grass_block
+fill 133 64 -38 133 68 -38 minecraft:dirt
+setblock 133 69 -38 minecraft:grass_block
+fill 134 64 -38 134 67 -38 minecraft:dirt
+setblock 134 68 -38 minecraft:grass_block
+fill 135 64 -38 135 65 -38 minecraft:dirt
+setblock 135 66 -38 minecraft:grass_block
+setblock 136 64 -38 minecraft:dirt
+setblock 136 65 -38 minecraft:grass_block
+setblock 137 64 -38 minecraft:grass_block
+setblock 91 64 -37 minecraft:grass_block
+setblock 92 64 -37 minecraft:dirt
+setblock 92 65 -37 minecraft:grass_block
+fill 93 64 -37 93 65 -37 minecraft:dirt
+setblock 93 66 -37 minecraft:grass_block
+fill 94 64 -37 94 66 -37 minecraft:dirt
+setblock 94 67 -37 minecraft:grass_block
+fill 95 64 -37 95 68 -37 minecraft:dirt
+setblock 95 69 -37 minecraft:grass_block
+fill 96 64 -37 96 69 -37 minecraft:dirt
+setblock 96 70 -37 minecraft:grass_block
+fill 97 64 -37 97 70 -37 minecraft:dirt
+setblock 97 71 -37 minecraft:grass_block
+fill 98 64 -37 98 72 -37 minecraft:dirt
+setblock 98 73 -37 minecraft:grass_block
+fill 99 64 -37 99 73 -37 minecraft:dirt
+setblock 99 74 -37 minecraft:grass_block
+fill 100 64 -37 100 74 -37 minecraft:dirt
+setblock 100 75 -37 minecraft:grass_block
+fill 101 64 -37 101 76 -37 minecraft:dirt
+setblock 101 77 -37 minecraft:grass_block
+fill 102 64 -37 102 77 -37 minecraft:dirt
+setblock 102 78 -37 minecraft:grass_block
+fill 103 64 -37 103 78 -37 minecraft:dirt
+setblock 103 79 -37 minecraft:grass_block
+fill 104 64 -37 104 79 -37 minecraft:dirt
+setblock 104 80 -37 minecraft:grass_block
+fill 105 64 -37 105 80 -37 minecraft:dirt
+setblock 105 81 -37 minecraft:grass_block
+fill 106 64 -37 106 81 -37 minecraft:dirt
+setblock 106 82 -37 minecraft:grass_block
+fill 107 64 -37 107 81 -37 minecraft:dirt
+setblock 107 82 -37 minecraft:grass_block
+fill 108 64 -37 108 82 -37 minecraft:dirt
+setblock 108 83 -37 minecraft:grass_block
+fill 109 64 -37 109 83 -37 minecraft:dirt
+setblock 109 84 -37 minecraft:grass_block
+fill 110 64 -37 110 83 -37 minecraft:dirt
+setblock 110 84 -37 minecraft:grass_block
+fill 111 64 -37 111 83 -37 minecraft:dirt
+setblock 111 84 -37 minecraft:grass_block
+fill 112 64 -37 112 84 -37 minecraft:dirt
+setblock 112 85 -37 minecraft:grass_block
+fill 113 64 -37 113 84 -37 minecraft:dirt
+setblock 113 85 -37 minecraft:grass_block
+fill 114 64 -37 114 84 -37 minecraft:dirt
+setblock 114 85 -37 minecraft:grass_block
+fill 115 64 -37 115 84 -37 minecraft:dirt
+setblock 115 85 -37 minecraft:grass_block
+fill 116 64 -37 116 84 -37 minecraft:dirt
+setblock 116 85 -37 minecraft:grass_block
+fill 117 64 -37 117 83 -37 minecraft:dirt
+setblock 117 84 -37 minecraft:grass_block
+fill 118 64 -37 118 83 -37 minecraft:dirt
+setblock 118 84 -37 minecraft:grass_block
+fill 119 64 -37 119 83 -37 minecraft:dirt
+setblock 119 84 -37 minecraft:grass_block
+fill 120 64 -37 120 82 -37 minecraft:dirt
+setblock 120 83 -37 minecraft:grass_block
+fill 121 64 -37 121 81 -37 minecraft:dirt
+setblock 121 82 -37 minecraft:grass_block
+fill 122 64 -37 122 81 -37 minecraft:dirt
+setblock 122 82 -37 minecraft:grass_block
+fill 123 64 -37 123 80 -37 minecraft:dirt
+setblock 123 81 -37 minecraft:grass_block
+fill 124 64 -37 124 79 -37 minecraft:dirt
+setblock 124 80 -37 minecraft:grass_block
+fill 125 64 -37 125 78 -37 minecraft:dirt
+setblock 125 79 -37 minecraft:grass_block
+fill 126 64 -37 126 77 -37 minecraft:dirt
+setblock 126 78 -37 minecraft:grass_block
+fill 127 64 -37 127 76 -37 minecraft:dirt
+setblock 127 77 -37 minecraft:grass_block
+fill 128 64 -37 128 74 -37 minecraft:dirt
+setblock 128 75 -37 minecraft:grass_block
+fill 129 64 -37 129 73 -37 minecraft:dirt
+setblock 129 74 -37 minecraft:grass_block
+fill 130 64 -37 130 72 -37 minecraft:dirt
+setblock 130 73 -37 minecraft:grass_block
+fill 131 64 -37 131 70 -37 minecraft:dirt
+setblock 131 71 -37 minecraft:grass_block
+fill 132 64 -37 132 69 -37 minecraft:dirt
+setblock 132 70 -37 minecraft:grass_block
+fill 133 64 -37 133 68 -37 minecraft:dirt
+setblock 133 69 -37 minecraft:grass_block
+fill 134 64 -37 134 66 -37 minecraft:dirt
+setblock 134 67 -37 minecraft:grass_block
+fill 135 64 -37 135 65 -37 minecraft:dirt
+setblock 135 66 -37 minecraft:grass_block
+setblock 136 64 -37 minecraft:dirt
+setblock 136 65 -37 minecraft:grass_block
+setblock 137 64 -37 minecraft:grass_block
+setblock 92 64 -36 minecraft:grass_block
+setblock 93 64 -36 minecraft:dirt
+setblock 93 65 -36 minecraft:grass_block
+fill 94 64 -36 94 66 -36 minecraft:dirt
+setblock 94 67 -36 minecraft:grass_block
+fill 95 64 -36 95 67 -36 minecraft:dirt
+setblock 95 68 -36 minecraft:grass_block
+fill 96 64 -36 96 68 -36 minecraft:dirt
+setblock 96 69 -36 minecraft:grass_block
+fill 97 64 -36 97 69 -36 minecraft:dirt
+setblock 97 70 -36 minecraft:grass_block
+fill 98 64 -36 98 71 -36 minecraft:dirt
+setblock 98 72 -36 minecraft:grass_block
+fill 99 64 -36 99 72 -36 minecraft:dirt
+setblock 99 73 -36 minecraft:grass_block
+fill 100 64 -36 100 73 -36 minecraft:dirt
+setblock 100 74 -36 minecraft:grass_block
+fill 101 64 -36 101 75 -36 minecraft:dirt
+setblock 101 76 -36 minecraft:grass_block
+fill 102 64 -36 102 76 -36 minecraft:dirt
+setblock 102 77 -36 minecraft:grass_block
+fill 103 64 -36 103 77 -36 minecraft:dirt
+setblock 103 78 -36 minecraft:grass_block
+fill 103 79 -36 103 82 -36 minecraft:spruce_log
+fill 102 82 -37 104 83 -35 minecraft:spruce_leaves[persistent=true]
+fill 104 64 -36 104 78 -36 minecraft:dirt
+setblock 104 79 -36 minecraft:grass_block
+fill 105 64 -36 105 79 -36 minecraft:dirt
+setblock 105 80 -36 minecraft:grass_block
+fill 106 64 -36 106 80 -36 minecraft:dirt
+setblock 106 81 -36 minecraft:grass_block
+fill 107 64 -36 107 80 -36 minecraft:dirt
+setblock 107 81 -36 minecraft:grass_block
+fill 108 64 -36 108 81 -36 minecraft:dirt
+setblock 108 82 -36 minecraft:grass_block
+fill 109 64 -36 109 82 -36 minecraft:dirt
+setblock 109 83 -36 minecraft:grass_block
+fill 110 64 -36 110 82 -36 minecraft:dirt
+setblock 110 83 -36 minecraft:grass_block
+fill 111 64 -36 111 82 -36 minecraft:dirt
+setblock 111 83 -36 minecraft:grass_block
+fill 112 64 -36 112 83 -36 minecraft:dirt
+setblock 112 84 -36 minecraft:grass_block
+fill 113 64 -36 113 83 -36 minecraft:dirt
+setblock 113 84 -36 minecraft:grass_block
+fill 114 64 -36 114 83 -36 minecraft:dirt
+setblock 114 84 -36 minecraft:grass_block
+fill 115 64 -36 115 83 -36 minecraft:dirt
+setblock 115 84 -36 minecraft:grass_block
+fill 116 64 -36 116 83 -36 minecraft:dirt
+setblock 116 84 -36 minecraft:grass_block
+fill 117 64 -36 117 82 -36 minecraft:dirt
+setblock 117 83 -36 minecraft:grass_block
+fill 118 64 -36 118 82 -36 minecraft:dirt
+setblock 118 83 -36 minecraft:grass_block
+fill 119 64 -36 119 82 -36 minecraft:dirt
+setblock 119 83 -36 minecraft:grass_block
+fill 120 64 -36 120 81 -36 minecraft:dirt
+setblock 120 82 -36 minecraft:grass_block
+fill 121 64 -36 121 80 -36 minecraft:dirt
+setblock 121 81 -36 minecraft:grass_block
+fill 122 64 -36 122 80 -36 minecraft:dirt
+setblock 122 81 -36 minecraft:grass_block
+fill 123 64 -36 123 79 -36 minecraft:dirt
+setblock 123 80 -36 minecraft:grass_block
+fill 124 64 -36 124 78 -36 minecraft:dirt
+setblock 124 79 -36 minecraft:grass_block
+fill 125 64 -36 125 77 -36 minecraft:dirt
+setblock 125 78 -36 minecraft:grass_block
+fill 126 64 -36 126 76 -36 minecraft:dirt
+setblock 126 77 -36 minecraft:grass_block
+fill 127 64 -36 127 75 -36 minecraft:dirt
+setblock 127 76 -36 minecraft:grass_block
+fill 128 64 -36 128 73 -36 minecraft:dirt
+setblock 128 74 -36 minecraft:grass_block
+fill 129 64 -36 129 72 -36 minecraft:dirt
+setblock 129 73 -36 minecraft:grass_block
+fill 130 64 -36 130 71 -36 minecraft:dirt
+setblock 130 72 -36 minecraft:grass_block
+fill 131 64 -36 131 69 -36 minecraft:dirt
+setblock 131 70 -36 minecraft:grass_block
+fill 132 64 -36 132 68 -36 minecraft:dirt
+setblock 132 69 -36 minecraft:grass_block
+fill 133 64 -36 133 67 -36 minecraft:dirt
+setblock 133 68 -36 minecraft:grass_block
+fill 134 64 -36 134 66 -36 minecraft:dirt
+setblock 134 67 -36 minecraft:grass_block
+setblock 135 64 -36 minecraft:dirt
+setblock 135 65 -36 minecraft:grass_block
+setblock 136 64 -36 minecraft:grass_block
+setblock 93 64 -35 minecraft:grass_block
+fill 94 64 -35 94 65 -35 minecraft:dirt
+setblock 94 66 -35 minecraft:grass_block
+fill 95 64 -35 95 66 -35 minecraft:dirt
+setblock 95 67 -35 minecraft:grass_block
+fill 96 64 -35 96 67 -35 minecraft:dirt
+setblock 96 68 -35 minecraft:grass_block
+fill 97 64 -35 97 68 -35 minecraft:dirt
+setblock 97 69 -35 minecraft:grass_block
+fill 98 64 -35 98 70 -35 minecraft:dirt
+setblock 98 71 -35 minecraft:grass_block
+fill 99 64 -35 99 71 -35 minecraft:dirt
+setblock 99 72 -35 minecraft:grass_block
+fill 100 64 -35 100 72 -35 minecraft:dirt
+setblock 100 73 -35 minecraft:grass_block
+fill 101 64 -35 101 73 -35 minecraft:dirt
+setblock 101 74 -35 minecraft:grass_block
+fill 102 64 -35 102 74 -35 minecraft:dirt
+setblock 102 75 -35 minecraft:grass_block
+fill 103 64 -35 103 75 -35 minecraft:dirt
+setblock 103 76 -35 minecraft:grass_block
+fill 104 64 -35 104 76 -35 minecraft:dirt
+setblock 104 77 -35 minecraft:grass_block
+fill 105 64 -35 105 77 -35 minecraft:dirt
+setblock 105 78 -35 minecraft:grass_block
+fill 106 64 -35 106 78 -35 minecraft:dirt
+setblock 106 79 -35 minecraft:grass_block
+fill 107 64 -35 107 79 -35 minecraft:dirt
+setblock 107 80 -35 minecraft:grass_block
+fill 108 64 -35 108 80 -35 minecraft:dirt
+setblock 108 81 -35 minecraft:grass_block
+fill 109 64 -35 109 80 -35 minecraft:dirt
+setblock 109 81 -35 minecraft:grass_block
+fill 110 64 -35 110 81 -35 minecraft:dirt
+setblock 110 82 -35 minecraft:grass_block
+fill 111 64 -35 111 81 -35 minecraft:dirt
+setblock 111 82 -35 minecraft:grass_block
+fill 112 64 -35 112 81 -35 minecraft:dirt
+setblock 112 82 -35 minecraft:grass_block
+fill 113 64 -35 113 81 -35 minecraft:dirt
+setblock 113 82 -35 minecraft:grass_block
+fill 114 64 -35 114 81 -35 minecraft:dirt
+setblock 114 82 -35 minecraft:grass_block
+fill 115 64 -35 115 81 -35 minecraft:dirt
+setblock 115 82 -35 minecraft:grass_block
+fill 116 64 -35 116 81 -35 minecraft:dirt
+setblock 116 82 -35 minecraft:grass_block
+fill 117 64 -35 117 81 -35 minecraft:dirt
+setblock 117 82 -35 minecraft:grass_block
+fill 118 64 -35 118 81 -35 minecraft:dirt
+setblock 118 82 -35 minecraft:grass_block
+fill 119 64 -35 119 80 -35 minecraft:dirt
+setblock 119 81 -35 minecraft:grass_block
+fill 120 64 -35 120 80 -35 minecraft:dirt
+setblock 120 81 -35 minecraft:grass_block
+fill 121 64 -35 121 79 -35 minecraft:dirt
+setblock 121 80 -35 minecraft:grass_block
+fill 122 64 -35 122 78 -35 minecraft:dirt
+setblock 122 79 -35 minecraft:grass_block
+fill 123 64 -35 123 77 -35 minecraft:dirt
+setblock 123 78 -35 minecraft:grass_block
+fill 124 64 -35 124 76 -35 minecraft:dirt
+setblock 124 77 -35 minecraft:grass_block
+fill 125 64 -35 125 75 -35 minecraft:dirt
+setblock 125 76 -35 minecraft:grass_block
+fill 126 64 -35 126 74 -35 minecraft:dirt
+setblock 126 75 -35 minecraft:grass_block
+fill 127 64 -35 127 73 -35 minecraft:dirt
+setblock 127 74 -35 minecraft:grass_block
+fill 128 64 -35 128 72 -35 minecraft:dirt
+setblock 128 73 -35 minecraft:grass_block
+fill 129 64 -35 129 71 -35 minecraft:dirt
+setblock 129 72 -35 minecraft:grass_block
+fill 130 64 -35 130 70 -35 minecraft:dirt
+setblock 130 71 -35 minecraft:grass_block
+fill 131 64 -35 131 68 -35 minecraft:dirt
+setblock 131 69 -35 minecraft:grass_block
+fill 132 64 -35 132 67 -35 minecraft:dirt
+setblock 132 68 -35 minecraft:grass_block
+fill 133 64 -35 133 66 -35 minecraft:dirt
+setblock 133 67 -35 minecraft:grass_block
+fill 134 64 -35 134 65 -35 minecraft:dirt
+setblock 134 66 -35 minecraft:grass_block
+setblock 135 64 -35 minecraft:grass_block
+setblock 93 64 -34 minecraft:grass_block
+setblock 94 64 -34 minecraft:dirt
+setblock 94 65 -34 minecraft:grass_block
+fill 95 64 -34 95 65 -34 minecraft:dirt
+setblock 95 66 -34 minecraft:grass_block
+fill 96 64 -34 96 66 -34 minecraft:dirt
+setblock 96 67 -34 minecraft:grass_block
+fill 97 64 -34 97 67 -34 minecraft:dirt
+setblock 97 68 -34 minecraft:grass_block
+fill 98 64 -34 98 68 -34 minecraft:dirt
+setblock 98 69 -34 minecraft:grass_block
+fill 99 64 -34 99 70 -34 minecraft:dirt
+setblock 99 71 -34 minecraft:grass_block
+fill 100 64 -34 100 71 -34 minecraft:dirt
+setblock 100 72 -34 minecraft:grass_block
+fill 101 64 -34 101 72 -34 minecraft:dirt
+setblock 101 73 -34 minecraft:grass_block
+fill 102 64 -34 102 73 -34 minecraft:dirt
+setblock 102 74 -34 minecraft:grass_block
+fill 103 64 -34 103 74 -34 minecraft:dirt
+setblock 103 75 -34 minecraft:grass_block
+fill 104 64 -34 104 75 -34 minecraft:dirt
+setblock 104 76 -34 minecraft:grass_block
+fill 105 64 -34 105 76 -34 minecraft:dirt
+setblock 105 77 -34 minecraft:grass_block
+fill 106 64 -34 106 76 -34 minecraft:dirt
+setblock 106 77 -34 minecraft:grass_block
+fill 107 64 -34 107 77 -34 minecraft:dirt
+setblock 107 78 -34 minecraft:grass_block
+fill 108 64 -34 108 78 -34 minecraft:dirt
+setblock 108 79 -34 minecraft:grass_block
+fill 109 64 -34 109 78 -34 minecraft:dirt
+setblock 109 79 -34 minecraft:grass_block
+fill 110 64 -34 110 79 -34 minecraft:dirt
+setblock 110 80 -34 minecraft:grass_block
+fill 111 64 -34 111 79 -34 minecraft:dirt
+setblock 111 80 -34 minecraft:grass_block
+fill 112 64 -34 112 79 -34 minecraft:dirt
+setblock 112 80 -34 minecraft:grass_block
+fill 113 64 -34 113 80 -34 minecraft:dirt
+setblock 113 81 -34 minecraft:grass_block
+fill 114 64 -34 114 80 -34 minecraft:dirt
+setblock 114 81 -34 minecraft:grass_block
+fill 115 64 -34 115 80 -34 minecraft:dirt
+setblock 115 81 -34 minecraft:grass_block
+fill 116 64 -34 116 79 -34 minecraft:dirt
+setblock 116 80 -34 minecraft:grass_block
+fill 117 64 -34 117 79 -34 minecraft:dirt
+setblock 117 80 -34 minecraft:grass_block
+fill 118 64 -34 118 79 -34 minecraft:dirt
+setblock 118 80 -34 minecraft:grass_block
+fill 119 64 -34 119 78 -34 minecraft:dirt
+setblock 119 79 -34 minecraft:grass_block
+fill 120 64 -34 120 78 -34 minecraft:dirt
+setblock 120 79 -34 minecraft:grass_block
+fill 121 64 -34 121 77 -34 minecraft:dirt
+setblock 121 78 -34 minecraft:grass_block
+fill 122 64 -34 122 76 -34 minecraft:dirt
+setblock 122 77 -34 minecraft:grass_block
+fill 122 78 -34 122 81 -34 minecraft:spruce_log
+fill 121 81 -35 123 82 -33 minecraft:spruce_leaves[persistent=true]
+fill 123 64 -34 123 76 -34 minecraft:dirt
+setblock 123 77 -34 minecraft:grass_block
+fill 124 64 -34 124 75 -34 minecraft:dirt
+setblock 124 76 -34 minecraft:grass_block
+fill 125 64 -34 125 74 -34 minecraft:dirt
+setblock 125 75 -34 minecraft:grass_block
+fill 126 64 -34 126 73 -34 minecraft:dirt
+setblock 126 74 -34 minecraft:grass_block
+fill 127 64 -34 127 72 -34 minecraft:dirt
+setblock 127 73 -34 minecraft:grass_block
+fill 128 64 -34 128 71 -34 minecraft:dirt
+setblock 128 72 -34 minecraft:grass_block
+fill 129 64 -34 129 70 -34 minecraft:dirt
+setblock 129 71 -34 minecraft:grass_block
+fill 130 64 -34 130 68 -34 minecraft:dirt
+setblock 130 69 -34 minecraft:grass_block
+fill 131 64 -34 131 67 -34 minecraft:dirt
+setblock 131 68 -34 minecraft:grass_block
+fill 132 64 -34 132 66 -34 minecraft:dirt
+setblock 132 67 -34 minecraft:grass_block
+fill 133 64 -34 133 65 -34 minecraft:dirt
+setblock 133 66 -34 minecraft:grass_block
+setblock 134 64 -34 minecraft:dirt
+setblock 134 65 -34 minecraft:grass_block
+setblock 135 64 -34 minecraft:grass_block
+setblock 94 64 -33 minecraft:grass_block
+setblock 95 64 -33 minecraft:dirt
+setblock 95 65 -33 minecraft:grass_block
+fill 96 64 -33 96 65 -33 minecraft:dirt
+setblock 96 66 -33 minecraft:grass_block
+fill 97 64 -33 97 66 -33 minecraft:dirt
+setblock 97 67 -33 minecraft:grass_block
+fill 98 64 -33 98 67 -33 minecraft:dirt
+setblock 98 68 -33 minecraft:grass_block
+fill 99 64 -33 99 68 -33 minecraft:dirt
+setblock 99 69 -33 minecraft:grass_block
+fill 100 64 -33 100 69 -33 minecraft:dirt
+setblock 100 70 -33 minecraft:grass_block
+fill 101 64 -33 101 70 -33 minecraft:dirt
+setblock 101 71 -33 minecraft:grass_block
+fill 102 64 -33 102 71 -33 minecraft:dirt
+setblock 102 72 -33 minecraft:grass_block
+fill 103 64 -33 103 72 -33 minecraft:dirt
+setblock 103 73 -33 minecraft:grass_block
+fill 104 64 -33 104 73 -33 minecraft:dirt
+setblock 104 74 -33 minecraft:grass_block
+fill 105 64 -33 105 74 -33 minecraft:dirt
+setblock 105 75 -33 minecraft:grass_block
+fill 106 64 -33 106 75 -33 minecraft:dirt
+setblock 106 76 -33 minecraft:grass_block
+fill 107 64 -33 107 75 -33 minecraft:dirt
+setblock 107 76 -33 minecraft:grass_block
+fill 108 64 -33 108 76 -33 minecraft:dirt
+setblock 108 77 -33 minecraft:grass_block
+fill 109 64 -33 109 76 -33 minecraft:dirt
+setblock 109 77 -33 minecraft:grass_block
+fill 110 64 -33 110 77 -33 minecraft:dirt
+setblock 110 78 -33 minecraft:grass_block
+fill 111 64 -33 111 77 -33 minecraft:dirt
+setblock 111 78 -33 minecraft:grass_block
+fill 112 64 -33 112 77 -33 minecraft:dirt
+setblock 112 78 -33 minecraft:grass_block
+fill 113 64 -33 113 77 -33 minecraft:dirt
+setblock 113 78 -33 minecraft:grass_block
+fill 114 64 -33 114 78 -33 minecraft:dirt
+setblock 114 79 -33 minecraft:grass_block
+fill 115 64 -33 115 77 -33 minecraft:dirt
+setblock 115 78 -33 minecraft:grass_block
+fill 116 64 -33 116 77 -33 minecraft:dirt
+setblock 116 78 -33 minecraft:grass_block
+fill 117 64 -33 117 77 -33 minecraft:dirt
+setblock 117 78 -33 minecraft:grass_block
+fill 118 64 -33 118 77 -33 minecraft:dirt
+setblock 118 78 -33 minecraft:grass_block
+fill 119 64 -33 119 76 -33 minecraft:dirt
+setblock 119 77 -33 minecraft:grass_block
+fill 120 64 -33 120 76 -33 minecraft:dirt
+setblock 120 77 -33 minecraft:grass_block
+fill 121 64 -33 121 75 -33 minecraft:dirt
+setblock 121 76 -33 minecraft:grass_block
+fill 122 64 -33 122 75 -33 minecraft:dirt
+setblock 122 76 -33 minecraft:grass_block
+fill 123 64 -33 123 74 -33 minecraft:dirt
+setblock 123 75 -33 minecraft:grass_block
+fill 124 64 -33 124 73 -33 minecraft:dirt
+setblock 124 74 -33 minecraft:grass_block
+fill 125 64 -33 125 72 -33 minecraft:dirt
+setblock 125 73 -33 minecraft:grass_block
+fill 126 64 -33 126 71 -33 minecraft:dirt
+setblock 126 72 -33 minecraft:grass_block
+fill 127 64 -33 127 70 -33 minecraft:dirt
+setblock 127 71 -33 minecraft:grass_block
+fill 128 64 -33 128 69 -33 minecraft:dirt
+setblock 128 70 -33 minecraft:grass_block
+fill 129 64 -33 129 68 -33 minecraft:dirt
+setblock 129 69 -33 minecraft:grass_block
+fill 130 64 -33 130 67 -33 minecraft:dirt
+setblock 130 68 -33 minecraft:grass_block
+fill 131 64 -33 131 66 -33 minecraft:dirt
+setblock 131 67 -33 minecraft:grass_block
+fill 132 64 -33 132 65 -33 minecraft:dirt
+setblock 132 66 -33 minecraft:grass_block
+setblock 133 64 -33 minecraft:dirt
+setblock 133 65 -33 minecraft:grass_block
+setblock 134 64 -33 minecraft:grass_block
+setblock 96 64 -32 minecraft:grass_block
+setblock 97 64 -32 minecraft:dirt
+setblock 97 65 -32 minecraft:grass_block
+fill 98 64 -32 98 65 -32 minecraft:dirt
+setblock 98 66 -32 minecraft:grass_block
+fill 99 64 -32 99 66 -32 minecraft:dirt
+setblock 99 67 -32 minecraft:grass_block
+fill 100 64 -32 100 67 -32 minecraft:dirt
+setblock 100 68 -32 minecraft:grass_block
+fill 101 64 -32 101 68 -32 minecraft:dirt
+setblock 101 69 -32 minecraft:grass_block
+fill 102 64 -32 102 69 -32 minecraft:dirt
+setblock 102 70 -32 minecraft:grass_block
+fill 103 64 -32 103 70 -32 minecraft:dirt
+setblock 103 71 -32 minecraft:grass_block
+fill 104 64 -32 104 71 -32 minecraft:dirt
+setblock 104 72 -32 minecraft:grass_block
+fill 105 64 -32 105 72 -32 minecraft:dirt
+setblock 105 73 -32 minecraft:grass_block
+fill 106 64 -32 106 72 -32 minecraft:dirt
+setblock 106 73 -32 minecraft:grass_block
+fill 107 64 -32 107 73 -32 minecraft:dirt
+setblock 107 74 -32 minecraft:grass_block
+fill 108 64 -32 108 74 -32 minecraft:dirt
+setblock 108 75 -32 minecraft:grass_block
+fill 109 64 -32 109 74 -32 minecraft:dirt
+setblock 109 75 -32 minecraft:grass_block
+fill 110 64 -32 110 75 -32 minecraft:dirt
+setblock 110 76 -32 minecraft:grass_block
+fill 111 64 -32 111 75 -32 minecraft:dirt
+setblock 111 76 -32 minecraft:grass_block
+fill 112 64 -32 112 75 -32 minecraft:dirt
+setblock 112 76 -32 minecraft:grass_block
+fill 113 64 -32 113 75 -32 minecraft:dirt
+setblock 113 76 -32 minecraft:grass_block
+fill 114 64 -32 114 75 -32 minecraft:dirt
+setblock 114 76 -32 minecraft:grass_block
+fill 115 64 -32 115 75 -32 minecraft:dirt
+setblock 115 76 -32 minecraft:grass_block
+fill 116 64 -32 116 75 -32 minecraft:dirt
+setblock 116 76 -32 minecraft:grass_block
+fill 117 64 -32 117 75 -32 minecraft:dirt
+setblock 117 76 -32 minecraft:grass_block
+fill 118 64 -32 118 75 -32 minecraft:dirt
+setblock 118 76 -32 minecraft:grass_block
+fill 119 64 -32 119 74 -32 minecraft:dirt
+setblock 119 75 -32 minecraft:grass_block
+fill 120 64 -32 120 74 -32 minecraft:dirt
+setblock 120 75 -32 minecraft:grass_block
+fill 121 64 -32 121 73 -32 minecraft:dirt
+setblock 121 74 -32 minecraft:grass_block
+fill 122 64 -32 122 72 -32 minecraft:dirt
+setblock 122 73 -32 minecraft:grass_block
+fill 123 64 -32 123 72 -32 minecraft:dirt
+setblock 123 73 -32 minecraft:grass_block
+fill 124 64 -32 124 71 -32 minecraft:dirt
+setblock 124 72 -32 minecraft:grass_block
+fill 125 64 -32 125 70 -32 minecraft:dirt
+setblock 125 71 -32 minecraft:grass_block
+fill 126 64 -32 126 69 -32 minecraft:dirt
+setblock 126 70 -32 minecraft:grass_block
+fill 127 64 -32 127 68 -32 minecraft:dirt
+setblock 127 69 -32 minecraft:grass_block
+fill 128 64 -32 128 67 -32 minecraft:dirt
+setblock 128 68 -32 minecraft:grass_block
+fill 129 64 -32 129 66 -32 minecraft:dirt
+setblock 129 67 -32 minecraft:grass_block
+fill 130 64 -32 130 65 -32 minecraft:dirt
+setblock 130 66 -32 minecraft:grass_block
+setblock 131 64 -32 minecraft:dirt
+setblock 131 65 -32 minecraft:grass_block
+setblock 132 64 -32 minecraft:grass_block
+setblock 97 64 -31 minecraft:grass_block
+setblock 98 64 -31 minecraft:dirt
+setblock 98 65 -31 minecraft:grass_block
+fill 99 64 -31 99 65 -31 minecraft:dirt
+setblock 99 66 -31 minecraft:grass_block
+fill 100 64 -31 100 65 -31 minecraft:dirt
+setblock 100 66 -31 minecraft:grass_block
+fill 101 64 -31 101 66 -31 minecraft:dirt
+setblock 101 67 -31 minecraft:grass_block
+fill 102 64 -31 102 67 -31 minecraft:dirt
+setblock 102 68 -31 minecraft:grass_block
+fill 103 64 -31 103 68 -31 minecraft:dirt
+setblock 103 69 -31 minecraft:grass_block
+fill 104 64 -31 104 69 -31 minecraft:dirt
+setblock 104 70 -31 minecraft:grass_block
+fill 105 64 -31 105 70 -31 minecraft:dirt
+setblock 105 71 -31 minecraft:grass_block
+fill 106 64 -31 106 70 -31 minecraft:dirt
+setblock 106 71 -31 minecraft:grass_block
+fill 106 72 -31 106 75 -31 minecraft:spruce_log
+fill 105 75 -32 107 76 -30 minecraft:spruce_leaves[persistent=true]
+fill 107 64 -31 107 71 -31 minecraft:dirt
+setblock 107 72 -31 minecraft:grass_block
+fill 108 64 -31 108 71 -31 minecraft:dirt
+setblock 108 72 -31 minecraft:grass_block
+fill 109 64 -31 109 72 -31 minecraft:dirt
+setblock 109 73 -31 minecraft:grass_block
+fill 110 64 -31 110 72 -31 minecraft:dirt
+setblock 110 73 -31 minecraft:grass_block
+fill 111 64 -31 111 72 -31 minecraft:dirt
+setblock 111 73 -31 minecraft:grass_block
+fill 112 64 -31 112 73 -31 minecraft:dirt
+setblock 112 74 -31 minecraft:grass_block
+fill 113 64 -31 113 73 -31 minecraft:dirt
+setblock 113 74 -31 minecraft:grass_block
+fill 114 64 -31 114 73 -31 minecraft:dirt
+setblock 114 74 -31 minecraft:grass_block
+fill 115 64 -31 115 73 -31 minecraft:dirt
+setblock 115 74 -31 minecraft:grass_block
+fill 116 64 -31 116 73 -31 minecraft:dirt
+setblock 116 74 -31 minecraft:grass_block
+fill 117 64 -31 117 72 -31 minecraft:dirt
+setblock 117 73 -31 minecraft:grass_block
+fill 118 64 -31 118 72 -31 minecraft:dirt
+setblock 118 73 -31 minecraft:grass_block
+fill 119 64 -31 119 72 -31 minecraft:dirt
+setblock 119 73 -31 minecraft:grass_block
+fill 120 64 -31 120 71 -31 minecraft:dirt
+setblock 120 72 -31 minecraft:grass_block
+fill 121 64 -31 121 71 -31 minecraft:dirt
+setblock 121 72 -31 minecraft:grass_block
+fill 122 64 -31 122 70 -31 minecraft:dirt
+setblock 122 71 -31 minecraft:grass_block
+fill 123 64 -31 123 70 -31 minecraft:dirt
+setblock 123 71 -31 minecraft:grass_block
+fill 124 64 -31 124 69 -31 minecraft:dirt
+setblock 124 70 -31 minecraft:grass_block
+fill 125 64 -31 125 68 -31 minecraft:dirt
+setblock 125 69 -31 minecraft:grass_block
+fill 126 64 -31 126 67 -31 minecraft:dirt
+setblock 126 68 -31 minecraft:grass_block
+fill 127 64 -31 127 66 -31 minecraft:dirt
+setblock 127 67 -31 minecraft:grass_block
+fill 128 64 -31 128 65 -31 minecraft:dirt
+setblock 128 66 -31 minecraft:grass_block
+fill 129 64 -31 129 65 -31 minecraft:dirt
+setblock 129 66 -31 minecraft:grass_block
+setblock 130 64 -31 minecraft:dirt
+setblock 130 65 -31 minecraft:grass_block
+setblock 131 64 -31 minecraft:grass_block
+setblock 99 64 -30 minecraft:grass_block
+setblock 100 64 -30 minecraft:dirt
+setblock 100 65 -30 minecraft:grass_block
+setblock 101 64 -30 minecraft:dirt
+setblock 101 65 -30 minecraft:grass_block
+fill 102 64 -30 102 65 -30 minecraft:dirt
+setblock 102 66 -30 minecraft:grass_block
+fill 103 64 -30 103 66 -30 minecraft:dirt
+setblock 103 67 -30 minecraft:grass_block
+fill 104 64 -30 104 67 -30 minecraft:dirt
+setblock 104 68 -30 minecraft:grass_block
+fill 105 64 -30 105 67 -30 minecraft:dirt
+setblock 105 68 -30 minecraft:grass_block
+fill 106 64 -30 106 68 -30 minecraft:dirt
+setblock 106 69 -30 minecraft:grass_block
+fill 107 64 -30 107 68 -30 minecraft:dirt
+setblock 107 69 -30 minecraft:grass_block
+fill 108 64 -30 108 69 -30 minecraft:dirt
+setblock 108 70 -30 minecraft:grass_block
+fill 109 64 -30 109 69 -30 minecraft:dirt
+setblock 109 70 -30 minecraft:grass_block
+fill 110 64 -30 110 70 -30 minecraft:dirt
+setblock 110 71 -30 minecraft:grass_block
+fill 111 64 -30 111 70 -30 minecraft:dirt
+setblock 111 71 -30 minecraft:grass_block
+fill 112 64 -30 112 70 -30 minecraft:dirt
+setblock 112 71 -30 minecraft:grass_block
+fill 113 64 -30 113 70 -30 minecraft:dirt
+setblock 113 71 -30 minecraft:grass_block
+fill 114 64 -30 114 70 -30 minecraft:dirt
+setblock 114 71 -30 minecraft:grass_block
+fill 115 64 -30 115 70 -30 minecraft:dirt
+setblock 115 71 -30 minecraft:grass_block
+fill 116 64 -30 116 70 -30 minecraft:dirt
+setblock 116 71 -30 minecraft:grass_block
+fill 117 64 -30 117 70 -30 minecraft:dirt
+setblock 117 71 -30 minecraft:grass_block
+fill 118 64 -30 118 70 -30 minecraft:dirt
+setblock 118 71 -30 minecraft:grass_block
+fill 119 64 -30 119 69 -30 minecraft:dirt
+setblock 119 70 -30 minecraft:grass_block
+fill 120 64 -30 120 69 -30 minecraft:dirt
+setblock 120 70 -30 minecraft:grass_block
+fill 121 64 -30 121 68 -30 minecraft:dirt
+setblock 121 69 -30 minecraft:grass_block
+fill 122 64 -30 122 68 -30 minecraft:dirt
+setblock 122 69 -30 minecraft:grass_block
+fill 123 64 -30 123 67 -30 minecraft:dirt
+setblock 123 68 -30 minecraft:grass_block
+fill 124 64 -30 124 67 -30 minecraft:dirt
+setblock 124 68 -30 minecraft:grass_block
+fill 125 64 -30 125 66 -30 minecraft:dirt
+setblock 125 67 -30 minecraft:grass_block
+fill 126 64 -30 126 65 -30 minecraft:dirt
+setblock 126 66 -30 minecraft:grass_block
+setblock 127 64 -30 minecraft:dirt
+setblock 127 65 -30 minecraft:grass_block
+setblock 128 64 -30 minecraft:dirt
+setblock 128 65 -30 minecraft:grass_block
+setblock 129 64 -30 minecraft:grass_block
+setblock 101 64 -29 minecraft:grass_block
+setblock 102 64 -29 minecraft:grass_block
+setblock 103 64 -29 minecraft:dirt
+setblock 103 65 -29 minecraft:grass_block
+setblock 104 64 -29 minecraft:dirt
+setblock 104 65 -29 minecraft:grass_block
+fill 105 64 -29 105 65 -29 minecraft:dirt
+setblock 105 66 -29 minecraft:grass_block
+fill 106 64 -29 106 66 -29 minecraft:dirt
+setblock 106 67 -29 minecraft:grass_block
+fill 107 64 -29 107 66 -29 minecraft:dirt
+setblock 107 67 -29 minecraft:grass_block
+fill 108 64 -29 108 66 -29 minecraft:dirt
+setblock 108 67 -29 minecraft:grass_block
+fill 109 64 -29 109 67 -29 minecraft:dirt
+setblock 109 68 -29 minecraft:grass_block
+fill 110 64 -29 110 67 -29 minecraft:dirt
+setblock 110 68 -29 minecraft:grass_block
+fill 111 64 -29 111 67 -29 minecraft:dirt
+setblock 111 68 -29 minecraft:grass_block
+fill 112 64 -29 112 68 -29 minecraft:dirt
+setblock 112 69 -29 minecraft:grass_block
+fill 113 64 -29 113 68 -29 minecraft:dirt
+setblock 113 69 -29 minecraft:grass_block
+fill 114 64 -29 114 68 -29 minecraft:dirt
+setblock 114 69 -29 minecraft:grass_block
+fill 115 64 -29 115 68 -29 minecraft:dirt
+setblock 115 69 -29 minecraft:grass_block
+fill 116 64 -29 116 68 -29 minecraft:dirt
+setblock 116 69 -29 minecraft:grass_block
+fill 117 64 -29 117 67 -29 minecraft:dirt
+setblock 117 68 -29 minecraft:grass_block
+fill 118 64 -29 118 67 -29 minecraft:dirt
+setblock 118 68 -29 minecraft:grass_block
+fill 119 64 -29 119 67 -29 minecraft:dirt
+setblock 119 68 -29 minecraft:grass_block
+fill 120 64 -29 120 66 -29 minecraft:dirt
+setblock 120 67 -29 minecraft:grass_block
+fill 121 64 -29 121 66 -29 minecraft:dirt
+setblock 121 67 -29 minecraft:grass_block
+fill 122 64 -29 122 66 -29 minecraft:dirt
+setblock 122 67 -29 minecraft:grass_block
+fill 123 64 -29 123 65 -29 minecraft:dirt
+setblock 123 66 -29 minecraft:grass_block
+setblock 124 64 -29 minecraft:dirt
+setblock 124 65 -29 minecraft:grass_block
+setblock 125 64 -29 minecraft:dirt
+setblock 125 65 -29 minecraft:grass_block
+fill 125 66 -29 125 69 -29 minecraft:spruce_log
+fill 124 69 -30 126 70 -28 minecraft:spruce_leaves[persistent=true]
+setblock 126 64 -29 minecraft:grass_block
+setblock 127 64 -29 minecraft:grass_block
+setblock 104 64 -28 minecraft:grass_block
+setblock 105 64 -28 minecraft:grass_block
+setblock 106 64 -28 minecraft:grass_block
+setblock 107 64 -28 minecraft:dirt
+setblock 107 65 -28 minecraft:grass_block
+setblock 108 64 -28 minecraft:dirt
+setblock 108 65 -28 minecraft:grass_block
+setblock 109 64 -28 minecraft:dirt
+setblock 109 65 -28 minecraft:grass_block
+fill 110 64 -28 110 65 -28 minecraft:dirt
+setblock 110 66 -28 minecraft:grass_block
+fill 111 64 -28 111 65 -28 minecraft:dirt
+setblock 111 66 -28 minecraft:grass_block
+fill 112 64 -28 112 65 -28 minecraft:dirt
+setblock 112 66 -28 minecraft:grass_block
+fill 113 64 -28 113 65 -28 minecraft:dirt
+setblock 113 66 -28 minecraft:grass_block
+fill 114 64 -28 114 65 -28 minecraft:dirt
+setblock 114 66 -28 minecraft:grass_block
+fill 115 64 -28 115 65 -28 minecraft:dirt
+setblock 115 66 -28 minecraft:grass_block
+fill 116 64 -28 116 65 -28 minecraft:dirt
+setblock 116 66 -28 minecraft:grass_block
+fill 117 64 -28 117 65 -28 minecraft:dirt
+setblock 117 66 -28 minecraft:grass_block
+fill 118 64 -28 118 65 -28 minecraft:dirt
+setblock 118 66 -28 minecraft:grass_block
+setblock 119 64 -28 minecraft:dirt
+setblock 119 65 -28 minecraft:grass_block
+setblock 120 64 -28 minecraft:dirt
+setblock 120 65 -28 minecraft:grass_block
+setblock 121 64 -28 minecraft:dirt
+setblock 121 65 -28 minecraft:grass_block
+setblock 122 64 -28 minecraft:grass_block
+setblock 123 64 -28 minecraft:grass_block
+setblock 124 64 -28 minecraft:grass_block
+setblock 110 64 -27 minecraft:grass_block
+setblock 111 64 -27 minecraft:grass_block
+setblock 112 64 -27 minecraft:grass_block
+setblock 113 64 -27 minecraft:grass_block
+setblock 114 64 -27 minecraft:grass_block
+setblock 115 64 -27 minecraft:grass_block
+setblock 116 64 -27 minecraft:grass_block
+setblock 117 64 -27 minecraft:grass_block
+setblock 118 64 -27 minecraft:grass_block
+setblock 110 64 33 minecraft:grass_block
+setblock 111 64 33 minecraft:grass_block
+setblock 112 64 33 minecraft:grass_block
+setblock 113 64 33 minecraft:grass_block
+setblock 114 64 33 minecraft:grass_block
+setblock 115 64 33 minecraft:grass_block
+setblock 116 64 33 minecraft:grass_block
+setblock 105 64 34 minecraft:grass_block
+setblock 106 64 34 minecraft:grass_block
+setblock 107 64 34 minecraft:dirt
+setblock 107 65 34 minecraft:grass_block
+setblock 108 64 34 minecraft:dirt
+setblock 108 65 34 minecraft:grass_block
+setblock 109 64 34 minecraft:dirt
+setblock 109 65 34 minecraft:grass_block
+fill 110 64 34 110 65 34 minecraft:dirt
+setblock 110 66 34 minecraft:grass_block
+fill 111 64 34 111 65 34 minecraft:dirt
+setblock 111 66 34 minecraft:grass_block
+fill 112 64 34 112 65 34 minecraft:dirt
+setblock 112 66 34 minecraft:grass_block
+fill 113 64 34 113 65 34 minecraft:dirt
+setblock 113 66 34 minecraft:grass_block
+fill 114 64 34 114 65 34 minecraft:dirt
+setblock 114 66 34 minecraft:grass_block
+fill 115 64 34 115 65 34 minecraft:dirt
+setblock 115 66 34 minecraft:grass_block
+fill 116 64 34 116 65 34 minecraft:dirt
+setblock 116 66 34 minecraft:grass_block
+setblock 117 64 34 minecraft:dirt
+setblock 117 65 34 minecraft:grass_block
+setblock 118 64 34 minecraft:dirt
+setblock 118 65 34 minecraft:grass_block
+setblock 119 64 34 minecraft:dirt
+setblock 119 65 34 minecraft:grass_block
+setblock 120 64 34 minecraft:grass_block
+setblock 121 64 34 minecraft:grass_block
+setblock 102 64 35 minecraft:grass_block
+setblock 103 64 35 minecraft:grass_block
+setblock 104 64 35 minecraft:dirt
+setblock 104 65 35 minecraft:grass_block
+setblock 105 64 35 minecraft:dirt
+setblock 105 65 35 minecraft:grass_block
+fill 106 64 35 106 65 35 minecraft:dirt
+setblock 106 66 35 minecraft:grass_block
+fill 107 64 35 107 66 35 minecraft:dirt
+setblock 107 67 35 minecraft:grass_block
+fill 108 64 35 108 66 35 minecraft:dirt
+setblock 108 67 35 minecraft:grass_block
+fill 109 64 35 109 66 35 minecraft:dirt
+setblock 109 67 35 minecraft:grass_block
+fill 110 64 35 110 67 35 minecraft:dirt
+setblock 110 68 35 minecraft:grass_block
+fill 110 69 35 110 72 35 minecraft:spruce_log
+fill 109 72 34 111 73 36 minecraft:spruce_leaves[persistent=true]
+fill 111 64 35 111 67 35 minecraft:dirt
+setblock 111 68 35 minecraft:grass_block
+fill 112 64 35 112 67 35 minecraft:dirt
+setblock 112 68 35 minecraft:grass_block
+fill 113 64 35 113 67 35 minecraft:dirt
+setblock 113 68 35 minecraft:grass_block
+fill 114 64 35 114 67 35 minecraft:dirt
+setblock 114 68 35 minecraft:grass_block
+fill 115 64 35 115 67 35 minecraft:dirt
+setblock 115 68 35 minecraft:grass_block
+fill 116 64 35 116 67 35 minecraft:dirt
+setblock 116 68 35 minecraft:grass_block
+fill 117 64 35 117 66 35 minecraft:dirt
+setblock 117 67 35 minecraft:grass_block
+fill 118 64 35 118 66 35 minecraft:dirt
+setblock 118 67 35 minecraft:grass_block
+fill 119 64 35 119 66 35 minecraft:dirt
+setblock 119 67 35 minecraft:grass_block
+fill 120 64 35 120 65 35 minecraft:dirt
+setblock 120 66 35 minecraft:grass_block
+setblock 121 64 35 minecraft:dirt
+setblock 121 65 35 minecraft:grass_block
+setblock 122 64 35 minecraft:dirt
+setblock 122 65 35 minecraft:grass_block
+setblock 123 64 35 minecraft:grass_block
+setblock 124 64 35 minecraft:grass_block
+setblock 100 64 36 minecraft:grass_block
+setblock 101 64 36 minecraft:grass_block
+setblock 102 64 36 minecraft:dirt
+setblock 102 65 36 minecraft:grass_block
+fill 103 64 36 103 65 36 minecraft:dirt
+setblock 103 66 36 minecraft:grass_block
+fill 104 64 36 104 66 36 minecraft:dirt
+setblock 104 67 36 minecraft:grass_block
+fill 105 64 36 105 66 36 minecraft:dirt
+setblock 105 67 36 minecraft:grass_block
+fill 106 64 36 106 67 36 minecraft:dirt
+setblock 106 68 36 minecraft:grass_block
+fill 107 64 36 107 68 36 minecraft:dirt
+setblock 107 69 36 minecraft:grass_block
+fill 108 64 36 108 68 36 minecraft:dirt
+setblock 108 69 36 minecraft:grass_block
+fill 109 64 36 109 69 36 minecraft:dirt
+setblock 109 70 36 minecraft:grass_block
+fill 110 64 36 110 69 36 minecraft:dirt
+setblock 110 70 36 minecraft:grass_block
+fill 111 64 36 111 69 36 minecraft:dirt
+setblock 111 70 36 minecraft:grass_block
+fill 112 64 36 112 69 36 minecraft:dirt
+setblock 112 70 36 minecraft:grass_block
+fill 113 64 36 113 69 36 minecraft:dirt
+setblock 113 70 36 minecraft:grass_block
+fill 114 64 36 114 69 36 minecraft:dirt
+setblock 114 70 36 minecraft:grass_block
+fill 115 64 36 115 69 36 minecraft:dirt
+setblock 115 70 36 minecraft:grass_block
+fill 116 64 36 116 69 36 minecraft:dirt
+setblock 116 70 36 minecraft:grass_block
+fill 117 64 36 117 69 36 minecraft:dirt
+setblock 117 70 36 minecraft:grass_block
+fill 118 64 36 118 68 36 minecraft:dirt
+setblock 118 69 36 minecraft:grass_block
+fill 119 64 36 119 68 36 minecraft:dirt
+setblock 119 69 36 minecraft:grass_block
+fill 120 64 36 120 67 36 minecraft:dirt
+setblock 120 68 36 minecraft:grass_block
+fill 121 64 36 121 66 36 minecraft:dirt
+setblock 121 67 36 minecraft:grass_block
+fill 122 64 36 122 66 36 minecraft:dirt
+setblock 122 67 36 minecraft:grass_block
+fill 123 64 36 123 65 36 minecraft:dirt
+setblock 123 66 36 minecraft:grass_block
+setblock 124 64 36 minecraft:dirt
+setblock 124 65 36 minecraft:grass_block
+setblock 125 64 36 minecraft:grass_block
+setblock 126 64 36 minecraft:grass_block
+setblock 99 64 37 minecraft:grass_block
+setblock 100 64 37 minecraft:dirt
+setblock 100 65 37 minecraft:grass_block
+fill 101 64 37 101 65 37 minecraft:dirt
+setblock 101 66 37 minecraft:grass_block
+fill 102 64 37 102 66 37 minecraft:dirt
+setblock 102 67 37 minecraft:grass_block
+fill 103 64 37 103 67 37 minecraft:dirt
+setblock 103 68 37 minecraft:grass_block
+fill 104 64 37 104 68 37 minecraft:dirt
+setblock 104 69 37 minecraft:grass_block
+fill 105 64 37 105 68 37 minecraft:dirt
+setblock 105 69 37 minecraft:grass_block
+fill 106 64 37 106 69 37 minecraft:dirt
+setblock 106 70 37 minecraft:grass_block
+fill 107 64 37 107 70 37 minecraft:dirt
+setblock 107 71 37 minecraft:grass_block
+fill 108 64 37 108 70 37 minecraft:dirt
+setblock 108 71 37 minecraft:grass_block
+fill 109 64 37 109 71 37 minecraft:dirt
+setblock 109 72 37 minecraft:grass_block
+fill 110 64 37 110 71 37 minecraft:dirt
+setblock 110 72 37 minecraft:grass_block
+fill 111 64 37 111 71 37 minecraft:dirt
+setblock 111 72 37 minecraft:grass_block
+fill 112 64 37 112 72 37 minecraft:dirt
+setblock 112 73 37 minecraft:grass_block
+fill 113 64 37 113 72 37 minecraft:dirt
+setblock 113 73 37 minecraft:grass_block
+fill 114 64 37 114 72 37 minecraft:dirt
+setblock 114 73 37 minecraft:grass_block
+fill 115 64 37 115 71 37 minecraft:dirt
+setblock 115 72 37 minecraft:grass_block
+fill 116 64 37 116 71 37 minecraft:dirt
+setblock 116 72 37 minecraft:grass_block
+fill 117 64 37 117 71 37 minecraft:dirt
+setblock 117 72 37 minecraft:grass_block
+fill 118 64 37 118 70 37 minecraft:dirt
+setblock 118 71 37 minecraft:grass_block
+fill 119 64 37 119 70 37 minecraft:dirt
+setblock 119 71 37 minecraft:grass_block
+fill 120 64 37 120 69 37 minecraft:dirt
+setblock 120 70 37 minecraft:grass_block
+fill 121 64 37 121 68 37 minecraft:dirt
+setblock 121 69 37 minecraft:grass_block
+fill 122 64 37 122 68 37 minecraft:dirt
+setblock 122 69 37 minecraft:grass_block
+fill 123 64 37 123 67 37 minecraft:dirt
+setblock 123 68 37 minecraft:grass_block
+fill 124 64 37 124 66 37 minecraft:dirt
+setblock 124 67 37 minecraft:grass_block
+fill 125 64 37 125 65 37 minecraft:dirt
+setblock 125 66 37 minecraft:grass_block
+setblock 126 64 37 minecraft:dirt
+setblock 126 65 37 minecraft:grass_block
+setblock 127 64 37 minecraft:grass_block
+setblock 98 64 38 minecraft:grass_block
+setblock 99 64 38 minecraft:dirt
+setblock 99 65 38 minecraft:grass_block
+fill 100 64 38 100 65 38 minecraft:dirt
+setblock 100 66 38 minecraft:grass_block
+fill 101 64 38 101 66 38 minecraft:dirt
+setblock 101 67 38 minecraft:grass_block
+fill 102 64 38 102 67 38 minecraft:dirt
+setblock 102 68 38 minecraft:grass_block
+fill 103 64 38 103 68 38 minecraft:dirt
+setblock 103 69 38 minecraft:grass_block
+fill 104 64 38 104 69 38 minecraft:dirt
+setblock 104 70 38 minecraft:grass_block
+fill 105 64 38 105 70 38 minecraft:dirt
+setblock 105 71 38 minecraft:grass_block
+fill 106 64 38 106 71 38 minecraft:dirt
+setblock 106 72 38 minecraft:grass_block
+fill 107 64 38 107 72 38 minecraft:dirt
+setblock 107 73 38 minecraft:grass_block
+fill 108 64 38 108 72 38 minecraft:dirt
+setblock 108 73 38 minecraft:grass_block
+fill 109 64 38 109 73 38 minecraft:dirt
+setblock 109 74 38 minecraft:grass_block
+fill 110 64 38 110 73 38 minecraft:dirt
+setblock 110 74 38 minecraft:grass_block
+fill 111 64 38 111 73 38 minecraft:dirt
+setblock 111 74 38 minecraft:grass_block
+fill 112 64 38 112 73 38 minecraft:dirt
+setblock 112 74 38 minecraft:grass_block
+fill 113 64 38 113 74 38 minecraft:dirt
+setblock 113 75 38 minecraft:grass_block
+fill 114 64 38 114 73 38 minecraft:dirt
+setblock 114 74 38 minecraft:grass_block
+fill 115 64 38 115 73 38 minecraft:dirt
+setblock 115 74 38 minecraft:grass_block
+fill 116 64 38 116 73 38 minecraft:dirt
+setblock 116 74 38 minecraft:grass_block
+fill 117 64 38 117 73 38 minecraft:dirt
+setblock 117 74 38 minecraft:grass_block
+fill 118 64 38 118 72 38 minecraft:dirt
+setblock 118 73 38 minecraft:grass_block
+fill 119 64 38 119 72 38 minecraft:dirt
+setblock 119 73 38 minecraft:grass_block
+fill 120 64 38 120 71 38 minecraft:dirt
+setblock 120 72 38 minecraft:grass_block
+fill 121 64 38 121 70 38 minecraft:dirt
+setblock 121 71 38 minecraft:grass_block
+fill 122 64 38 122 69 38 minecraft:dirt
+setblock 122 70 38 minecraft:grass_block
+fill 123 64 38 123 68 38 minecraft:dirt
+setblock 123 69 38 minecraft:grass_block
+fill 124 64 38 124 67 38 minecraft:dirt
+setblock 124 68 38 minecraft:grass_block
+fill 125 64 38 125 66 38 minecraft:dirt
+setblock 125 67 38 minecraft:grass_block
+fill 126 64 38 126 65 38 minecraft:dirt
+setblock 126 66 38 minecraft:grass_block
+setblock 127 64 38 minecraft:dirt
+setblock 127 65 38 minecraft:grass_block
+setblock 128 64 38 minecraft:grass_block
+setblock 97 64 39 minecraft:grass_block
+setblock 98 64 39 minecraft:dirt
+setblock 98 65 39 minecraft:grass_block
+fill 99 64 39 99 65 39 minecraft:dirt
+setblock 99 66 39 minecraft:grass_block
+fill 100 64 39 100 67 39 minecraft:dirt
+setblock 100 68 39 minecraft:grass_block
+fill 101 64 39 101 68 39 minecraft:dirt
+setblock 101 69 39 minecraft:grass_block
+fill 102 64 39 102 69 39 minecraft:dirt
+setblock 102 70 39 minecraft:grass_block
+fill 103 64 39 103 70 39 minecraft:dirt
+setblock 103 71 39 minecraft:grass_block
+fill 104 64 39 104 71 39 minecraft:dirt
+setblock 104 72 39 minecraft:grass_block
+fill 105 64 39 105 72 39 minecraft:dirt
+setblock 105 73 39 minecraft:grass_block
+fill 106 64 39 106 73 39 minecraft:dirt
+setblock 106 74 39 minecraft:grass_block
+fill 107 64 39 107 73 39 minecraft:dirt
+setblock 107 74 39 minecraft:grass_block
+fill 108 64 39 108 74 39 minecraft:dirt
+setblock 108 75 39 minecraft:grass_block
+fill 109 64 39 109 74 39 minecraft:dirt
+setblock 109 75 39 minecraft:grass_block
+fill 110 64 39 110 75 39 minecraft:dirt
+setblock 110 76 39 minecraft:grass_block
+fill 111 64 39 111 75 39 minecraft:dirt
+setblock 111 76 39 minecraft:grass_block
+fill 112 64 39 112 75 39 minecraft:dirt
+setblock 112 76 39 minecraft:grass_block
+fill 113 64 39 113 75 39 minecraft:dirt
+setblock 113 76 39 minecraft:grass_block
+fill 114 64 39 114 75 39 minecraft:dirt
+setblock 114 76 39 minecraft:grass_block
+fill 115 64 39 115 75 39 minecraft:dirt
+setblock 115 76 39 minecraft:grass_block
+fill 116 64 39 116 75 39 minecraft:dirt
+setblock 116 76 39 minecraft:grass_block
+fill 117 64 39 117 74 39 minecraft:dirt
+setblock 117 75 39 minecraft:grass_block
+fill 118 64 39 118 74 39 minecraft:dirt
+setblock 118 75 39 minecraft:grass_block
+fill 119 64 39 119 73 39 minecraft:dirt
+setblock 119 74 39 minecraft:grass_block
+fill 120 64 39 120 73 39 minecraft:dirt
+setblock 120 74 39 minecraft:grass_block
+fill 121 64 39 121 72 39 minecraft:dirt
+setblock 121 73 39 minecraft:grass_block
+fill 122 64 39 122 71 39 minecraft:dirt
+setblock 122 72 39 minecraft:grass_block
+fill 123 64 39 123 70 39 minecraft:dirt
+setblock 123 71 39 minecraft:grass_block
+fill 124 64 39 124 69 39 minecraft:dirt
+setblock 124 70 39 minecraft:grass_block
+fill 125 64 39 125 68 39 minecraft:dirt
+setblock 125 69 39 minecraft:grass_block
+fill 126 64 39 126 67 39 minecraft:dirt
+setblock 126 68 39 minecraft:grass_block
+fill 127 64 39 127 65 39 minecraft:dirt
+setblock 127 66 39 minecraft:grass_block
+setblock 128 64 39 minecraft:dirt
+setblock 128 65 39 minecraft:grass_block
+setblock 129 64 39 minecraft:grass_block
+setblock 96 64 40 minecraft:grass_block
+setblock 97 64 40 minecraft:dirt
+setblock 97 65 40 minecraft:grass_block
+fill 98 64 40 98 65 40 minecraft:dirt
+setblock 98 66 40 minecraft:grass_block
+fill 99 64 40 99 66 40 minecraft:dirt
+setblock 99 67 40 minecraft:grass_block
+fill 100 64 40 100 68 40 minecraft:dirt
+setblock 100 69 40 minecraft:grass_block
+fill 101 64 40 101 69 40 minecraft:dirt
+setblock 101 70 40 minecraft:grass_block
+fill 102 64 40 102 70 40 minecraft:dirt
+setblock 102 71 40 minecraft:grass_block
+fill 103 64 40 103 71 40 minecraft:dirt
+setblock 103 72 40 minecraft:grass_block
+fill 104 64 40 104 72 40 minecraft:dirt
+setblock 104 73 40 minecraft:grass_block
+fill 105 64 40 105 73 40 minecraft:dirt
+setblock 105 74 40 minecraft:grass_block
+fill 106 64 40 106 74 40 minecraft:dirt
+setblock 106 75 40 minecraft:grass_block
+fill 107 64 40 107 75 40 minecraft:dirt
+setblock 107 76 40 minecraft:grass_block
+fill 108 64 40 108 75 40 minecraft:dirt
+setblock 108 76 40 minecraft:grass_block
+fill 109 64 40 109 76 40 minecraft:dirt
+setblock 109 77 40 minecraft:grass_block
+fill 110 64 40 110 76 40 minecraft:dirt
+setblock 110 77 40 minecraft:grass_block
+fill 111 64 40 111 77 40 minecraft:dirt
+setblock 111 78 40 minecraft:grass_block
+fill 112 64 40 112 77 40 minecraft:dirt
+setblock 112 78 40 minecraft:grass_block
+fill 113 64 40 113 77 40 minecraft:dirt
+setblock 113 78 40 minecraft:grass_block
+fill 113 79 40 113 82 40 minecraft:spruce_log
+fill 112 82 39 114 83 41 minecraft:spruce_leaves[persistent=true]
+fill 114 64 40 114 77 40 minecraft:dirt
+setblock 114 78 40 minecraft:grass_block
+fill 115 64 40 115 77 40 minecraft:dirt
+setblock 115 78 40 minecraft:grass_block
+fill 116 64 40 116 76 40 minecraft:dirt
+setblock 116 77 40 minecraft:grass_block
+fill 117 64 40 117 76 40 minecraft:dirt
+setblock 117 77 40 minecraft:grass_block
+fill 118 64 40 118 75 40 minecraft:dirt
+setblock 118 76 40 minecraft:grass_block
+fill 119 64 40 119 75 40 minecraft:dirt
+setblock 119 76 40 minecraft:grass_block
+fill 120 64 40 120 74 40 minecraft:dirt
+setblock 120 75 40 minecraft:grass_block
+fill 121 64 40 121 73 40 minecraft:dirt
+setblock 121 74 40 minecraft:grass_block
+fill 122 64 40 122 72 40 minecraft:dirt
+setblock 122 73 40 minecraft:grass_block
+fill 123 64 40 123 71 40 minecraft:dirt
+setblock 123 72 40 minecraft:grass_block
+fill 124 64 40 124 70 40 minecraft:dirt
+setblock 124 71 40 minecraft:grass_block
+fill 125 64 40 125 69 40 minecraft:dirt
+setblock 125 70 40 minecraft:grass_block
+fill 126 64 40 126 68 40 minecraft:dirt
+setblock 126 69 40 minecraft:grass_block
+fill 127 64 40 127 66 40 minecraft:dirt
+setblock 127 67 40 minecraft:grass_block
+fill 128 64 40 128 65 40 minecraft:dirt
+setblock 128 66 40 minecraft:grass_block
+setblock 129 64 40 minecraft:dirt
+setblock 129 65 40 minecraft:grass_block
+setblock 130 64 40 minecraft:grass_block
+setblock 95 64 41 minecraft:grass_block
+setblock 96 64 41 minecraft:dirt
+setblock 96 65 41 minecraft:grass_block
+fill 97 64 41 97 65 41 minecraft:dirt
+setblock 97 66 41 minecraft:grass_block
+fill 98 64 41 98 66 41 minecraft:dirt
+setblock 98 67 41 minecraft:grass_block
+fill 99 64 41 99 67 41 minecraft:dirt
+setblock 99 68 41 minecraft:grass_block
+fill 100 64 41 100 69 41 minecraft:dirt
+setblock 100 70 41 minecraft:grass_block
+fill 101 64 41 101 70 41 minecraft:dirt
+setblock 101 71 41 minecraft:grass_block
+fill 102 64 41 102 71 41 minecraft:dirt
+setblock 102 72 41 minecraft:grass_block
+fill 103 64 41 103 72 41 minecraft:dirt
+setblock 103 73 41 minecraft:grass_block
+fill 104 64 41 104 73 41 minecraft:dirt
+setblock 104 74 41 minecraft:grass_block
+fill 105 64 41 105 74 41 minecraft:dirt
+setblock 105 75 41 minecraft:grass_block
+fill 106 64 41 106 75 41 minecraft:dirt
+setblock 106 76 41 minecraft:grass_block
+fill 107 64 41 107 76 41 minecraft:dirt
+setblock 107 77 41 minecraft:grass_block
+fill 108 64 41 108 76 41 minecraft:dirt
+setblock 108 77 41 minecraft:grass_block
+fill 109 64 41 109 77 41 minecraft:dirt
+setblock 109 78 41 minecraft:grass_block
+fill 110 64 41 110 77 41 minecraft:dirt
+setblock 110 78 41 minecraft:grass_block
+fill 111 64 41 111 78 41 minecraft:dirt
+setblock 111 79 41 minecraft:grass_block
+fill 112 64 41 112 78 41 minecraft:dirt
+setblock 112 79 41 minecraft:grass_block
+fill 113 64 41 113 78 41 minecraft:dirt
+setblock 113 79 41 minecraft:grass_block
+fill 114 64 41 114 78 41 minecraft:dirt
+setblock 114 79 41 minecraft:grass_block
+fill 115 64 41 115 78 41 minecraft:dirt
+setblock 115 79 41 minecraft:grass_block
+fill 116 64 41 116 77 41 minecraft:dirt
+setblock 116 78 41 minecraft:grass_block
+fill 117 64 41 117 77 41 minecraft:dirt
+setblock 117 78 41 minecraft:grass_block
+fill 118 64 41 118 76 41 minecraft:dirt
+setblock 118 77 41 minecraft:grass_block
+fill 119 64 41 119 76 41 minecraft:dirt
+setblock 119 77 41 minecraft:grass_block
+fill 120 64 41 120 75 41 minecraft:dirt
+setblock 120 76 41 minecraft:grass_block
+fill 121 64 41 121 74 41 minecraft:dirt
+setblock 121 75 41 minecraft:grass_block
+fill 122 64 41 122 73 41 minecraft:dirt
+setblock 122 74 41 minecraft:grass_block
+fill 123 64 41 123 72 41 minecraft:dirt
+setblock 123 73 41 minecraft:grass_block
+fill 124 64 41 124 71 41 minecraft:dirt
+setblock 124 72 41 minecraft:grass_block
+fill 125 64 41 125 70 41 minecraft:dirt
+setblock 125 71 41 minecraft:grass_block
+fill 126 64 41 126 69 41 minecraft:dirt
+setblock 126 70 41 minecraft:grass_block
+fill 127 64 41 127 67 41 minecraft:dirt
+setblock 127 68 41 minecraft:grass_block
+fill 128 64 41 128 66 41 minecraft:dirt
+setblock 128 67 41 minecraft:grass_block
+fill 129 64 41 129 65 41 minecraft:dirt
+setblock 129 66 41 minecraft:grass_block
+setblock 130 64 41 minecraft:dirt
+setblock 130 65 41 minecraft:grass_block
+setblock 131 64 41 minecraft:grass_block
+setblock 95 64 42 minecraft:grass_block
+setblock 96 64 42 minecraft:dirt
+setblock 96 65 42 minecraft:grass_block
+fill 97 64 42 97 65 42 minecraft:dirt
+setblock 97 66 42 minecraft:grass_block
+fill 98 64 42 98 67 42 minecraft:dirt
+setblock 98 68 42 minecraft:grass_block
+fill 99 64 42 99 68 42 minecraft:dirt
+setblock 99 69 42 minecraft:grass_block
+fill 100 64 42 100 69 42 minecraft:dirt
+setblock 100 70 42 minecraft:grass_block
+fill 101 64 42 101 71 42 minecraft:dirt
+setblock 101 72 42 minecraft:grass_block
+fill 102 64 42 102 72 42 minecraft:dirt
+setblock 102 73 42 minecraft:grass_block
+fill 103 64 42 103 73 42 minecraft:dirt
+setblock 103 74 42 minecraft:grass_block
+fill 104 64 42 104 74 42 minecraft:dirt
+setblock 104 75 42 minecraft:grass_block
+fill 105 64 42 105 75 42 minecraft:dirt
+setblock 105 76 42 minecraft:grass_block
+fill 106 64 42 106 76 42 minecraft:dirt
+setblock 106 77 42 minecraft:grass_block
+fill 107 64 42 107 77 42 minecraft:dirt
+setblock 107 78 42 minecraft:grass_block
+fill 108 64 42 108 77 42 minecraft:dirt
+setblock 108 78 42 minecraft:grass_block
+fill 109 64 42 109 78 42 minecraft:dirt
+setblock 109 79 42 minecraft:grass_block
+fill 110 64 42 110 78 42 minecraft:dirt
+setblock 110 79 42 minecraft:grass_block
+fill 111 64 42 111 79 42 minecraft:dirt
+setblock 111 80 42 minecraft:grass_block
+fill 112 64 42 112 79 42 minecraft:dirt
+setblock 112 80 42 minecraft:grass_block
+fill 113 64 42 113 79 42 minecraft:dirt
+setblock 113 80 42 minecraft:grass_block
+fill 114 64 42 114 79 42 minecraft:dirt
+setblock 114 80 42 minecraft:grass_block
+fill 115 64 42 115 79 42 minecraft:dirt
+setblock 115 80 42 minecraft:grass_block
+fill 116 64 42 116 78 42 minecraft:dirt
+setblock 116 79 42 minecraft:grass_block
+fill 117 64 42 117 78 42 minecraft:dirt
+setblock 117 79 42 minecraft:grass_block
+fill 118 64 42 118 77 42 minecraft:dirt
+setblock 118 78 42 minecraft:grass_block
+fill 119 64 42 119 77 42 minecraft:dirt
+setblock 119 78 42 minecraft:grass_block
+fill 120 64 42 120 76 42 minecraft:dirt
+setblock 120 77 42 minecraft:grass_block
+fill 121 64 42 121 75 42 minecraft:dirt
+setblock 121 76 42 minecraft:grass_block
+fill 122 64 42 122 74 42 minecraft:dirt
+setblock 122 75 42 minecraft:grass_block
+fill 123 64 42 123 73 42 minecraft:dirt
+setblock 123 74 42 minecraft:grass_block
+fill 124 64 42 124 72 42 minecraft:dirt
+setblock 124 73 42 minecraft:grass_block
+fill 125 64 42 125 71 42 minecraft:dirt
+setblock 125 72 42 minecraft:grass_block
+fill 126 64 42 126 69 42 minecraft:dirt
+setblock 126 70 42 minecraft:grass_block
+fill 127 64 42 127 68 42 minecraft:dirt
+setblock 127 69 42 minecraft:grass_block
+fill 128 64 42 128 67 42 minecraft:dirt
+setblock 128 68 42 minecraft:grass_block
+fill 129 64 42 129 65 42 minecraft:dirt
+setblock 129 66 42 minecraft:grass_block
+setblock 130 64 42 minecraft:dirt
+setblock 130 65 42 minecraft:grass_block
+setblock 131 64 42 minecraft:grass_block
+setblock 95 64 43 minecraft:grass_block
+setblock 96 64 43 minecraft:dirt
+setblock 96 65 43 minecraft:grass_block
+fill 97 64 43 97 66 43 minecraft:dirt
+setblock 97 67 43 minecraft:grass_block
+fill 97 68 43 97 71 43 minecraft:spruce_log
+fill 96 71 42 98 72 44 minecraft:spruce_leaves[persistent=true]
+fill 98 64 43 98 67 43 minecraft:dirt
+setblock 98 68 43 minecraft:grass_block
+fill 99 64 43 99 68 43 minecraft:dirt
+setblock 99 69 43 minecraft:grass_block
+fill 100 64 43 100 70 43 minecraft:dirt
+setblock 100 71 43 minecraft:grass_block
+fill 101 64 43 101 71 43 minecraft:dirt
+setblock 101 72 43 minecraft:grass_block
+fill 102 64 43 102 72 43 minecraft:dirt
+setblock 102 73 43 minecraft:grass_block
+fill 103 64 43 103 73 43 minecraft:dirt
+setblock 103 74 43 minecraft:grass_block
+fill 104 64 43 104 74 43 minecraft:dirt
+setblock 104 75 43 minecraft:grass_block
+fill 105 64 43 105 75 43 minecraft:dirt
+setblock 105 76 43 minecraft:grass_block
+fill 106 64 43 106 76 43 minecraft:dirt
+setblock 106 77 43 minecraft:grass_block
+fill 107 64 43 107 77 43 minecraft:dirt
+setblock 107 78 43 minecraft:grass_block
+fill 108 64 43 108 78 43 minecraft:dirt
+setblock 108 79 43 minecraft:grass_block
+fill 109 64 43 109 78 43 minecraft:dirt
+setblock 109 79 43 minecraft:grass_block
+fill 110 64 43 110 79 43 minecraft:dirt
+setblock 110 80 43 minecraft:grass_block
+fill 111 64 43 111 79 43 minecraft:dirt
+setblock 111 80 43 minecraft:grass_block
+fill 112 64 43 112 79 43 minecraft:dirt
+setblock 112 80 43 minecraft:grass_block
+fill 113 64 43 113 79 43 minecraft:dirt
+setblock 113 80 43 minecraft:grass_block
+fill 114 64 43 114 79 43 minecraft:dirt
+setblock 114 80 43 minecraft:grass_block
+fill 115 64 43 115 79 43 minecraft:dirt
+setblock 115 80 43 minecraft:grass_block
+fill 116 64 43 116 79 43 minecraft:dirt
+setblock 116 80 43 minecraft:grass_block
+fill 117 64 43 117 78 43 minecraft:dirt
+setblock 117 79 43 minecraft:grass_block
+fill 118 64 43 118 78 43 minecraft:dirt
+setblock 118 79 43 minecraft:grass_block
+fill 119 64 43 119 77 43 minecraft:dirt
+setblock 119 78 43 minecraft:grass_block
+fill 120 64 43 120 76 43 minecraft:dirt
+setblock 120 77 43 minecraft:grass_block
+fill 121 64 43 121 75 43 minecraft:dirt
+setblock 121 76 43 minecraft:grass_block
+fill 122 64 43 122 74 43 minecraft:dirt
+setblock 122 75 43 minecraft:grass_block
+fill 123 64 43 123 73 43 minecraft:dirt
+setblock 123 74 43 minecraft:grass_block
+fill 124 64 43 124 72 43 minecraft:dirt
+setblock 124 73 43 minecraft:grass_block
+fill 125 64 43 125 71 43 minecraft:dirt
+setblock 125 72 43 minecraft:grass_block
+fill 126 64 43 126 70 43 minecraft:dirt
+setblock 126 71 43 minecraft:grass_block
+fill 127 64 43 127 68 43 minecraft:dirt
+setblock 127 69 43 minecraft:grass_block
+fill 128 64 43 128 67 43 minecraft:dirt
+setblock 128 68 43 minecraft:grass_block
+fill 129 64 43 129 66 43 minecraft:dirt
+setblock 129 67 43 minecraft:grass_block
+setblock 130 64 43 minecraft:dirt
+setblock 130 65 43 minecraft:grass_block
+setblock 131 64 43 minecraft:grass_block
+setblock 95 64 44 minecraft:grass_block
+setblock 96 64 44 minecraft:dirt
+setblock 96 65 44 minecraft:grass_block
+fill 97 64 44 97 66 44 minecraft:dirt
+setblock 97 67 44 minecraft:grass_block
+fill 98 64 44 98 67 44 minecraft:dirt
+setblock 98 68 44 minecraft:grass_block
+fill 99 64 44 99 69 44 minecraft:dirt
+setblock 99 70 44 minecraft:grass_block
+fill 100 64 44 100 70 44 minecraft:dirt
+setblock 100 71 44 minecraft:grass_block
+fill 101 64 44 101 71 44 minecraft:dirt
+setblock 101 72 44 minecraft:grass_block
+fill 102 64 44 102 72 44 minecraft:dirt
+setblock 102 73 44 minecraft:grass_block
+fill 103 64 44 103 74 44 minecraft:dirt
+setblock 103 75 44 minecraft:grass_block
+fill 104 64 44 104 75 44 minecraft:dirt
+setblock 104 76 44 minecraft:grass_block
+fill 105 64 44 105 76 44 minecraft:dirt
+setblock 105 77 44 minecraft:grass_block
+fill 106 64 44 106 76 44 minecraft:dirt
+setblock 106 77 44 minecraft:grass_block
+fill 107 64 44 107 77 44 minecraft:dirt
+setblock 107 78 44 minecraft:grass_block
+fill 108 64 44 108 78 44 minecraft:dirt
+setblock 108 79 44 minecraft:grass_block
+fill 109 64 44 109 79 44 minecraft:dirt
+setblock 109 80 44 minecraft:grass_block
+fill 110 64 44 110 79 44 minecraft:dirt
+setblock 110 80 44 minecraft:grass_block
+fill 111 64 44 111 79 44 minecraft:dirt
+setblock 111 80 44 minecraft:grass_block
+fill 112 64 44 112 79 44 minecraft:dirt
+setblock 112 80 44 minecraft:grass_block
+fill 113 64 44 113 80 44 minecraft:dirt
+setblock 113 81 44 minecraft:grass_block
+fill 114 64 44 114 79 44 minecraft:dirt
+setblock 114 80 44 minecraft:grass_block
+fill 115 64 44 115 79 44 minecraft:dirt
+setblock 115 80 44 minecraft:grass_block
+fill 116 64 44 116 79 44 minecraft:dirt
+setblock 116 80 44 minecraft:grass_block
+fill 117 64 44 117 79 44 minecraft:dirt
+setblock 117 80 44 minecraft:grass_block
+fill 118 64 44 118 78 44 minecraft:dirt
+setblock 118 79 44 minecraft:grass_block
+fill 119 64 44 119 77 44 minecraft:dirt
+setblock 119 78 44 minecraft:grass_block
+fill 120 64 44 120 76 44 minecraft:dirt
+setblock 120 77 44 minecraft:grass_block
+fill 121 64 44 121 76 44 minecraft:dirt
+setblock 121 77 44 minecraft:grass_block
+fill 122 64 44 122 75 44 minecraft:dirt
+setblock 122 76 44 minecraft:grass_block
+fill 123 64 44 123 74 44 minecraft:dirt
+setblock 123 75 44 minecraft:grass_block
+fill 124 64 44 124 72 44 minecraft:dirt
+setblock 124 73 44 minecraft:grass_block
+fill 125 64 44 125 71 44 minecraft:dirt
+setblock 125 72 44 minecraft:grass_block
+fill 126 64 44 126 70 44 minecraft:dirt
+setblock 126 71 44 minecraft:grass_block
+fill 127 64 44 127 69 44 minecraft:dirt
+setblock 127 70 44 minecraft:grass_block
+fill 128 64 44 128 67 44 minecraft:dirt
+setblock 128 68 44 minecraft:grass_block
+fill 129 64 44 129 66 44 minecraft:dirt
+setblock 129 67 44 minecraft:grass_block
+setblock 130 64 44 minecraft:dirt
+setblock 130 65 44 minecraft:grass_block
+setblock 131 64 44 minecraft:grass_block
+setblock 95 64 45 minecraft:grass_block
+setblock 96 64 45 minecraft:dirt
+setblock 96 65 45 minecraft:grass_block
+fill 97 64 45 97 66 45 minecraft:dirt
+setblock 97 67 45 minecraft:grass_block
+fill 98 64 45 98 67 45 minecraft:dirt
+setblock 98 68 45 minecraft:grass_block
+fill 99 64 45 99 68 45 minecraft:dirt
+setblock 99 69 45 minecraft:grass_block
+fill 100 64 45 100 70 45 minecraft:dirt
+setblock 100 71 45 minecraft:grass_block
+fill 101 64 45 101 71 45 minecraft:dirt
+setblock 101 72 45 minecraft:grass_block
+fill 102 64 45 102 72 45 minecraft:dirt
+setblock 102 73 45 minecraft:grass_block
+fill 103 64 45 103 73 45 minecraft:dirt
+setblock 103 74 45 minecraft:grass_block
+fill 104 64 45 104 74 45 minecraft:dirt
+setblock 104 75 45 minecraft:grass_block
+fill 105 64 45 105 75 45 minecraft:dirt
+setblock 105 76 45 minecraft:grass_block
+fill 106 64 45 106 76 45 minecraft:dirt
+setblock 106 77 45 minecraft:grass_block
+fill 107 64 45 107 77 45 minecraft:dirt
+setblock 107 78 45 minecraft:grass_block
+fill 108 64 45 108 78 45 minecraft:dirt
+setblock 108 79 45 minecraft:grass_block
+fill 109 64 45 109 78 45 minecraft:dirt
+setblock 109 79 45 minecraft:grass_block
+fill 110 64 45 110 79 45 minecraft:dirt
+setblock 110 80 45 minecraft:grass_block
+fill 111 64 45 111 79 45 minecraft:dirt
+setblock 111 80 45 minecraft:grass_block
+fill 112 64 45 112 79 45 minecraft:dirt
+setblock 112 80 45 minecraft:grass_block
+fill 113 64 45 113 79 45 minecraft:dirt
+setblock 113 80 45 minecraft:grass_block
+fill 114 64 45 114 79 45 minecraft:dirt
+setblock 114 80 45 minecraft:grass_block
+fill 115 64 45 115 79 45 minecraft:dirt
+setblock 115 80 45 minecraft:grass_block
+fill 116 64 45 116 79 45 minecraft:dirt
+setblock 116 80 45 minecraft:grass_block
+fill 116 81 45 116 84 45 minecraft:spruce_log
+fill 115 84 44 117 85 46 minecraft:spruce_leaves[persistent=true]
+fill 117 64 45 117 78 45 minecraft:dirt
+setblock 117 79 45 minecraft:grass_block
+fill 118 64 45 118 78 45 minecraft:dirt
+setblock 118 79 45 minecraft:grass_block
+fill 119 64 45 119 77 45 minecraft:dirt
+setblock 119 78 45 minecraft:grass_block
+fill 120 64 45 120 76 45 minecraft:dirt
+setblock 120 77 45 minecraft:grass_block
+fill 121 64 45 121 75 45 minecraft:dirt
+setblock 121 76 45 minecraft:grass_block
+fill 122 64 45 122 74 45 minecraft:dirt
+setblock 122 75 45 minecraft:grass_block
+fill 123 64 45 123 73 45 minecraft:dirt
+setblock 123 74 45 minecraft:grass_block
+fill 124 64 45 124 72 45 minecraft:dirt
+setblock 124 73 45 minecraft:grass_block
+fill 125 64 45 125 71 45 minecraft:dirt
+setblock 125 72 45 minecraft:grass_block
+fill 126 64 45 126 70 45 minecraft:dirt
+setblock 126 71 45 minecraft:grass_block
+fill 127 64 45 127 68 45 minecraft:dirt
+setblock 127 69 45 minecraft:grass_block
+fill 128 64 45 128 67 45 minecraft:dirt
+setblock 128 68 45 minecraft:grass_block
+fill 129 64 45 129 66 45 minecraft:dirt
+setblock 129 67 45 minecraft:grass_block
+setblock 130 64 45 minecraft:dirt
+setblock 130 65 45 minecraft:grass_block
+setblock 131 64 45 minecraft:grass_block
+setblock 95 64 46 minecraft:grass_block
+setblock 96 64 46 minecraft:dirt
+setblock 96 65 46 minecraft:grass_block
+fill 97 64 46 97 65 46 minecraft:dirt
+setblock 97 66 46 minecraft:grass_block
+fill 98 64 46 98 67 46 minecraft:dirt
+setblock 98 68 46 minecraft:grass_block
+fill 99 64 46 99 68 46 minecraft:dirt
+setblock 99 69 46 minecraft:grass_block
+fill 100 64 46 100 69 46 minecraft:dirt
+setblock 100 70 46 minecraft:grass_block
+fill 101 64 46 101 71 46 minecraft:dirt
+setblock 101 72 46 minecraft:grass_block
+fill 102 64 46 102 72 46 minecraft:dirt
+setblock 102 73 46 minecraft:grass_block
+fill 103 64 46 103 73 46 minecraft:dirt
+setblock 103 74 46 minecraft:grass_block
+fill 104 64 46 104 74 46 minecraft:dirt
+setblock 104 75 46 minecraft:grass_block
+fill 105 64 46 105 75 46 minecraft:dirt
+setblock 105 76 46 minecraft:grass_block
+fill 106 64 46 106 76 46 minecraft:dirt
+setblock 106 77 46 minecraft:grass_block
+fill 107 64 46 107 77 46 minecraft:dirt
+setblock 107 78 46 minecraft:grass_block
+fill 108 64 46 108 77 46 minecraft:dirt
+setblock 108 78 46 minecraft:grass_block
+fill 109 64 46 109 78 46 minecraft:dirt
+setblock 109 79 46 minecraft:grass_block
+fill 110 64 46 110 78 46 minecraft:dirt
+setblock 110 79 46 minecraft:grass_block
+fill 111 64 46 111 79 46 minecraft:dirt
+setblock 111 80 46 minecraft:grass_block
+fill 112 64 46 112 79 46 minecraft:dirt
+setblock 112 80 46 minecraft:grass_block
+fill 113 64 46 113 79 46 minecraft:dirt
+setblock 113 80 46 minecraft:grass_block
+fill 114 64 46 114 79 46 minecraft:dirt
+setblock 114 80 46 minecraft:grass_block
+fill 115 64 46 115 79 46 minecraft:dirt
+setblock 115 80 46 minecraft:grass_block
+fill 116 64 46 116 78 46 minecraft:dirt
+setblock 116 79 46 minecraft:grass_block
+fill 117 64 46 117 78 46 minecraft:dirt
+setblock 117 79 46 minecraft:grass_block
+fill 118 64 46 118 77 46 minecraft:dirt
+setblock 118 78 46 minecraft:grass_block
+fill 119 64 46 119 77 46 minecraft:dirt
+setblock 119 78 46 minecraft:grass_block
+fill 120 64 46 120 76 46 minecraft:dirt
+setblock 120 77 46 minecraft:grass_block
+fill 121 64 46 121 75 46 minecraft:dirt
+setblock 121 76 46 minecraft:grass_block
+fill 122 64 46 122 74 46 minecraft:dirt
+setblock 122 75 46 minecraft:grass_block
+fill 123 64 46 123 73 46 minecraft:dirt
+setblock 123 74 46 minecraft:grass_block
+fill 124 64 46 124 72 46 minecraft:dirt
+setblock 124 73 46 minecraft:grass_block
+fill 125 64 46 125 71 46 minecraft:dirt
+setblock 125 72 46 minecraft:grass_block
+fill 126 64 46 126 69 46 minecraft:dirt
+setblock 126 70 46 minecraft:grass_block
+fill 127 64 46 127 68 46 minecraft:dirt
+setblock 127 69 46 minecraft:grass_block
+fill 128 64 46 128 67 46 minecraft:dirt
+setblock 128 68 46 minecraft:grass_block
+fill 129 64 46 129 65 46 minecraft:dirt
+setblock 129 66 46 minecraft:grass_block
+setblock 130 64 46 minecraft:dirt
+setblock 130 65 46 minecraft:grass_block
+setblock 131 64 46 minecraft:grass_block
+setblock 95 64 47 minecraft:grass_block
+setblock 96 64 47 minecraft:dirt
+setblock 96 65 47 minecraft:grass_block
+fill 97 64 47 97 65 47 minecraft:dirt
+setblock 97 66 47 minecraft:grass_block
+fill 98 64 47 98 66 47 minecraft:dirt
+setblock 98 67 47 minecraft:grass_block
+fill 99 64 47 99 67 47 minecraft:dirt
+setblock 99 68 47 minecraft:grass_block
+fill 100 64 47 100 69 47 minecraft:dirt
+setblock 100 70 47 minecraft:grass_block
+fill 101 64 47 101 70 47 minecraft:dirt
+setblock 101 71 47 minecraft:grass_block
+fill 102 64 47 102 71 47 minecraft:dirt
+setblock 102 72 47 minecraft:grass_block
+fill 103 64 47 103 72 47 minecraft:dirt
+setblock 103 73 47 minecraft:grass_block
+fill 104 64 47 104 73 47 minecraft:dirt
+setblock 104 74 47 minecraft:grass_block
+fill 105 64 47 105 74 47 minecraft:dirt
+setblock 105 75 47 minecraft:grass_block
+fill 106 64 47 106 75 47 minecraft:dirt
+setblock 106 76 47 minecraft:grass_block
+fill 107 64 47 107 76 47 minecraft:dirt
+setblock 107 77 47 minecraft:grass_block
+fill 108 64 47 108 76 47 minecraft:dirt
+setblock 108 77 47 minecraft:grass_block
+fill 109 64 47 109 77 47 minecraft:dirt
+setblock 109 78 47 minecraft:grass_block
+fill 110 64 47 110 77 47 minecraft:dirt
+setblock 110 78 47 minecraft:grass_block
+fill 111 64 47 111 78 47 minecraft:dirt
+setblock 111 79 47 minecraft:grass_block
+fill 112 64 47 112 78 47 minecraft:dirt
+setblock 112 79 47 minecraft:grass_block
+fill 113 64 47 113 78 47 minecraft:dirt
+setblock 113 79 47 minecraft:grass_block
+fill 114 64 47 114 78 47 minecraft:dirt
+setblock 114 79 47 minecraft:grass_block
+fill 115 64 47 115 78 47 minecraft:dirt
+setblock 115 79 47 minecraft:grass_block
+fill 116 64 47 116 77 47 minecraft:dirt
+setblock 116 78 47 minecraft:grass_block
+fill 117 64 47 117 77 47 minecraft:dirt
+setblock 117 78 47 minecraft:grass_block
+fill 118 64 47 118 76 47 minecraft:dirt
+setblock 118 77 47 minecraft:grass_block
+fill 119 64 47 119 76 47 minecraft:dirt
+setblock 119 77 47 minecraft:grass_block
+fill 120 64 47 120 75 47 minecraft:dirt
+setblock 120 76 47 minecraft:grass_block
+fill 121 64 47 121 74 47 minecraft:dirt
+setblock 121 75 47 minecraft:grass_block
+fill 122 64 47 122 73 47 minecraft:dirt
+setblock 122 74 47 minecraft:grass_block
+fill 123 64 47 123 72 47 minecraft:dirt
+setblock 123 73 47 minecraft:grass_block
+fill 124 64 47 124 71 47 minecraft:dirt
+setblock 124 72 47 minecraft:grass_block
+fill 125 64 47 125 70 47 minecraft:dirt
+setblock 125 71 47 minecraft:grass_block
+fill 126 64 47 126 69 47 minecraft:dirt
+setblock 126 70 47 minecraft:grass_block
+fill 127 64 47 127 67 47 minecraft:dirt
+setblock 127 68 47 minecraft:grass_block
+fill 128 64 47 128 66 47 minecraft:dirt
+setblock 128 67 47 minecraft:grass_block
+fill 129 64 47 129 65 47 minecraft:dirt
+setblock 129 66 47 minecraft:grass_block
+setblock 130 64 47 minecraft:dirt
+setblock 130 65 47 minecraft:grass_block
+setblock 131 64 47 minecraft:grass_block
+setblock 96 64 48 minecraft:grass_block
+setblock 97 64 48 minecraft:dirt
+setblock 97 65 48 minecraft:grass_block
+fill 98 64 48 98 65 48 minecraft:dirt
+setblock 98 66 48 minecraft:grass_block
+fill 99 64 48 99 66 48 minecraft:dirt
+setblock 99 67 48 minecraft:grass_block
+fill 100 64 48 100 68 48 minecraft:dirt
+setblock 100 69 48 minecraft:grass_block
+fill 100 70 48 100 73 48 minecraft:spruce_log
+fill 99 73 47 101 74 49 minecraft:spruce_leaves[persistent=true]
+fill 101 64 48 101 69 48 minecraft:dirt
+setblock 101 70 48 minecraft:grass_block
+fill 102 64 48 102 70 48 minecraft:dirt
+setblock 102 71 48 minecraft:grass_block
+fill 103 64 48 103 71 48 minecraft:dirt
+setblock 103 72 48 minecraft:grass_block
+fill 104 64 48 104 72 48 minecraft:dirt
+setblock 104 73 48 minecraft:grass_block
+fill 105 64 48 105 73 48 minecraft:dirt
+setblock 105 74 48 minecraft:grass_block
+fill 106 64 48 106 74 48 minecraft:dirt
+setblock 106 75 48 minecraft:grass_block
+fill 107 64 48 107 75 48 minecraft:dirt
+setblock 107 76 48 minecraft:grass_block
+fill 108 64 48 108 75 48 minecraft:dirt
+setblock 108 76 48 minecraft:grass_block
+fill 109 64 48 109 76 48 minecraft:dirt
+setblock 109 77 48 minecraft:grass_block
+fill 110 64 48 110 76 48 minecraft:dirt
+setblock 110 77 48 minecraft:grass_block
+fill 111 64 48 111 77 48 minecraft:dirt
+setblock 111 78 48 minecraft:grass_block
+fill 112 64 48 112 77 48 minecraft:dirt
+setblock 112 78 48 minecraft:grass_block
+fill 113 64 48 113 77 48 minecraft:dirt
+setblock 113 78 48 minecraft:grass_block
+fill 114 64 48 114 77 48 minecraft:dirt
+setblock 114 78 48 minecraft:grass_block
+fill 115 64 48 115 77 48 minecraft:dirt
+setblock 115 78 48 minecraft:grass_block
+fill 116 64 48 116 76 48 minecraft:dirt
+setblock 116 77 48 minecraft:grass_block
+fill 117 64 48 117 76 48 minecraft:dirt
+setblock 117 77 48 minecraft:grass_block
+fill 118 64 48 118 75 48 minecraft:dirt
+setblock 118 76 48 minecraft:grass_block
+fill 119 64 48 119 75 48 minecraft:dirt
+setblock 119 76 48 minecraft:grass_block
+fill 120 64 48 120 74 48 minecraft:dirt
+setblock 120 75 48 minecraft:grass_block
+fill 121 64 48 121 73 48 minecraft:dirt
+setblock 121 74 48 minecraft:grass_block
+fill 122 64 48 122 72 48 minecraft:dirt
+setblock 122 73 48 minecraft:grass_block
+fill 123 64 48 123 71 48 minecraft:dirt
+setblock 123 72 48 minecraft:grass_block
+fill 124 64 48 124 70 48 minecraft:dirt
+setblock 124 71 48 minecraft:grass_block
+fill 125 64 48 125 69 48 minecraft:dirt
+setblock 125 70 48 minecraft:grass_block
+fill 126 64 48 126 68 48 minecraft:dirt
+setblock 126 69 48 minecraft:grass_block
+fill 127 64 48 127 66 48 minecraft:dirt
+setblock 127 67 48 minecraft:grass_block
+fill 128 64 48 128 65 48 minecraft:dirt
+setblock 128 66 48 minecraft:grass_block
+setblock 129 64 48 minecraft:dirt
+setblock 129 65 48 minecraft:grass_block
+setblock 130 64 48 minecraft:grass_block
+setblock 97 64 49 minecraft:grass_block
+setblock 98 64 49 minecraft:dirt
+setblock 98 65 49 minecraft:grass_block
+fill 99 64 49 99 65 49 minecraft:dirt
+setblock 99 66 49 minecraft:grass_block
+fill 100 64 49 100 67 49 minecraft:dirt
+setblock 100 68 49 minecraft:grass_block
+fill 101 64 49 101 68 49 minecraft:dirt
+setblock 101 69 49 minecraft:grass_block
+fill 102 64 49 102 69 49 minecraft:dirt
+setblock 102 70 49 minecraft:grass_block
+fill 103 64 49 103 70 49 minecraft:dirt
+setblock 103 71 49 minecraft:grass_block
+fill 104 64 49 104 71 49 minecraft:dirt
+setblock 104 72 49 minecraft:grass_block
+fill 105 64 49 105 72 49 minecraft:dirt
+setblock 105 73 49 minecraft:grass_block
+fill 106 64 49 106 73 49 minecraft:dirt
+setblock 106 74 49 minecraft:grass_block
+fill 107 64 49 107 73 49 minecraft:dirt
+setblock 107 74 49 minecraft:grass_block
+fill 108 64 49 108 74 49 minecraft:dirt
+setblock 108 75 49 minecraft:grass_block
+fill 109 64 49 109 74 49 minecraft:dirt
+setblock 109 75 49 minecraft:grass_block
+fill 110 64 49 110 75 49 minecraft:dirt
+setblock 110 76 49 minecraft:grass_block
+fill 111 64 49 111 75 49 minecraft:dirt
+setblock 111 76 49 minecraft:grass_block
+fill 112 64 49 112 75 49 minecraft:dirt
+setblock 112 76 49 minecraft:grass_block
+fill 113 64 49 113 75 49 minecraft:dirt
+setblock 113 76 49 minecraft:grass_block
+fill 114 64 49 114 75 49 minecraft:dirt
+setblock 114 76 49 minecraft:grass_block
+fill 115 64 49 115 75 49 minecraft:dirt
+setblock 115 76 49 minecraft:grass_block
+fill 116 64 49 116 75 49 minecraft:dirt
+setblock 116 76 49 minecraft:grass_block
+fill 117 64 49 117 74 49 minecraft:dirt
+setblock 117 75 49 minecraft:grass_block
+fill 118 64 49 118 74 49 minecraft:dirt
+setblock 118 75 49 minecraft:grass_block
+fill 119 64 49 119 73 49 minecraft:dirt
+setblock 119 74 49 minecraft:grass_block
+fill 120 64 49 120 73 49 minecraft:dirt
+setblock 120 74 49 minecraft:grass_block
+fill 121 64 49 121 72 49 minecraft:dirt
+setblock 121 73 49 minecraft:grass_block
+fill 122 64 49 122 71 49 minecraft:dirt
+setblock 122 72 49 minecraft:grass_block
+fill 123 64 49 123 70 49 minecraft:dirt
+setblock 123 71 49 minecraft:grass_block
+fill 124 64 49 124 69 49 minecraft:dirt
+setblock 124 70 49 minecraft:grass_block
+fill 125 64 49 125 68 49 minecraft:dirt
+setblock 125 69 49 minecraft:grass_block
+fill 126 64 49 126 67 49 minecraft:dirt
+setblock 126 68 49 minecraft:grass_block
+fill 127 64 49 127 65 49 minecraft:dirt
+setblock 127 66 49 minecraft:grass_block
+setblock 128 64 49 minecraft:dirt
+setblock 128 65 49 minecraft:grass_block
+setblock 129 64 49 minecraft:grass_block
+setblock 98 64 50 minecraft:grass_block
+setblock 99 64 50 minecraft:dirt
+setblock 99 65 50 minecraft:grass_block
+fill 100 64 50 100 65 50 minecraft:dirt
+setblock 100 66 50 minecraft:grass_block
+fill 101 64 50 101 66 50 minecraft:dirt
+setblock 101 67 50 minecraft:grass_block
+fill 102 64 50 102 67 50 minecraft:dirt
+setblock 102 68 50 minecraft:grass_block
+fill 103 64 50 103 68 50 minecraft:dirt
+setblock 103 69 50 minecraft:grass_block
+fill 104 64 50 104 69 50 minecraft:dirt
+setblock 104 70 50 minecraft:grass_block
+fill 105 64 50 105 70 50 minecraft:dirt
+setblock 105 71 50 minecraft:grass_block
+fill 106 64 50 106 71 50 minecraft:dirt
+setblock 106 72 50 minecraft:grass_block
+fill 107 64 50 107 72 50 minecraft:dirt
+setblock 107 73 50 minecraft:grass_block
+fill 108 64 50 108 72 50 minecraft:dirt
+setblock 108 73 50 minecraft:grass_block
+fill 109 64 50 109 73 50 minecraft:dirt
+setblock 109 74 50 minecraft:grass_block
+fill 110 64 50 110 73 50 minecraft:dirt
+setblock 110 74 50 minecraft:grass_block
+fill 111 64 50 111 73 50 minecraft:dirt
+setblock 111 74 50 minecraft:grass_block
+fill 112 64 50 112 73 50 minecraft:dirt
+setblock 112 74 50 minecraft:grass_block
+fill 113 64 50 113 74 50 minecraft:dirt
+setblock 113 75 50 minecraft:grass_block
+fill 114 64 50 114 73 50 minecraft:dirt
+setblock 114 74 50 minecraft:grass_block
+fill 115 64 50 115 73 50 minecraft:dirt
+setblock 115 74 50 minecraft:grass_block
+fill 116 64 50 116 73 50 minecraft:dirt
+setblock 116 74 50 minecraft:grass_block
+fill 117 64 50 117 73 50 minecraft:dirt
+setblock 117 74 50 minecraft:grass_block
+fill 118 64 50 118 72 50 minecraft:dirt
+setblock 118 73 50 minecraft:grass_block
+fill 119 64 50 119 72 50 minecraft:dirt
+setblock 119 73 50 minecraft:grass_block
+fill 119 74 50 119 77 50 minecraft:spruce_log
+fill 118 77 49 120 78 51 minecraft:spruce_leaves[persistent=true]
+fill 120 64 50 120 71 50 minecraft:dirt
+setblock 120 72 50 minecraft:grass_block
+fill 121 64 50 121 70 50 minecraft:dirt
+setblock 121 71 50 minecraft:grass_block
+fill 122 64 50 122 69 50 minecraft:dirt
+setblock 122 70 50 minecraft:grass_block
+fill 123 64 50 123 68 50 minecraft:dirt
+setblock 123 69 50 minecraft:grass_block
+fill 124 64 50 124 67 50 minecraft:dirt
+setblock 124 68 50 minecraft:grass_block
+fill 125 64 50 125 66 50 minecraft:dirt
+setblock 125 67 50 minecraft:grass_block
+fill 126 64 50 126 65 50 minecraft:dirt
+setblock 126 66 50 minecraft:grass_block
+setblock 127 64 50 minecraft:dirt
+setblock 127 65 50 minecraft:grass_block
+setblock 128 64 50 minecraft:grass_block
+setblock 99 64 51 minecraft:grass_block
+setblock 100 64 51 minecraft:dirt
+setblock 100 65 51 minecraft:grass_block
+fill 101 64 51 101 65 51 minecraft:dirt
+setblock 101 66 51 minecraft:grass_block
+fill 102 64 51 102 66 51 minecraft:dirt
+setblock 102 67 51 minecraft:grass_block
+fill 103 64 51 103 67 51 minecraft:dirt
+setblock 103 68 51 minecraft:grass_block
+fill 104 64 51 104 68 51 minecraft:dirt
+setblock 104 69 51 minecraft:grass_block
+fill 105 64 51 105 68 51 minecraft:dirt
+setblock 105 69 51 minecraft:grass_block
+fill 106 64 51 106 69 51 minecraft:dirt
+setblock 106 70 51 minecraft:grass_block
+fill 107 64 51 107 70 51 minecraft:dirt
+setblock 107 71 51 minecraft:grass_block
+fill 108 64 51 108 70 51 minecraft:dirt
+setblock 108 71 51 minecraft:grass_block
+fill 109 64 51 109 71 51 minecraft:dirt
+setblock 109 72 51 minecraft:grass_block
+fill 110 64 51 110 71 51 minecraft:dirt
+setblock 110 72 51 minecraft:grass_block
+fill 111 64 51 111 71 51 minecraft:dirt
+setblock 111 72 51 minecraft:grass_block
+fill 112 64 51 112 72 51 minecraft:dirt
+setblock 112 73 51 minecraft:grass_block
+fill 113 64 51 113 72 51 minecraft:dirt
+setblock 113 73 51 minecraft:grass_block
+fill 114 64 51 114 72 51 minecraft:dirt
+setblock 114 73 51 minecraft:grass_block
+fill 115 64 51 115 71 51 minecraft:dirt
+setblock 115 72 51 minecraft:grass_block
+fill 116 64 51 116 71 51 minecraft:dirt
+setblock 116 72 51 minecraft:grass_block
+fill 117 64 51 117 71 51 minecraft:dirt
+setblock 117 72 51 minecraft:grass_block
+fill 118 64 51 118 70 51 minecraft:dirt
+setblock 118 71 51 minecraft:grass_block
+fill 119 64 51 119 70 51 minecraft:dirt
+setblock 119 71 51 minecraft:grass_block
+fill 120 64 51 120 69 51 minecraft:dirt
+setblock 120 70 51 minecraft:grass_block
+fill 121 64 51 121 68 51 minecraft:dirt
+setblock 121 69 51 minecraft:grass_block
+fill 122 64 51 122 68 51 minecraft:dirt
+setblock 122 69 51 minecraft:grass_block
+fill 123 64 51 123 67 51 minecraft:dirt
+setblock 123 68 51 minecraft:grass_block
+fill 124 64 51 124 66 51 minecraft:dirt
+setblock 124 67 51 minecraft:grass_block
+fill 125 64 51 125 65 51 minecraft:dirt
+setblock 125 66 51 minecraft:grass_block
+setblock 126 64 51 minecraft:dirt
+setblock 126 65 51 minecraft:grass_block
+setblock 127 64 51 minecraft:grass_block
+setblock 100 64 52 minecraft:grass_block
+setblock 101 64 52 minecraft:grass_block
+setblock 102 64 52 minecraft:dirt
+setblock 102 65 52 minecraft:grass_block
+fill 103 64 52 103 65 52 minecraft:dirt
+setblock 103 66 52 minecraft:grass_block
+fill 104 64 52 104 66 52 minecraft:dirt
+setblock 104 67 52 minecraft:grass_block
+fill 105 64 52 105 66 52 minecraft:dirt
+setblock 105 67 52 minecraft:grass_block
+fill 106 64 52 106 67 52 minecraft:dirt
+setblock 106 68 52 minecraft:grass_block
+fill 107 64 52 107 68 52 minecraft:dirt
+setblock 107 69 52 minecraft:grass_block
+fill 108 64 52 108 68 52 minecraft:dirt
+setblock 108 69 52 minecraft:grass_block
+fill 109 64 52 109 69 52 minecraft:dirt
+setblock 109 70 52 minecraft:grass_block
+fill 110 64 52 110 69 52 minecraft:dirt
+setblock 110 70 52 minecraft:grass_block
+fill 111 64 52 111 69 52 minecraft:dirt
+setblock 111 70 52 minecraft:grass_block
+fill 112 64 52 112 69 52 minecraft:dirt
+setblock 112 70 52 minecraft:grass_block
+fill 113 64 52 113 69 52 minecraft:dirt
+setblock 113 70 52 minecraft:grass_block
+fill 114 64 52 114 69 52 minecraft:dirt
+setblock 114 70 52 minecraft:grass_block
+fill 115 64 52 115 69 52 minecraft:dirt
+setblock 115 70 52 minecraft:grass_block
+fill 116 64 52 116 69 52 minecraft:dirt
+setblock 116 70 52 minecraft:grass_block
+fill 117 64 52 117 69 52 minecraft:dirt
+setblock 117 70 52 minecraft:grass_block
+fill 118 64 52 118 68 52 minecraft:dirt
+setblock 118 69 52 minecraft:grass_block
+fill 119 64 52 119 68 52 minecraft:dirt
+setblock 119 69 52 minecraft:grass_block
+fill 120 64 52 120 67 52 minecraft:dirt
+setblock 120 68 52 minecraft:grass_block
+fill 121 64 52 121 66 52 minecraft:dirt
+setblock 121 67 52 minecraft:grass_block
+fill 122 64 52 122 66 52 minecraft:dirt
+setblock 122 67 52 minecraft:grass_block
+fill 123 64 52 123 65 52 minecraft:dirt
+setblock 123 66 52 minecraft:grass_block
+setblock 124 64 52 minecraft:dirt
+setblock 124 65 52 minecraft:grass_block
+setblock 125 64 52 minecraft:grass_block
+setblock 126 64 52 minecraft:grass_block
+setblock 102 64 53 minecraft:grass_block
+setblock 103 64 53 minecraft:grass_block
+fill 103 65 53 103 68 53 minecraft:spruce_log
+fill 102 68 52 104 69 54 minecraft:spruce_leaves[persistent=true]
+setblock 104 64 53 minecraft:dirt
+setblock 104 65 53 minecraft:grass_block
+setblock 105 64 53 minecraft:dirt
+setblock 105 65 53 minecraft:grass_block
+fill 106 64 53 106 65 53 minecraft:dirt
+setblock 106 66 53 minecraft:grass_block
+fill 107 64 53 107 66 53 minecraft:dirt
+setblock 107 67 53 minecraft:grass_block
+fill 108 64 53 108 66 53 minecraft:dirt
+setblock 108 67 53 minecraft:grass_block
+fill 109 64 53 109 66 53 minecraft:dirt
+setblock 109 67 53 minecraft:grass_block
+fill 110 64 53 110 67 53 minecraft:dirt
+setblock 110 68 53 minecraft:grass_block
+fill 111 64 53 111 67 53 minecraft:dirt
+setblock 111 68 53 minecraft:grass_block
+fill 112 64 53 112 67 53 minecraft:dirt
+setblock 112 68 53 minecraft:grass_block
+fill 113 64 53 113 67 53 minecraft:dirt
+setblock 113 68 53 minecraft:grass_block
+fill 114 64 53 114 67 53 minecraft:dirt
+setblock 114 68 53 minecraft:grass_block
+fill 115 64 53 115 67 53 minecraft:dirt
+setblock 115 68 53 minecraft:grass_block
+fill 116 64 53 116 67 53 minecraft:dirt
+setblock 116 68 53 minecraft:grass_block
+fill 117 64 53 117 66 53 minecraft:dirt
+setblock 117 67 53 minecraft:grass_block
+fill 118 64 53 118 66 53 minecraft:dirt
+setblock 118 67 53 minecraft:grass_block
+fill 119 64 53 119 66 53 minecraft:dirt
+setblock 119 67 53 minecraft:grass_block
+fill 120 64 53 120 65 53 minecraft:dirt
+setblock 120 66 53 minecraft:grass_block
+setblock 121 64 53 minecraft:dirt
+setblock 121 65 53 minecraft:grass_block
+setblock 122 64 53 minecraft:dirt
+setblock 122 65 53 minecraft:grass_block
+setblock 123 64 53 minecraft:grass_block
+setblock 124 64 53 minecraft:grass_block
+setblock 105 64 54 minecraft:grass_block
+setblock 106 64 54 minecraft:grass_block
+setblock 107 64 54 minecraft:dirt
+setblock 107 65 54 minecraft:grass_block
+setblock 108 64 54 minecraft:dirt
+setblock 108 65 54 minecraft:grass_block
+setblock 109 64 54 minecraft:dirt
+setblock 109 65 54 minecraft:grass_block
+fill 110 64 54 110 65 54 minecraft:dirt
+setblock 110 66 54 minecraft:grass_block
+fill 111 64 54 111 65 54 minecraft:dirt
+setblock 111 66 54 minecraft:grass_block
+fill 112 64 54 112 65 54 minecraft:dirt
+setblock 112 66 54 minecraft:grass_block
+fill 113 64 54 113 65 54 minecraft:dirt
+setblock 113 66 54 minecraft:grass_block
+fill 114 64 54 114 65 54 minecraft:dirt
+setblock 114 66 54 minecraft:grass_block
+fill 115 64 54 115 65 54 minecraft:dirt
+setblock 115 66 54 minecraft:grass_block
+fill 116 64 54 116 65 54 minecraft:dirt
+setblock 116 66 54 minecraft:grass_block
+setblock 117 64 54 minecraft:dirt
+setblock 117 65 54 minecraft:grass_block
+setblock 118 64 54 minecraft:dirt
+setblock 118 65 54 minecraft:grass_block
+setblock 119 64 54 minecraft:dirt
+setblock 119 65 54 minecraft:grass_block
+setblock 120 64 54 minecraft:grass_block
+setblock 121 64 54 minecraft:grass_block
+setblock 110 64 55 minecraft:grass_block
+setblock 111 64 55 minecraft:grass_block
+setblock 112 64 55 minecraft:grass_block
+setblock 113 64 55 minecraft:grass_block
+setblock 114 64 55 minecraft:grass_block
+setblock 115 64 55 minecraft:grass_block
+setblock 116 64 55 minecraft:grass_block
 fill 83 63 -3 83 64 -3 minecraft:air
 setblock 83 62 -3 minecraft:tuff
 fill 83 63 -2 83 64 -2 minecraft:air
